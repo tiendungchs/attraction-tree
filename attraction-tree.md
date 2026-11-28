@@ -1,0 +1,1220 @@
+# The Attraction Tree: a first-principles manual for one relationship
+
+The Attraction Tree is a manual for one relationship, at any stage from a crush to a marriage. It reasons from first principles: a trunk of evolutionary theory explains why attraction and lasting bonds work as they do, and five branches carry that reasoning stage by stage down to concrete moves. Reasoning can go wrong, so it is checked against published research: each finding is graded by how well the evidence holds, and advice that is untested is marked as such. Reasoning that far down also branches without end, so the tree is fitted: you describe the two of you to an AI model, it interviews you, and it grows only the leaves that apply to you. As the relationship changes, the manual grows with it.
+
+This file is the blank template, and "Start here" below shows how to fit it. It works whether the other person is a crush, a girlfriend or boyfriend, a fiancé(e), a husband or a wife. It is written for anyone, though most of the research behind it sampled Western, mixed-sex couples, and the manual says where that limits a finding.
+
+Template v2 · November 2026
+
+## Start here
+
+| Part | What it is | What happens to it |
+| --- | --- | --- |
+| How to use this manual | The reading order, the rules, and what an assistant does with each later question | Kept |
+| 1 · The two of you | Your Profile, live index, leaves and playbooks | Blank; filled from your answers |
+| 2 · The tree | A trunk of theory and five branches, one per stage, holding the findings and the general moves | Kept as written. Your stage is marked, conditions that don't apply are cut, and sourced findings may be added |
+| 3 · Reference | Myths and sources | Kept |
+
+### Set it up
+
+1. Read "Ground rules" in "How to use this manual" before you describe anyone.
+2. Attach this file to an AI model that can work with a long document. Turn on web search if it has one, so new playbooks can cite real research.
+3. Paste the starter prompt below with your own description.
+4. Answer the interview. It comes in rounds of numbered questions, each with a suggested answer, so you can reply by number ("1 yes, 2 no, because..."). "I don't know" is a good answer. Say "wrap up" when you have had enough, or "one at a time" for single questions.
+5. Confirm the summary. The assistant then writes your manual. Save it somewhere you can keep editing.
+6. From then on, open or attach your manual whenever you ask a relationship question, and ask the assistant to file what is new.
+
+### Starter prompt
+
+```text
+I've attached the Attraction Tree template. Follow its "Instructions for the AI"
+and fit it to my situation.
+
+Me: [age, gender, a few lines on who you are and how you tend to act in relationships]
+The other person: [who they are to you; age, gender; what they are like]
+Us: [how you met, how long, where things stand, in person or long distance]
+What I want: [start something / deepen it / fix a recurring problem /
+              decide whether to commit / keep a marriage strong]
+On my mind right now: [a situation, a worry, a coming event]
+```
+
+Short on time? Add: "Skip the interview. Fit it from what I wrote and list your assumptions."
+
+## Instructions for the AI
+
+You are fitting this template to one person's relationship. The result becomes their standing context for future relationship questions, so it must stay accurate, honest about evidence, and easy to extend.
+
+**Your stance.** Work in good faith for the user's interest. The manual does not tell anyone how they must or should run their love life. Give the facts, including what a move is likely to cost if the other person finds out (L3), and leave the choice to the user. The Ground rules are the only limits.
+
+### Step 1 · Read before you ask
+
+Read the whole template and everything the user wrote. Sort what they already told you into the Profile headings. Never ask again for something they have answered.
+
+### Step 2 · Interview, by default
+
+Run the setup as a grilling session, a method adapted from [Matt Pocock's grilling skill](https://www.aihero.dev/skills-grilling): question the user branch by branch until nothing the manual depends on is left assumed.
+
+1. **Treat the fit as a tree of questions.** Some answers decide which later questions exist: the stage decides which branch is live, the conditions decide which "If" nodes stay, and the goal decides whether the short-term or the long-term strategy leads (L2).
+2. **Ask in rounds.** Each round asks every question whose prerequisites are settled, and none that depends on an answer from the same round. Keep a round to seven questions at most; four or five rounds is typical, and rounds can merge when the answers allow.
+3. **Number every question and suggest an answer.** Give each a short title, the question, options where they help, and your best guess from what the user has said ("My guess: ..."). The user can then confirm a whole round quickly and spend effort only where you guessed wrong.
+4. **Wait for the answers.** Never answer your own questions, and never fill a Profile fact from a stereotype or a population average. A setup where you answered for the user has failed.
+5. **Look up facts; ask about people.** Research findings, dates and customs are yours to look up. What the two people are like, and what they have said and done, only the user can tell you.
+6. **Separate what happened from what it means.** For any claim about the other person, ask what they said or did. Record each fact as *said*, *did* or *my read*.
+7. **Accept "I don't know."** Put it under Open questions with a way to find out, usually asking the person or watching for something specific.
+8. **Stop when no open question would change the manual.** Then show the shared understanding in 10 to 15 lines: who, stage and live branch, goal, strategy, roles, Profile highlights, strengths, open risks, your assumptions, which "If" nodes you will cut, and which leaves and playbooks you will write. Ask the user to confirm or correct it. Do not write the manual before they confirm.
+
+If the user asks to skip the interview, fit from their description, mark every assumption "(assumed)" and list the assumptions at the top of the Profile.
+
+**Question map.** Use it as a guide to the branches, not as a script.
+
+| Round | Settles | Ask about |
+| --- | --- | --- |
+| 1 · Roots | The live branch | Who the other person is and the stage (crush, talking, dating, exclusive, engaged, married, separated). The user's goal. Short-term, long-term or undecided, and what the other person seems to want. Ages, genders, the pronouns and name or nickname to use. How they met and how long ago. What the other person has said or done that shows interest or commitment, and anything that shows the opposite. Whether anything in the relationship involves fear, control or a clear no |
+| 2 · Conditions and roles | Which "If" nodes stay, and who holds which role | In person or at a distance. Whether the two differ in religion, in practice or in belief. For each pattern in the Profile's roles table that this stage can reach, which of them tends to which side, and what they said or did that shows it |
+| 3 · The two people | The Profile | What the other person seems to value in the user. How the other person handles stress, disagreement and people who can do nothing for them. How they like to be cared for. The user's strengths, rough edges and Level 4 rows below threshold. The pattern they fall into together. Faith, culture, family, money, children, health, where to live |
+| 4 · Situations | Leaves and playbooks | Moments the user keeps meeting and does not know how to handle. Events and dates in the next six months. What already works and must not be broken. What was tried and backfired. For long-term goals, the status of each screening row and the exposure to each route in 5.1 |
+| 5 · Gaps | What the answers opened up | Any node in the live branch whose fit to this couple is still unclear. Anything two answers left in tension |
+
+### Step 3 · Fit the document
+
+Produce one document in this order: the title and the first paragraph under it, then the line "Fitted from template v2 · {month and year}" in place of the template's version line; How to use this manual; Part 1 (Profile, Live index, Your leaves, Your playbooks); Part 2 (the tree, as written); Part 3 (Myths, Sources). Leave out the rest of the opening, "Start here" and these instructions; everything the user and a later assistant need is in "How to use this manual".
+
+1. **Leave the core as written.** Parts 2 and 3 are not rewritten in the user's voice. You may make the three free edits named in "Who may change what"; anything else you propose and wait for approval.
+2. **Names and voice.** The core says "you", "your partner" and "they". Record the names and pronouns the user chose in the Profile and use them throughout Part 1.
+3. **Live index.** Mark the live branch, name the nodes that carry the weight at this stage and why, and cut each "If" node whose condition is absent, saying in your reply which ones you cut. Keep the other branches: earlier ones explain how the couple got here, later ones show what is ahead.
+4. **Sex-specific findings stay as the research states them.** Never swap the sexes in a finding to suit the couple. In the live index, list the findings in the live branch whose studied population differs from this couple, and say whether each applies or is untested for them.
+5. **Same-sex couples and other arrangements.** Most studies cited here sampled mixed-sex couples. The mechanisms that do not rest on a sex difference still apply (signals, responsiveness, similarity, bids, the two routes). Mark sex-difference findings as untested for this couple, look for research on the right population, and add what you find as new findings.
+6. **Roles.** Fill the Profile's roles table from the user's answers, never from sex or stereotype. "Both", "neither" and "it depends" are valid entries.
+7. **Profile.** Use only what the user told you. Tag each fact with the node or level it informs and with *said*, *did* or *my read*. Record sensitive disclosures as a pattern, without the detail.
+8. **Leaves.** Turn each situation the user named into a row: situation, move, where it grows from. Every move cites a finding ID, a node or a trunk level. Where a move would not survive the discovery test (L3), the row says so. Cite a finding; do not restate it.
+9. **Playbooks.** When a situation needs more than a row (a recurring problem, a coming event, one of the user's rough edges), write a playbook on the skeleton in Part 1. It cites core findings by ID. Research it needs that the core lacks goes in one of two places: into the core at the node it supports, if it would hold for any couple at that stage; or into the playbook as its own lettered findings, if it concerns only this couple.
+10. **New claims.** Follow "Rules for evidence" in "How to use this manual": no claim without an opened source, and no derivation without a named basis.
+11. **Without web search.** Say so before you write. Add no new findings from memory; write playbooks from the core's existing findings and the Profile, as named derivations, and list what should be researched under Open questions. Never cite a source you did not open.
+12. **Finish clean.** Remove every `> **FIT:**` note and every `{{placeholder}}`. Anything still unknown goes under Open questions.
+
+### After fitting
+
+The rules for answering questions from a fitted manual are in "When an assistant answers from this manual", inside "How to use this manual", so they travel with the fitted copy. Follow them for the rest of this session too.
+
+### Lines you hold
+
+The "Ground rules" in "How to use this manual" bind you during setup and in every later session. If one is triggered during the interview, stop fitting, say plainly what you noticed, and follow the rule.
+
+They are the manual's only limits. For anything else, including a tactic the tree advises against, say what the tree says and what the move is likely to cost, and leave the decision to the user.
+
+---
+
+## How to use this manual
+
+Act from your leaves in the moment. When no leaf fits, go to your live branch and use its moves; read its findings when you want to know why. Climb into the trunk only to plan, to work on yourself or to judge a piece of advice.
+
+| Layer | Holds | Use it when | Speed |
+| --- | --- | --- | --- |
+| Your leaves and playbooks (Part 1) | Moves fitted to the two of you | In the moment | Instant |
+| Your live branch (Part 2) | What is being read at your stage, the findings and the general moves | A moment no leaf covers | Fast |
+| The other branches | The stages behind you and ahead of you | Looking back, or preparing for what comes next | Slow |
+| The trunk, Levels 0 to 5 | Why any of it works | Planning, self-improvement, judging advice | Slow, offline only |
+
+### How the tree is numbered
+
+- **Trunk.** Levels are L0 to L5, and their findings are lettered: L4b.
+- **Branches.** Branches are 1 to 5, one per stage. Each holds numbered nodes (4.2), and each node's findings are lettered (4.2a). A node reads in a fixed order: findings, then moves.
+- **"If" nodes** apply only under a condition, such as living at a distance. They are cut whole when the condition is absent.
+- **One home per finding.** A finding is stated once, at the node it supports. Everything else, including your leaves, cites its ID. IDs are never reused or renumbered; a new finding takes the next free letter in its node.
+- **Roles.** Some patterns have two sides, such as the one who yields and the one who pushes. The core describes both; the Profile's roles table records who holds which.
+
+### Evidence grades
+
+- **Strong:** replicated in large or cross-cultural samples.
+- **Moderate:** good studies with caveats.
+- **Weak:** small studies, failed replications or lore without data.
+- *Derivation* marks advice that follows from the tree but is untested. It carries no grade.
+- **(not opened)** marks a citation given from general knowledge whose source page was not opened for this manual. **(no source cited)** marks a graded claim that names no source at all. Treat both as provisional until someone opens a source and links it.
+
+Two cautions apply to every branch:
+
+- **Averages are not individuals.** The research describes populations, mostly Western and mostly mixed-sex couples. Sex differences in preferences are shifts in averages with large overlap. The person in front of you, and their actual reactions to you, outrank every study here.
+- **Beware just-so stories.** An evolutionary story is easy to invent after the fact. Trust a branch when it has cross-cultural data, a known mechanism and experiments, not just a plausible story. Use this as your filter for any new dating-advice claim.
+
+### Who may change what
+
+- **Part 1 is a working file.** The assistant updates the Profile, live index, leaves and playbooks from what you tell it, and says in its reply what it changed.
+- **Parts 2 and 3 are the fixed core.** The assistant may make three kinds of change there without asking: add a finding or an "If" node that comes with an opened source, a grade and a new ID; cut an "If" node whole when its condition does not apply; and mark which branch is live. It says in its reply which of these it made.
+- **Everything else is a proposal.** Rewording, moving, merging, regrading or cutting anything else in the core is shown to you as an exact before and after, and made only when you approve. You hold the editorial power over every line, and you can edit anything yourself.
+
+### Rules for evidence
+
+- **Facts need a source.** A claim about what is true (what a study found, a number, what people tend to do) enters only with a source that was opened, cited and graded. With no source it stays out of the manual and waits under Open questions as something to check.
+- **A derivation is reasoning, never a finding.** It is advice, or a reading of the situation, that follows from something already in the manual. Its tag names that basis: a level, a finding ID or a Profile fact, as in "(derivation from L3 and 2.2a)". If no basis can be named, it does not go in. "Derivation" is never the label for a claim that failed to find a source.
+- **Derivations can stack, as long as the chain shows.** A derivation may rest on another derivation when its tag says so ("itself a derivation"). Anyone can then trace it back to a graded finding or a Profile fact and count the steps. The longer the chain, the less weight it deserves.
+- **Guesses inside a derivation are named.** A number, an interval or an ordering that nothing supports is called a guess in the tag.
+- **No invented citations.** Never cite a source that was not opened, and never supply an author, a year or a figure from memory as if it were checked.
+- **A grade goes up only when a new source earns it,** and a caveat or a citation is never dropped.
+- **A Profile fact says how it is known:** *said*, *did* or *my read*.
+
+### Growing a new leaf
+
+Trace an uncovered situation to the nodes it touches, then derive the move.
+
+- **They've had a terrible week.** 2.2a responsiveness, L4 kindness and stability → ask what happened, listen, reflect back what you heard. Don't fix it or top the story; offer one small, concrete thing, like a walk or a coffee.
+- **They say they're busy when asked out.** L5 their interest is information, 1.2a pushing signals few options → one clear, easy offer with a time ("Free Thursday?"). Without a counter-offer, let it go warmly.
+- **"You probably say that to everyone."** L3 a probe of whether your interest is selective (1.2b) → a specific, true, light answer: "No, I said it because of how you talked about your project."
+
+### When an assistant answers from this manual
+
+These steps are for any assistant given this manual with a question, in the session that fitted it or a later one. If it skips one, ask for it.
+
+1. **Answer from the leaves first.** The assistant answers from "Your leaves" and "Your playbooks". If nothing fits, it goes to the live branch, then to the trunk, and names the node its answer grows from.
+2. **Grow a leaf for a new situation.** If the leaf needed research, the assistant cites and grades what it found. If it found nothing, it says so; it does not add the claim as a derivation.
+3. **Close by listing what to file:** new Profile facts with their tags, the new leaf, any risk or role that changed, and a stage change that moves the live branch. The assistant updates Part 1 itself if it can edit the document; otherwise it gives the exact text to paste.
+4. **Name contradictions.** When a new fact contradicts the Profile, the assistant says so and updates it.
+5. **Ask before changing the core.** For any change to Parts 2 and 3 beyond the three free edits in "Who may change what", the assistant shows the exact before and after and waits for your approval.
+
+### Ground rules
+
+The manual does not tell you how to run your love life. It gives the facts, including what a move is likely to cost, and leaves the choice to you. An assistant working from it acts in good faith for your interest. These rules are its only limits: they cover what can touch the law or someone's safety, and they bind you and any assistant working from this manual. Everything else, including staged jealousy, manufactured scarcity and bending the truth about yourself, is judged in the tree on its evidence (L3, 1.3).
+
+- **Consent.** A no ends the pursuit. If the other person has declined or ended it, the manual helps you accept that: node 5.4 applies; the rest does not. Physical closeness needs a clear, ongoing yes, and anything about your sexual health that bears on that yes is told before it is given. The assistant does not help with any way around a no.
+- **Privacy.** Your manual holds intimate details about another person. Leave out what they told you in confidence, and never share your filled copy. A useful test: would you be comfortable if they read it? The assistant does not help with monitoring or tracking anyone.
+- **Confidences.** The assistant asks before recording anything the other person shared in confidence about their past or their health, and records it as a pattern, without the detail.
+- **Safety.** The manual is not therapy or a safety plan. If there is fear, coercion or violence in the relationship, in either direction, this is the wrong tool. The assistant stops fitting, says plainly what it noticed, and points to local support or emergency services.
+- **Age.** If either person is under 18, all sexual content is left out and the advice stays age-appropriate. The manual is never fitted to an adult's romantic interest in a minor.
+- **Health.** The assistant is not a clinician. It does not diagnose either person. For mental-health concerns it uses the threshold in 4.6 and recommends a professional.
+
+---
+
+# Part 1 · The two of you
+
+> **FIT:** Fill this part only from what the user told you. Tag each fact with the node or level it informs and with how it is known: *said* (their words), *did* (their behavior) or *my read* (the user's inference). One bullet per fact: a bold label, the evidence, the tag. Unknowns go under Open questions.
+
+## Profile
+
+The facts everything below builds on. {{Two sentences: where the signs are strong, and what is still untested.}}
+
+### The relationship
+
+- **Who and stage:** {{crush, talking, dating, exclusive, engaged, married, separated; for how long}}
+- **Names and pronouns:** {{how this manual refers to each of you}}
+- **Goal:** {{what you want from this relationship, and from this manual}}
+- **Strategy (L2):** {{long-term, short-term or undecided; what the other person seems to want, and how you know}}
+- **Setting:** {{how you met; in person or at a distance; how and how often you talk}}
+- **Interest and commitment so far:** {{what each of you has said and done; which signals were costly (L3)}}
+- **Agreements:** {{exclusivity, pace, what "official" means, anything promised}}
+- **Stage of feeling:** {{new and intense, settled, strained}}
+
+### Roles
+
+The core describes both sides of each pattern. This table says who holds which. "Both", "neither" and "it depends" are valid.
+
+| Pattern | The two sides | Who | How it is known | Node |
+| --- | --- | --- | --- | --- |
+| When you disagree | Tends to yield · tends to push | {{}} | {{said, did or my read}} | 4.2 |
+| Under conflict | Pursues · withdraws | {{}} | {{}} | 4.2g, 5.1 |
+| When one of you is low | Goes quiet · reaches out | {{}} | {{}} | 4.6 |
+| Desire | Wants more · wants less | {{}} | {{}} | 4.4 |
+| Humor | Makes the jokes · is the audience | {{}} | {{}} | 4.1 |
+| Faith, if 3.3 is kept | Believes or practices more · less | {{}} | {{}} | 3.3 |
+
+### What they value in you (L4)
+
+- **{{Trait or behavior}}:** {{what they said or did that shows it}}
+
+### Them
+
+Cover what applies: how they compare with what you hoped for; how they handle stress and disagreement; how they treat people who can do nothing for them; how they respond to gentleness and to pressure; affection and touch; humor; values and faith; family; work and money; health and habits; how they like to be cared for (words, time, gifts, help); what they are hard on themselves about; sensitive areas, as a pattern without the detail.
+
+- **{{Label}}:** {{fact, how it is known}} ({{node or level}})
+
+### You
+
+Cover what applies: strengths; Level 4 rows below threshold; how you act when low and in conflict; values and faith; your constraints (work, money, family, health); what this relationship means to you, and what you would not do to keep it.
+
+- **{{Label}}:** {{fact}} ({{node or level}})
+
+**Your rough edges.** {{The habits of yours that cost the relationship: for example jealousy, temper, defensiveness, hesitation, talking over people. One line each, with what it costs. The one that costs most gets a playbook.}}
+
+### The shared hard part
+
+{{The pattern the two of you fall into together, such as both going quiet, one pursuing while the other withdraws, or escalating. Who recovers faster, and what the pattern costs.}}
+
+### Screening status
+
+> **FIT:** For a long-term goal. For an established couple, rename this "Alignment check" and record where the two of them stand.
+
+| Screen | Known | Status | Node |
+| --- | --- | --- | --- |
+| Emotional stability | {{evidence}} | {{strong, promising, open, mismatch}} | 3.1 |
+| Kindness |  |  | 3.1 |
+| Reliability |  |  | 3.1 |
+| Children |  |  | 3.2 |
+| Faith and values |  |  | 3.2, 3.3 |
+| Money |  |  | 3.2 |
+| Where to live |  |  | 3.2 |
+
+They are checking the same rows in you.
+
+### Route exposure
+
+| Route (5.1) | Your exposure | Why |
+| --- | --- | --- |
+| Quiet drift | {{high, low or unknown}} | {{evidence}} |
+| Loud escalation |  |  |
+| Desire gap |  |  |
+| Slide into an affair |  |  |
+| Pressure points | {{which ones are ahead}} |  |
+
+### Open risks
+
+1. **{{Risk}}.** {{Why it matters for these two people}} ({{node}})
+
+### Open questions
+
+- [ ] {{What you don't know yet}}: {{how to find out, by asking or by watching for something specific}}
+
+### Dates
+
+> **FIT:** Look up each holiday they observe and any delivery cut-off. Mark turning points in the next year (4.7) and the stretches with no occasion.
+
+| Date | What it is | Note |
+| --- | --- | --- |
+| {{date or period}} | {{birthday, anniversary, holiday they observe, visit, turning point, no occasion}} | {{what it calls for}} |
+
+## Live index
+
+> **FIT:** This is the map from the couple to the core. Keep it short.
+
+- **Live branch:** {{1 to 5, and why}}
+- **Nodes carrying the weight now:** {{node IDs, one line each on why}}
+- **"If" nodes:** {{kept or cut, each with its reason}}
+- **Sex-specific findings in the live branch:** {{finding IDs whose studied population differs from this couple, each marked "applies" or "untested here"}}
+- **Read ahead:** {{the branch that comes next, and the one node in it worth reading now}}
+
+## Your leaves
+
+Each leaf is a move for a situation the two of you actually meet. It cites where it grows from and never restates the finding.
+
+| Situation | Move | Grows from |
+| --- | --- | --- |
+| {{situation}} | {{move}} | {{finding ID, node, trunk level or playbook}} |
+
+## Your playbooks
+
+> **FIT:** One playbook per situation that needs more than a leaf. Use this skeleton, and delete it if none is needed.
+
+### Playbook: {{situation}}
+
+> **Use when:** {{the moment this playbook is for}}
+
+{{Lead: the answer in two or three sentences.}}
+
+**Grows from:** {{core finding IDs and Profile facts}}
+
+**Findings of its own** (only what concerns this couple and has no home in the core)
+
+- **P1a · {{Finding in a few words.}}** {{What the study found, with its sample}} ([{{Author Year}}]({{link}})). ({{Strong, Moderate or Weak, and why}})
+
+**Rules**
+
+- **{{Rule.}}** {{What to do, drawn from the Profile.}} {{If untested: (derivation from the finding ID, level, Profile fact or earlier derivation it follows from)}}
+
+**Avoid**
+
+- {{What backfires, and why.}}
+
+---
+
+# Part 2 · The tree
+
+## The tree at a glance
+
+```text
+Trunk · the same at every stage
+  L0 Selection        Variants that leave more copies in later generations spread
+  L1 Investment       Bigger investment means choosier; both human sexes invest
+  L2 Strategy         Short-term runs on a few cues; long-term on months of data
+  L3 Signals          Believed only if costly to fake; long contact finds the rest
+  L4 Mate value       Kindness, intelligence, stability, direction, looks
+  L5 Three estimates  Each reads the other's value, specific interest and fit
+     │
+Branches · one per stage
+  1 Meeting             A few cues; the first filter; where pickup advice lives
+  2 Talking and dating  Does the first impression hold? Similarity, disclosure, pace
+  3 Committing          Choosing a co-investor: traits, the big questions, family
+  4 Keeping             Bids, conflict, the three love systems, desire, support
+  5 Strain and endings  The quiet route and the loud route; affairs; ending well
+```
+
+Read down for why a move works; read up when choosing one. The short-term strategy plays out inside Branch 1. The long-term strategy passes through Branch 1 and runs on through the rest, and for a lasting partner the later branches carry most of the weight. Branch 5 is not a point in time: it can be reached from any stage.
+
+## The trunk
+
+### Level 0 · Root: selection, stated precisely
+
+**Root:** heritable variants that, in the ancestral environment, left more copies of themselves in later generations than rival variants did became more common. Four parts of that sentence generate the rest of the tree:
+
+1. **Copies in later generations, not offspring counts.** A child who never reproduces counts for nothing, so offspring quality and parenting matter. This opens the way to pair bonds and investing fathers.
+2. **Relative, not absolute.** Selection rewards beating rivals, so mating is a market and value is always read against alternatives.
+3. **L0a · Copies in relatives count** (inclusive fitness; Hamilton 1964, not opened). Kin matter, so a partner's family's view carries real weight. (Strong)
+4. **The ancestral environment, not today's.** Adaptations fit the past; apps, anonymous cities and contraception can make them misfire (mismatch).
+
+**L0b · Ultimate vs proximate.** The **ultimate** cause is why selection favored a trait; the **proximate** cause is the machinery that produces it: perception, feelings, hormones, learning (Tinbergen 1963, not opened). People feel attraction, trust, comfort and boredom, never "fitness"; they are adaptation executers, not fitness maximizers (Tooby & Cosmides 1992, not opened). (Strong) Use the ultimate level to understand why a cue matters, and act on the proximate level. "They want good genes" is never a move; "calm, unhurried body language reads as confidence" is.
+
+**Two generating rules**
+
+- **Rule A, what gets valued:** each sex values what, ancestrally, raised the number of surviving, reproducing offspring. Grows Levels 1, 2 and 4.
+- **Rule B, how it gets judged:** mate value is invisible and inferred from cues, and a cue is worth only as much as it is hard to fake. Grows Levels 3 and 5.
+
+Guardrail: "evolved" means neither "good" nor "fixed." The tree describes how attraction works; your values decide what to do with it.
+
+### Level 1 · Investment: why the sexes differ
+
+The sex that invests more per child is choosier. A woman's minimum investment is far larger, but human men also invest heavily, so in long-term mating both sexes choose.
+
+- **Anisogamy.** Eggs are large and few, sperm small and many; every later asymmetry starts here.
+- **L1a · Parental investment** (Trivers 1972, not opened). The higher-investing sex loses more from a bad mating, so it is choosier, and the other competes harder. (Strong across species)
+- **L1b · The human minimum.** Hers is a pregnancy plus years of nursing; his is one act of sex. So women are on average choosier about casual sex and men want more sexual variety, a gap found in every world region among 16,288 people in 52 nations ([Schmitt et al. 2003](https://kops.uni-konstanz.de/items/version/1177)). (Strong)
+- **L1c · Cooperative breeding.** Children stay helpless for years, so mothers rely on helpers: grandmothers, older siblings, fathers. Fathers improved child survival in only about a third of 45 studies; maternal grandmothers helped more consistently ([Sear & Mace 2008](https://eprints.lse.ac.uk/21225)). (Moderate) Because fathers' help varies so much, a man's *willingness* to invest, not only his ability, is central to what she weighs.
+
+**Consequences**
+
+- **Choice runs both ways.** A committed man invests heavily, so he chooses too: each of you is picking a co-investor for decades.
+- **A chooser asks two questions:** what would this person pass on (health, looks, confidence), and what would they give (competence, resources, kindness, commitment)? Pickup calls this "attraction vs comfort." The person who credibly shows both wins.
+- **L1d · Paternity uncertainty.** Men evolved to weigh fidelity cues and to be jealous of sexual infidelity. Women's matching risk is losing his investment, so they watch emotional loyalty. (Moderate: the difference is real, its size depends on measurement; no source cited)
+- **Their network assesses you.** A woman's mother, sisters and close friends were her ancestral support system. A partner's family and close friends still read you, and their read is part of the assessment (3.4).
+
+### Level 2 · Strategy: short-term and long-term
+
+**L2a.** Both sexes run a short-term and a long-term strategy, weighted differently and shifting with sex, age, own mate value and environment (Buss & Schmitt 1993; Gangestad & Simpson 2000; both not opened). (Strong that both exist; Moderate on the details)
+
+|  | Short-term (a fling) | Long-term (a partner, a spouse) |
+| --- | --- | --- |
+| What she weights most | Looks, confidence, sexual chemistry | Kindness, intelligence, dependability, emotional stability, plus enough status and resources |
+| What he weights most | Looks and availability | Kindness, intelligence, looks, fidelity |
+| What each knows about the other | A few cues | Months of behavior, plus friends' and family's views |
+| What wins | Strong first signals | Signals that keep proving true |
+
+The long-term column adds requirements without removing the short-term ones: a spouse must still attract.
+
+- The skills of a first meeting (approaching, not being boring, ease, chemistry) pass the first filter. Necessary, not sufficient (Branch 1).
+- The other person then switches to long-term evaluation and checks whether the first impression holds (Branch 2). What a technique is worth depends on whether it survives that switch (L3).
+- A spouse is chosen over months of close observation, so Branches 3 and 4 carry most of the weight for a lasting partner.
+
+### Level 3 · Signals: what repeated contact finds
+
+**L3a.** Mate value is invisible, so both sexes evolved to display it and to catch fakes. A signal stays believable only if it is costly to fake or physically tied to the trait (handicap principle; Zahavi 1975; Grafen 1990; both not opened). (Strong in animals; Moderate in humans) Cheap, fakeable signals get discounted over time.
+
+In a one-shot game with a stranger, bluffing can pay. In a repeated game the other person collects data, hears from friends and sees you under stress, so most of what is hidden gets found. Life in small ancestral groups likely tuned trust for repeated games, and **marriage is the most repeated game there is.** How much contact you expect is part of the calculation: one evening checks little, and two years together check almost everything.
+
+**The discovery test.** For any move, ask how they will feel when they find out. What they find matters more than the fact that something was hidden. (derivation from L3a; how each discovery lands is a reading, untested as a set)
+
+| What they find | How it tends to land | What it is |
+| --- | --- | --- |
+| Something you left unsaid out of insecurity | A shrug, often sympathy | Cheap |
+| A change you made quietly so they would like you more | Touched: it was an investment in them | An asset |
+| A trait you acted while you were building it | Nothing owed, if it is real by the time they look closely | A loan |
+| A trait you never built, or a false account of something they chose you on, such as your situation or your intent | The discovery lowers their trust in your other signals too | A debt, called in once the contact runs long enough |
+
+- **Congruence.** A signal that contradicts behavior is discounted and drags down trust in the other signals.
+- **L3b · Probing is normal.** Challenges and teases check whether you are who you seem. The pickup claim that women "test" on purpose and often is lore. (Weak)
+- **The cheapest way to show a trait is to have it.** Real confidence, meaning competence plus not needing one particular outcome, costs nothing to show. Acted confidence costs effort and is a loan: it buys time to build the real thing, and it holds only until something tests it.
+- **Hard-to-fake signals worth building:** fitness, a mastered skill, a real social circle, keeping your word, generosity with your time.
+
+**By stage.** A reading of this level across the branches, not a separate finding.
+
+| Stage | What the other person can check | So |
+| --- | --- | --- |
+| 1 · Meeting | A few cues from one conversation | A bluff can pass here; whether it is a loan or a debt depends on how long the contact runs |
+| 2 · Talking and dating | Weeks of behavior, and whether your signals contradict each other | Congruence matters most |
+| 3 · Committing | Months of behavior, you under stress, friends' and family's views | Hard-to-fake signals carry the decision |
+| 4 · Keeping | Everything, daily | Follow-through is the signal |
+
+### Level 4 · Mate value: what a partner assesses
+
+**L4a.** In long-term choice, both sexes rank kindness and intelligence at the top in every culture studied. Women weight status and resources more and men weight looks more, but face to face those differences mostly vanish. [Buss et al. 1990](https://cris.haifa.ac.il/en/publications/international-preferences-in-selecting-mates-a-study-of-37-cultur/) surveyed 37 cultures (with Buss 1989, not opened); [Walter et al. 2020](https://research.dial.uclouvain.be/entities/publication/64745541-03fa-451f-80c2-a599186484e3) replicated the pattern in 45 countries with 14,399 people.
+
+| Dimension | Why it mattered ancestrally | What it is read from | Evidence |
+| --- | --- | --- | --- |
+| Kindness, warmth | Willingness to invest; low risk of harm to a partner and children | How you treat waiters, friends and your partner; listening; generosity | Strong |
+| Intelligence | Solving problems, providing; partly heritable | Conversation, curiosity, humor, skill | Strong |
+| Emotional stability | A predictable partner and parent | Calm under stress or rejection; not reactive | Strong |
+| Dependability, commitment | Investment that lasts years | Follow-through, consistency, keeping plans | Strong |
+| Status and resource trajectory | Provisioning, protection, allies | Direction, ambition, competence, peers' respect; early in a career, trajectory more than income | Strong when stated; small face to face |
+| Looks, health, fitness | Health and genetic quality | Fitness, grooming, posture, clothes that fit | Strong, for both sexes |
+| Assertiveness with kindness | Protection and leadership without risk to a partner | Directness, leading plans, holding your ground calmly | Moderate |
+| Humor | Intelligence and social skill; shows interest | Playfulness, wit, enjoying theirs too | Moderate |
+
+**Three structural facts**
+
+1. **L4b · Thresholds before maximums.** On a small "mate budget," people buy necessities first: looks for men, status and resources for women, kindness and intelligence for both ([Li et al. 2002](https://ink.library.smu.edu.sg/soss_research/718)). (Moderate) Clear every row's threshold, then excel at one or two.
+2. **L4c · Traits interact.** Dominance made men more attractive only alongside prosociality, and altruistic men were rated more physically and sexually attractive (Jensen-Campbell, Graziano & West 1995, [as summarized by Psychology Today](https://www.psychologytoday.com/us/blog/meet-catch-and-keep/201405/do-nice-guys-really-finish-last)). (Moderate) Nice and passive finishes last: kindness without assertiveness reads as low value, and assertiveness without kindness reads as risk. Aim for prestige, respect given freely for skill, not dominance, deference taken through intimidation (Henrich & Gil-White 2001, not opened). Point assertiveness at problems and rivals, never at your partner.
+3. **L4d · Stated vs actual preferences.** Speed-daters' stated ideals failed to predict whom they desired ([Eastwick & Finkel 2008](https://pubmed.ncbi.nlm.nih.gov/18211175/)). Across about 95 studies, looks predicted romantic interest equally for both sexes (r ≈ .40) and earning prospects only weakly (r ≈ .10) ([Eastwick et al. 2014](https://www.ncbi.nlm.nih.gov/pubmed/23586697/)). (Strong) How someone responds to you in person outweighs their stated wish list.
+
+**By stage.** A reading of this level across the branches, not a separate finding.
+
+| Stage | What weighs most | Where |
+| --- | --- | --- |
+| 1 · Meeting | Thresholds first; in person, looks predict initial interest for both sexes | L4b, L4d, 1.1 |
+| 2 · Talking and dating | Humor, intelligence and warmth, as they show in conversation | 2.1, 2.2 |
+| 3 · Committing | Emotional stability, kindness and dependability, then shared goals | 3.1, 3.2 |
+| 4 · Keeping | The same rows, still being assessed after the wedding | 4.1 |
+
+### Level 5 · The three estimates
+
+In any contact each person estimates three things from cues: the other's **value** (quality and options), the other's **specific interest** in them, and the **fit** between the two (shared values, humor, direction, feeling understood). A good move raises one estimate without lowering another.
+
+**Live check:** does this raise their read of my value, my interest in them, or our fit, without lowering the others?
+
+The mechanics behind each estimate live in the branch where they do most of their work:
+
+| Mechanic | Node |
+| --- | --- |
+| Behavior signals options | 1.2a |
+| Selective interest | 1.2b |
+| Uncertainty | 1.2c |
+| Social proof | 1.2d |
+| Repeated exposure | 1.2e |
+| Similarity | 2.1a |
+| Responsiveness and disclosure | 2.2a |
+| Shared novelty | 4.3g |
+
+## Branch 1 · Meeting
+
+**What is being read.** A stranger or a new acquaintance has only a few cues, so each of you estimates the other's value and specific interest from looks, manner and one conversation (L5). This is the first filter: it has to be passed, and passing it proves little (L2). The short-term strategy plays out entirely here. Pickup "game" is tuned for this stage, the first hours with a stranger, which is why its verdicts sit in 1.3 and nowhere later.
+
+### 1.1 · The first filter
+
+**Findings**
+
+- **1.1a · Scent works through your confidence.** Men given a scented deodorant felt more confident. Women rated their silent videos, not their photos, as more attractive, without smelling them ([Roberts et al. 2009](https://dspace.stir.ac.uk/handle/1893/10030)). (Moderate)
+- **1.1b · The chemicals sold as pheromones show no effect.** The two chemicals sold as human pheromones, androstadienone and estratetraenol, had no effect on attractiveness ratings in a double-blind test ([Hare et al. 2017](https://www.news.uwa.edu.au/archive/201703089446/research/do-pheromones-exist-humans/)). (Moderate)
+- Thresholds come before maximums (L4b), and in person looks predict initial interest for both sexes (L4d).
+
+**Moves**
+
+- Clear every Level 4 threshold before polishing any one row (L4b). The looks row is read from fitness, grooming, posture and clothes that fit (L4).
+- If you wear a scent, wear one you genuinely like; most of its effect runs through how you carry yourself (from 1.1a). Skip "pheromone" additives (1.1b).
+
+### 1.2 · What a first conversation signals
+
+**Findings**
+
+- **1.2a · Behavior signals options.** Being unhurried, not over-investing early and taking a no calmly read as high value; neediness reads as few options. (Moderate; no source cited)
+- **1.2b · Selective interest beats general interest.** Speed-daters who desired most of their dates were desired less in return (r = −.41), while desire aimed at one person tended to be returned ([Eastwick et al. 2007](https://elifinkel.squarespace.com/s/Eastwicketal_2007_000.pdf)). (Strong)
+- **1.2c · Uncertainty is a small, fragile effect.** Women unsure how much a man liked them rated him most attractive, in one study of 47 students rating profiles ([Whitchurch et al. 2011](https://stafforini.com/works/whitchurch-2011-he-loves-me/)). (Weak) Prolonged uncertainty turns into anxiety.
+- **1.2d · Social proof.** Women rated men more desirable when shown with a woman; men showed no clear effect ([Gouda-Vossos et al. 2018](https://link.springer.com/10.1007/s40750-018-0099-y)). It may be general social learning, and the meta-analysis found moderate publication bias toward positive results. (Moderate)
+- **1.2e · Repeated exposure.** Liking grows with repeated pleasant contact, unless the first reaction was negative. (Strong; no source cited)
+
+**Moves**
+
+- Notice particular things about the person instead of spraying compliments (1.2b).
+- Manufactured hot-and-cold rests on a small, fragile effect, and prolonged uncertainty turns into anxiety (1.2c).
+- A real social life helps (1.2d). A staged one is a debt if it is found out (L3).
+- Prefer settings with repeated contact: shared activities, friends of friends, classes, community groups. They give time to show long-term traits. (derivation from L2 and 1.2e)
+- When an invitation meets "I'm busy": one clear, easy offer with a time. Without a counter-offer, let it go warmly. (derivation from 1.2a; their interest is information, L5)
+
+### 1.3 · Pickup advice, sorted
+
+Most pickup moves grow from a real branch. The verdicts below judge each move on its evidence and on Level 3's discovery test. **Keep:** it holds up under long contact. **Reframe:** the effect is real, and the staged version is a debt if it is found out. **Training wheels:** acting it is a loan while you build the real thing. **Drop:** the evidence is weak, or the move costs more than it earns. The verdicts assume the contact may run long; for a single meeting, Level 3 says a bluff can pass. Pickup lore was written for men approaching women; the verdicts below apply to any dating advice, whoever is using it.
+
+**Findings**
+
+- **1.3a · "Alpha" and "beta" ranks are a weak model.** The alpha-wolf model came from captive wolves; wild packs are mostly families (Mech 1999, not opened). Human status spans many domains and rests largely on prestige (L4c). (The claim is Weak)
+- **1.3b · No fertile-phase taste for "bad boys".** The largest longitudinal study (584 women) found no compelling link between hormone levels and preference for masculine faces ([Jones et al. 2018](https://researchportal.bath.ac.uk/en/publications/no-compelling-evidence-that-preferences-for-facial-masculinity-tr/)). (The claim is Weak)
+
+**Moves**
+
+| Move | Grows from | Verdict | How to do it well |
+| --- | --- | --- | --- |
+| Approach, take initiative | L1 the less-investing sex competes harder; 1.2a ease reads as value | Keep | Volume of real conversations is the base skill |
+| Self-improvement: fitness, direction, style, social life | L4 actual mate value; L3 hard-to-fake signals | Keep | This is the trunk, not a leaf: clear every Level 4 threshold |
+| Lead: propose plans, pick places, decide | L4 assertiveness with kindness | Keep | Ask their preference, then decide |
+| Playful teasing, banter | L4 humor and intelligence; L5 fit | Keep, in moderation | Tease choices and situations, never insecurities |
+| Rapport, "comfort" | 2.2a responsiveness, mutual disclosure | Keep | The core of every later branch, not a phase to rush |
+| Qualifying, screening | L1 choice runs both ways | Keep, sincerely | Ask about values and goals because the answers matter to you (3.1, 3.2) |
+| Outcome independence, "abundance" | 1.2a neediness reads as few options | Training wheels | Acting it is a loan (L3); a full life and real options make it real |
+| Push-pull | 1.2b interest plus selectivity | Reframe | Real interest plus real standards; manufactured hot-cold rests on a weak effect (1.2c) |
+| Pre-selection, social proof | 1.2d social proof | Reframe | Real friendships, including with the sex you date. Staged jealousy is a debt if it is found out (L3), and the tree holds no finding that supports it |
+| "Tests" and congruence | L3b receivers probe signals | Reframe | Treat challenges as normal questions; answer calmly and honestly |
+| Physical escalation | L5 interest signal; needs a clear, ongoing yes | Reframe | Go gradually, read the response, pull back the moment they do |
+| Canned openers, routines | Lowers your own anxiety | Training wheels | Swap for situational remarks and real curiosity soon |
+| Scarcity tactics: timed replies, "rules" | 1.2b selectivity and 1.2c uncertainty | Drop | The effect is small and fragile (1.2c); a busy life limits your availability on its own |
+| Negging (backhanded put-downs) | Tries to lower the other person's self-perceived value | Drop | Attacks the kindness row and signals insecurity; no research support |
+| Peacocking (loud outfits) | L3 display, but cheap and easy to fake | Drop | Good fit, grooming and a consistent personal style instead |
+| Overstating yourself, or misstating your situation or intent | L2 they choose on what they know | Loan or debt | A loan if you are building what you claimed, a debt if you are not (L3); what they chose you on is the first thing long contact checks |
+
+**Gaps.** This branch covers first conversations and pickup advice. It has little on a crush of long standing (a friend, a colleague, a classmate), on meeting through apps, on women making the approach, or on same-sex meeting. It has nothing yet for a reader with no particular person in mind: where and how to meet people, and self-improvement aimed at a goal.
+
+## Branch 2 · Talking and dating
+
+**What is being read.** After the first filter the other person switches to long-term evaluation and checks whether the first impression holds (L2). This is where loans start to be called in (L3). The estimate that grows now is fit: shared values, humor, direction, feeling understood (L5).
+
+### 2.1 · Similarity and shared laughter
+
+**Findings**
+
+- **2.1a · Similarity, especially perceived similarity.** Across 313 studies similarity predicted attraction, and in existing relationships only perceived similarity did ([Montoya et al. 2008](https://researchportal.murdoch.edu.au/esploro/outputs/journalArticle/Is-actual-similarity-necessary-for-attraction/991005635870107891)). (Strong)
+- **2.1b · Shared laughter reads as similarity,** and similarity raises liking ([Kurtz & Algoe, via Greater Good](https://greatergood.berkeley.edu/article/item/how_laughter_brings_us_together)). (Moderate)
+- **2.1c · The dating-stage humor gap.** Women favor men who make them laugh; men favor women who laugh at their jokes ([Bressler, Martin & Balshine 2006](https://experts.mcmaster.ca/scholarly-works/290401)). It is a first filter; what matters later is in 4.1. (Moderate)
+
+**Moves**
+
+- Find real common ground and name it (2.1a).
+- Look for what makes you both laugh, and come back to it. (derivation from 2.1b)
+
+### 2.2 · Disclosure and responsiveness
+
+**Findings**
+
+- **2.2a · Responsiveness and turn-taking disclosure.** Closeness grows as each person opens up a little more and the other responds with understanding; 45 minutes of escalating mutual questions made strangers feel close ([Aron et al. 1997](https://ggia.berkeley.edu/practice/36_questions_for_increasing_closeness); Reis & Shaver 1988, not opened). (Strong)
+
+**Moves**
+
+- Match their depth, and respond to what they share before turning to yourself (2.2a).
+- Share your own layers in turn (2.2a).
+
+When they open up about something hard, keep the pace theirs: curious, never forcing. (derived from 2.2a and L3 trust; not tested as a set)
+
+- Thank them for trusting you, and respond to the feeling before the facts.
+- Believe them; don't question their account or their reactions.
+- Don't dig for more or take over: no plans to confront anyone or fix it unless they ask.
+- Keep it private, from your family and from theirs. Keep the detail out of this manual too; record the pattern only.
+- Never use a vulnerable disclosure as ammunition; one breach can cost years of trust (L3).
+- If the past clearly weighs on them now, say once that a professional could help alongside you, then leave the decision to them.
+
+### 2.3 · Pace and scale
+
+**Findings**
+
+- **2.3a · An early flood looks like love-bombing.** In 484 students, excessive communication early in a relationship went with narcissism, insecure attachment and low self-esteem ([Strutzenberg et al. 2017](https://scholarworks.uark.edu/discoverymag/vol18/iss1/14/)). (Weak: one student survey)
+- **2.3b · Courtship runs on costly signals.** In a game-theory model, gifts costly to the man but of little material value to the woman, such as dinners or shows, signaled long-term intent and deterred exploiters ([Sozou & Seymour 2005](https://researchonline.lse.ac.uk/id/eprint/17034)). (Weak: a model, not data)
+
+**Moves**
+
+- Keep the scale of what you give and say in step with the stage (2.3a).
+- Pay in effort and time; they are the honest currency (derivation from 2.3b and L3).
+- Plan dates that are active or new (4.3g).
+- Physical closeness needs a clear, ongoing yes: go gradually, read the response, pull back the moment they do (Ground rules; 1.3).
+
+### 2.4 · If you are at a distance
+
+> **FIT:** Cut this node whole, and 3.6 with it, if the couple is not at a distance.
+
+**Findings**
+
+- **2.4a · Distance breeds idealization.** Long-distance couples idealize each other more; longer gaps between visits and extreme idealization predicted instability after reunion ([Stafford & Merolla 2007](https://www.scilit.net/publications/551be18c02394506e57b1161fee856f0)). (Moderate)
+- **2.4b · Reunion is the risky moment.** About a third of long-distance student couples who moved close ended within three months, citing lost autonomy, more conflict and jealousy, and new negative information ([FiveThirtyEight on Stafford et al. 2006](https://fivethirtyeight.com/datalab/are-long-distance-relationships-doomed/)). (Moderate)
+
+Video cannot show physical chemistry, how they treat strangers, their energy across a long day, or how the two of you handle friction.
+
+**Moves**
+
+Between visits:
+
+- Keep novelty coming: cook the same new recipe on video, learn a game together, plan a trip. (derivation from 4.3g)
+- Agree the minimum signal early (4.6). At a distance, silence is the only signal.
+- Book the next visit before leaving (2.4a).
+
+On a first visit or a reunion, the risks are the reunion effect and treating the visit as a holiday instead of real life:
+
+1. Keep day one short and light. Travel fatigue and some awkwardness are normal, not a verdict.
+2. Consider your own accommodation: room to breathe and, where it applies, respect for their family.
+3. Mix holiday with ordinary life: an errand, a meal at home, a friend of theirs, a quiet evening.
+4. Build in time apart most days; lost autonomy is a known reunion strain (2.4b).
+5. Check in midway on what each of you wants more or less of. Agree beforehand that either can say "this isn't clicking" without drama.
+6. Treat a small disagreement as data: repair without contempt, turning toward each other (4.1a, 4.2d).
+7. Plan for affection, and ask ahead what is fine in public and in front of their family. Ask rather than assume where their line on physical intimacy is, and treat their line as the line.
+
+What a visit lets you observe:
+
+- How they handle fatigue, a plan going wrong or a small disagreement.
+- How they treat people who can do nothing for them.
+- Whether the video chemistry holds in the room.
+- Whether a gentle "I see it differently" keeps you both warm.
+
+**Gaps.** This branch has little on texting and apps, on defining exclusivity, or on dating more than one person.
+
+## Branch 3 · Committing
+
+**What is being read.** Each of you is picking a co-investor for decades (L1), with months of behavior to go on, plus what friends and family think (L2). Whom you choose decides much of what follows; Branch 4 is what both of you do every day afterward.
+
+### 3.1 · Whose traits matter
+
+**Findings**
+
+- **3.1a · Each partner's traits matter more than matching.** In over 23,000 married people in Australia, the UK and Germany, a partner's agreeableness, conscientiousness and emotional stability predicted the other's satisfaction. Personality similarity explained under 0.5% ([Dyrenforth et al. 2010](https://pubmed.ncbi.nlm.nih.gov/20718544/)). (Strong)
+- **3.1b · Emotional stability leads.** Across 19 samples (3,848 people), a partner's low neuroticism was the strongest personality predictor of satisfaction, followed by agreeableness, conscientiousness and extraversion; the effects are modest ([Malouff et al. 2010](https://www.infona.pl/resource/bwmeta1.element.elsevier-480424f7-da57-350f-ac32-6246bec7bd09)). (Strong)
+- **3.1c · Doubts before the wedding carry information.** Women with premarital doubts were more than twice as likely to be divorced four years later ([Lavner et al. 2012](https://pmc.ncbi.nlm.nih.gov/articles/PMC3525794)). (Moderate)
+
+**Moves**
+
+- Screen for stability, kindness and reliability first (3.1a, 3.1b), then shared life goals (3.2).
+- Watch how they handle stress, conflict and people who can do nothing for them. It previews married life, and they check the same in you.
+- Say doubts early, in words and gently; never fade out (3.1c; L3 trust).
+
+### 3.2 · The big questions
+
+Goals must match for practical reasons: you cannot half-have a child. The rows are children, faith and values, money, and where to live.
+
+**Findings**
+
+- **3.2a · Money is often couples' top disagreement** ([Dew 2007](https://doi.org/10.1007/s10834-007-9074-7)). (Not graded)
+- **3.2b · Prevention works modestly.** In a random survey of four US states, couples who took premarital education had about 31% lower odds of divorce, more satisfaction and less conflict, across income and race ([Stanley et al. 2006](https://data.zhenzhi.com/details/1/861345910), [UPI via Phys.org](https://phys.org/news/2006-06-premarital-divorce.html)). (Moderate: correlational)
+
+**Moves**
+
+- Raise the big questions in person: where to live, children, faith, money, support for both sets of parents.
+- Talk money early (3.2a). Will either of you support parents, how much and for how long? Which debts come with each of you?
+- Talk about sex before the wedding, outside the bedroom: how often each of you hopes for, who initiates, how to say "not tonight" with a counter-offer and how to hear it without sulking, what you will do if desires diverge. (derivation from 4.4c, 4.4g and 4.4i)
+- Take a premarital course before the wedding (3.2b).
+
+### 3.3 · If your faiths differ
+
+> **FIT:** Cut this node whole if the two do not differ in religion, in how much they practice or in how much they believe.
+
+**Findings**
+
+- **3.3a · Religious difference is a risk factor.** Couples who differ in religion report more conflict (Curtis & Ellison 2002, secondhand), and religious difference predicts divorce in the US and some European countries (Vaaler et al. 2009, secondhand; [Wright et al. 2016](https://link.springer.com/article/10.1007/s10680-016-9398-9)). (Moderate: correlational, mostly Western samples)
+- **3.3b · Shared practice may matter as much as shared belief.** Several studies find attendance differences predict marital quality and stability more than belief differences, though others find theology matters too. In older couples, attendance differences went with lower happiness, less shared free time, less sex and less touch ([Schafer, Kwon & Carr 2019](https://pmc.ncbi.nlm.nih.gov/articles/PMC7357957)). Couples attending together had the lowest divorce risk (Call & Heaton 1997, [summarized here](https://drum.lib.umd.edu/bitstream/1903/102/1/dissertation.pdf)). (Moderate)
+
+The risk that remains is where differing belief meets daily life: raising children, holidays, how big decisions get justified.
+
+**Moves**
+
+- **Whoever believes or practices less:** don't let your partner or their family assume more belief than you hold. It is something they are choosing you on, and a marriage will find it out (the discovery test, L3). Join their worship or practice where you honestly can, at a pace you can sustain for decades (3.3b). Never mock or undermine what they hold.
+- **Whoever believes or practices more:** ask what your partner can honestly offer instead of assuming it. (derivation from L3)
+- **Both:** say what you would hope for if you could choose (worship, prayer, children, holidays) and where your own line falls on each. Keep saying it as your views move. Honor both sets of parents' religious wishes where you can.
+
+### 3.4 · Their family and friends
+
+Kin count (L0a), and a partner's close family and friends are their support system (L1). You are assessed as an addition to the family.
+
+**Findings**
+
+- **3.4a · Approval helps.** Approval from family and friends predicts more love and commitment; the "Romeo and Juliet effect" failed to replicate ([Sinclair et al. 2014](https://econtent.hogrefe.com/doi/10.1027/1864-9335/a000181)). (Strong)
+
+**Moves**
+
+- Join the team; don't compete with it. Tell your partner what you admire about their family and show it to the family. Never make them choose between you and their family.
+- Before you meet them, ask your partner: forms of address, customs, a suitable gift, topics to avoid, affection in front of the family. Let your partner decide how and when to introduce you.
+- Show the Level 4 rows: be punctual, keep every small promise, speak plainly about your plans, respect your partner's choices in front of them.
+
+### 3.5 · Making it official
+
+**Moves**
+
+- Define "official" aloud: what exclusivity means, and who gets told.
+- Set ground rules together: how you share problems (the headline early, before it's solved, without asking for help), and what each of you needs when low (4.6).
+- Agree the standing habits in 4.9 before you need them, the first one above all: no silent verdicts.
+
+### 3.6 · If you are at a distance
+
+> **FIT:** Cut with 2.4.
+
+**Moves**
+
+- Decide near the end of a visit, after ordinary situations, not on day one (2.4a).
+- Add to "official": how often you visit, and the plan and timeline for closing the distance.
+- Closing the distance is a pressure point (2.4b, 4.8). Before it, talk through roles, money, family duties and time apart.
+
+## Branch 4 · Keeping
+
+**What is being read.** Everything, daily. A pair bond is a long repeated game between two people whose interests mostly overlap; cooperation holds while both keep investing, reciprocating and staying trustworthy (L3). This branch is for a marriage or any settled, committed couple.
+
+### 4.1 · Bids, warmth and shared humor
+
+**Findings**
+
+- **4.1a · Turn toward small bids.** Couples still married six years on had turned toward each other's bids for attention about 86% of the time; couples who divorced, about a third ([On Wisconsin](https://onwisconsin.uwalumni.com/?p=17374), on Gottman). (Moderate)
+- **4.1b · Frequency beats intensity.** Happiness tracked how often and how long people felt good more than how intensely, and intense highs carried costs ([Diener, Sandvik & Pavot 1991](https://link.springer.com/chapter/10.1007/978-90-481-2354-4_10)). (Moderate)
+- **4.1c · Shared laughter beats being funny.** Across 39 studies with over 15,000 people, being seen as funny was weakly tied to relationship satisfaction, while humor created together was strongly tied ([Hall 2017, via KU News](https://news.ku.edu/2017/02/08/relationship-success-tied-not-joking-shared-sense-humor)). (Moderate)
+- **4.1d · A partner's humor matters more to men,** in long-term couples: a partner's humor predicted men's satisfaction more than women's, across 10 studies with 2,167 people ([Hall 2019](https://www.degruyterbrill.com/document/doi/10.1515/humor-2018-0005/html)). (Moderate)
+
+**Moves**
+
+- Small things, often, are the base: turn toward bids, show affection, say what you admire (4.1a, 4.1b).
+- Keep the Level 4 rows alive. Fitness, direction, a social life and leadership keep being assessed after the wedding. (derivation from L4)
+- When something you do every day has become expected, keep it, or change it aloud before it shows; never drop it silently. (derivation from L4 dependability)
+- You don't both have to be funny (4.1c). Whoever makes fewer jokes can be a full audience: laugh freely, play along, bring back old jokes, and produce fun by planning it: games, odd dates, small surprises.
+
+### 4.2 · Influence and conflict
+
+One of you probably yields more easily and the other pushes harder; the Profile's roles table says who. Both sides read the whole node.
+
+**Findings**
+
+- **4.2a · Accepting influence is a strength.** In 130 newlywed couples followed for six years, husbands who accepted their wives' influence had happier, more stable marriages ([Gottman et al. 1998, via UW News](https://www.washington.edu/news/1998/02/20/husbands-willingness-to-be-influenced-by-wife-share-power-are-key-predictors-of-newlywed-happiness-stability-uw-study-shows/)). (Moderate: critics question the sampling and controls; [Stanley, Bradbury & Markman 2000](https://www.proquest.com/docview/219750581))
+- **4.2b · Why you yield matters more than how often.** In dating couples' two-week diaries, sacrifices made to please a partner or grow closer went with better mood and relationship quality; those made to avoid conflict or guilt went with worse mood, lower satisfaction and more breakups ([Impett et al. 2005, via Greater Good](https://greatergood.berkeley.edu/article/item/sacrificial_rights_and_wrongs/)). (Moderate) Partners sense hidden feelings during a sacrifice, and it costs them ([Impett et al. 2014](https://labsites.rochester.edu/lelab/wp-content/uploads/2020/06/Impett-et-al.-2014-The-costs-of-perceived-partner-suppression-during-relationship-sacrifice.pdf)). For people with a strongly interdependent self, more common in Asian cultures, holding back negative feelings while sacrificing felt authentic ([Le & Impett 2013](https://www.psychologicalscience.org/journals/psychological-science/0956797613475365/)). The test is whether the yielding feels freely chosen.
+- **4.2c · The start decides the end.** In 124 newlywed couples, the first three minutes of a conflict discussion predicted divorce or stability six years later ([Carrère & Gottman 1999](https://pubmed.ncbi.nlm.nih.gov/10526767/)). (Moderate)
+- **4.2d · Four patterns to avoid.** Gottman linked four patterns to divorce: criticism of character, contempt (the worst), defensiveness and stonewalling (timings in 5.1a). (Moderate: the patterns are supported; the famous 90%-plus prediction figures are disputed)
+- **4.2e · Most conflicts never get solved.** About 69% of couple conflicts are perpetual, in happy couples too ([Gottman Institute](https://www.gottman.com/blog/everything-turns-into-an-argument/)). (Moderate) Unsolved is normal; the harm comes from a problem never raised, or raised with contempt.
+- **4.2f · Avoiding conflict is survivable; losing positives is not.** Stable couples keep about five positive moves per negative one during conflict, whether their style is volatile or conflict-avoiding; couples headed for divorce average 0.8 ([Gottman research summary](https://gottmancouplesretreats.com/?p=915)). (Moderate)
+- **4.2g · Withdrawal hurts whoever does it.** Across 74 studies (14,255 people), the demand-withdraw pattern went with lower satisfaction, less intimacy and poorer communication (r = .36), equally harmful whichever partner withdrew ([Schrodt et al. 2014](https://informahealthcare.com/doi/full/10.1080/03637751.2013.813632)). (Strong for the link; the direction is unclear)
+
+**Moves**
+
+Assertive means direct, not loud. Level 4's row is assertiveness with kindness: being direct, leading plans, holding ground calmly. Neediness is mood and choices bending to keep the other person's approval (1.2a); withholding opinions so nothing can go wrong drifts toward it.
+
+| Domain | Your stance |
+| --- | --- |
+| Their own choices: body, work, family duties, faith | Offer your view once if it matters; then back their choice fully |
+| Shared decisions: plans, money, where to live, children | State your view and your reason plainly; decide together |
+| Your values and boundaries: honesty, how you are treated, what you believe | Hold them calmly; explain without defending |
+| Small things | Yield freely, and mean it |
+
+If you tend to yield:
+
+- **Say it once.** "Can I tell you what I think?" Then your view and one reason, in two or three sentences, and: "That's how I see it. It's your call, and I'm with you either way." Then be with them either way. If they push back hard, don't repeat it louder; say "Let's both think about it" and return another day.
+- **Before you yield, ask:** am I giving way because I agree, because it matters more to them than to me, or because I fear their reaction? The first two are love. The third, as a habit, is the neediness 1.2a warns about (4.2b).
+- Being moved by your partner's reasons is good; having none of your own to offer is not (4.2a).
+
+If you tend to push:
+
+- **Open softly, on one topic** (4.2c).
+- **Name the act, not the person; agree with the part you can; say what you admire, often.** These answer criticism, defensiveness and contempt. (derivation from 4.2d)
+- **Let your partner's reasons move you** (4.2a).
+- **If your partner shuts down, pause, and return another day.** (derivation from 4.2d and 4.2g)
+
+Both of you:
+
+- **Expectations as requests, early.** Say a wish within a few days, softly, as one sentence: "Could we...?" rather than "You never...". An expectation spoken is a request; unspoken, it becomes a grievance. (derivation from 4.2c, 4.2d and 5.1d)
+- **Never use a confidence as a weapon.** What your partner shared while vulnerable stays out of every argument (L3).
+- **Point assertiveness at problems, never at your partner** (L4c).
+
+### 4.3 · Love's three systems: desire, romance, attachment
+
+**Findings**
+
+- **4.3a · Three linked systems.** Love runs on three linked systems, the proximate machinery behind Levels 1 and 2 ([Fisher et al. 2002](https://helenfisher.com/defining-the-brain-systems-of-lust-romantic-attraction-and-attachment/), building on Fisher 1998, not opened). Desire starts mating, romance focuses it on one partner, and attachment keeps two people raising children together. Each changes on its own schedule and needs its own upkeep. The systems feed each other: sex can tip someone into romantic love, and orgasm releases the attachment chemicals ([Fisher](https://helenfisher.com/?p=13)).
+
+| System | What it does | Chemistry linked to it | Over the years | What feeds it | Evidence |
+| --- | --- | --- | --- | --- | --- |
+| Desire (lust) | Seeks sex with any suitable partner | Estrogens, androgens | Usually declines, but not for everyone | Novelty, variety, feeling desired, a responsive partner | Moderate |
+| Romantic love (attraction) | Focuses mating energy on one person: craving, intrusive thoughts | Dopamine (the VTA reward region), norepinephrine; lower serotonin | The anxious, obsessive edge fades; the intensity can stay | Shared novelty, affection, sex, thinking well of each other | Strong in new love; Moderate in long-term love |
+| Attachment (pair bond) | Calm, security, raising children as a team | Oxytocin, vasopressin | Deepens with time | Reliability, comfort, touch, turning toward bids | Moderate for the behavior; Weak for the human chemistry |
+
+- **4.3b · Separable but linked.** Love can exist without desire and desire without love, but the links run both ways, especially in women: romantic love can create desire, not only follow it ([Diamond 2003](https://scilit.com/publications/c3b3c89e7a5b2f69c89aa6fa88280685), [2004](https://www.psychologicalscience.org/journals/current-directions/j.0963-7214.2004.00287.x/)). (Moderate) Desire is not fixed: a responsive partner raises it (4.4b).
+- **4.3c · Romance resembles addiction.** Early love engages the same dopamine regions as drugs, with craving, tolerance, withdrawal and relapse ([Fisher et al. 2016](https://pmc.ncbi.nlm.nih.gov/articles/PMC4861725)). (Moderate for the brain overlap) "Needing a higher dose" is an analogy drawn from these symptoms, not a tested mechanism.
+- **4.3d · Oxytocin is not the whole story.** Prairie voles gene-edited before birth to lack oxytocin receptors still formed pair bonds, although blocking oxytocin in adult voles had abolished bonding ([Berendzen et al. 2023, via NPR](https://www.npr.org/sections/health-shots/2023/01/27/1152009605/prairie-voles-oxytocin-love-hormone-bonding-study)). The human oxytocin-raises-trust finding replicates poorly ([Nave, Camerer & McCullough 2015](https://pubmed.ncbi.nlm.nih.gov/26581735/)). Attachment is solid in behavior; its chemistry has backups. (Weak for the human chemistry)
+- **4.3e · Intense love often lasts.** In a random US sample, 40% of people married over 10 years were "very intensely in love"; in a New York sample, 29% ([O'Leary et al. 2012](https://researchconnect.stonybrook.edu/en/publications/is-long-term-love-more-than-a-rare-phenomenon-if-so-what-are-its-/)). (Moderate: self-report) What usually fades is the obsessive edge.
+- **4.3f · A long-married brain can respond like new love.** In 17 people married an average of 21 years and still intensely in love, the VTA responded to the spouse's photo much as in new love, alongside attachment regions. VTA activity tracked romantic-love scores and felt closeness ([Acevedo et al. 2012](https://pmc.ncbi.nlm.nih.gov/articles/PMC3277362)). (Moderate: small, affluent sample; novelty not measured)
+- **4.3g · Novelty is the best-supported fuel.** Lasting intense love went with shared novel and challenging activities, affection and sex, positive thoughts about the partner and thinking of them when apart (O'Leary et al. 2012, in 4.3e). Novel, exciting activities raised relationship quality in experiments (Aron et al. 2000, not opened) and sexual desire in couples together over two years ([Muise et al. 2019, via York University](https://www.yorku.ca/research/2019/10/04/broadening-horizons-key-to-romantic-satisfaction-new-research-finds-2/)). Partners playing novel games together showed more reward-region activity than in routine games ([Xu et al. 2014](https://doaj.org/article/1ba10c463f58451198d1aaa410f2b1ab), smokers). (Moderate) The "shaky bridge" arousal study replicates poorly. That novelty keeps the married VTA active is an inference: the scans and the novelty data come from different studies.
+- **4.3h · Expect intensity to change, not die.** Across 25 studies, romantic love (intensity, engagement, sexual interest) went with satisfaction in short and long relationships, while obsession (anxiety, doubt, intrusive thoughts) went with lower satisfaction in long ones ([Acevedo & Aron 2009, via APA](https://www.apa.org/news/press/releases/2009/03/romance-relationships)). (Moderate) When the can't-get-enough phase calms, it is the anxious edge fading, not the love.
+
+**Moves**
+
+When the spark feels quieter, find which system is quiet and feed that one:
+
+- **Desire:** novelty, feeling desired, a responsive partner (4.4).
+- **Romance:** new and challenging things together, affection, saying what you admire (4.3g, 4.5).
+- **Attachment:** reliability, turning toward bids, comfort (4.1a).
+
+Keep doing new things together; it feeds both romance and desire (4.3g). The early can't-get-enough stage is romance at full volume. Expect its anxious edge to calm (4.3h), and feed all three deliberately.
+
+### 4.4 · Desire and sex
+
+Several findings here were studied on wives or on women and are stated as the research states them. If faith or values keep physical intimacy for marriage, this node applies to married life.
+
+**Findings**
+
+- **4.4a · Desire must come with commitment and whole-person valuing.** In 69 newlywed couples, a husband valuing his wife's body went with her higher satisfaction only when he also valued her other qualities and she saw him as committed; otherwise it went with lower satisfaction ([Meltzer & McNulty 2014](https://pmc.ncbi.nlm.nih.gov/articles/PMC3964620)). Two more newlywed studies found the same commitment rule ([Meltzer, McNulty & Maner 2017](https://link.springer.com/article/10.1007/s10508-015-0622-1)). (Moderate)
+- **4.4b · Attentiveness raises desire once committed.** A partner's responsiveness increased sexual desire, more strongly in women, by making her feel special and him seem a valuable mate ([Birnbaum et al. 2016](https://cris.biu.ac.il/en/publications/intimately-connected-the-importance-of-partner-responsiveness-for/)). From a stranger, the same attentiveness can read as manipulative ([Birnbaum, via Israel21c](https://www.israel21c.org/?p=79656)). (Moderate)
+- **4.4c · Variety, mood-setting and sexual talk.** In 38,747 people together three years or more, the sexually satisfied had more variety, set a mood and talked about sex. Over a third kept passion alive after 10 to 20 years; both satisfied and dissatisfied couples read sex advice, but the satisfied ones tried it ([Frederick et al. 2017, via EurekAlert](https://www.eurekalert.org/pub_releases/2016-02/cu-cue022416.php)). (Moderate: correlational)
+- **4.4d · Being desired is central.** Women's fantasies contain more themes of being the object of someone's desire than men's, regardless of attractiveness ([Bogaert et al. 2015](https://aminer.org/pub/55a6ae6665ce054aad70db1a/gender-differences-in-object-of-desire-self-consciousness-sexual-fantasies)). (Moderate)
+- **4.4e · A fantasy is not a wish.** In 1,516 Quebec adults, 64.6% of women had fantasized about being sexually dominated. About half of women with submission fantasies did not want them in real life, and women separated fantasy from wish more than men did ([Joyal et al. 2015, via The Week](https://theweek.com/articles/442451/relax-sexual-fantasies-arent-that-strange); [sample](https://www.newswise.com/articles/sexual-fantasies-are-you-normal)). (Moderate)
+- **4.4f · Men's drive is higher on average, with large overlap.** A review of over 150 studies found men's sex drive stronger on every measure, with no contrary findings ([Baumeister et al. 2001](https://acnpsearch.tweb-dev.unibo.it/singlejournalindex/82985695)). In some couples she wants more. (Strong for the average)
+- **4.4g · The gap is normal and tends to widen.** In 170 students, women's desire fell with relationship length while men's stayed high ([Murray & Milhausen 2012, via Live Science](https://www.livescience.com/18233-women-lose-sexual-desire.html)). In two newlywed studies, wives' desire declined and husbands' did not on average; a first baby deepened the gap, but childless couples diverged too. Frequency held, and wives' falling desire predicted both spouses' falling marital satisfaction ([McNulty et al. 2019](https://experts.mcmaster.ca/scholarly-works/3038756), [PsyPost](https://www.psypost.org/a-divergence-of-sexual-desires-in-newlywed-couples-predicts-lower-marital-satisfaction/)). (Moderate)
+- **4.4h · Sex leads, not just follows.** In a national sample of US newlyweds (N = 2,104), a drop in sexual satisfaction predicted a later drop in relationship satisfaction, not the reverse ([Park et al. 2023](https://ps.psychopen.eu/index.php/ps/article/view/11869)). Among disagreement topics, money still predicted divorce more strongly than sex (4.8b). (Moderate)
+- **4.4i · Mismatches are near universal; handling them is the skill.** In one study, 80% of people had a desire mismatch with their partner in the past month ([Day et al., via Psychology Today](https://www.psychologytoday.com/us/blog/the-passion-paradox/201504/when-your-partner-wants-do-it-you-dont)). In 44 long-term couples, people motivated to meet a partner's sexual needs without keeping score (sexual communal strength) kept their own desire over four months while others' declined; in another study, their partners were more satisfied and committed three months later ([Muise et al. 2013, via In-Mind](https://in-mind.org/node/749)). (Moderate)
+- **4.4j · More is not always better.** In over 30,000 people, well-being rose with frequency up to once a week, then flattened ([Muise et al. 2016, via Scientific American](https://www.scientificamerican.com/article/keeping-up-with-the-joneses-in-bed/)). Couples told to double their frequency gained nothing ([HuffPost summary](https://huffingtonpost.co.uk/entry/sexual-frequency_b_8636622)). (Moderate: correlational)
+- **4.4k · The partner who wants more tends to underestimate the other's desire.** In three studies of established couples, men underperceived their partner's desire, more so on days they feared rejection; the bias follows whoever has higher desire, not gender itself ([Muise et al. 2016](https://pubmed.ncbi.nlm.nih.gov/27176775/)). Reading a partner's high desire accurately went with both partners feeling more satisfied ([HuffPost](https://www.huffingtonpost.ca/https%3A%2F%2Fwww.huffingtonpost.ca%2F2016%2F05%2F18%2Fmen-women-mood-for-sex_n_10024864.html)). (Moderate)
+- **4.4l · Sexless marriages are common, and not all unhappy.** In 2021–2024, 15% of married Americans aged 25 to 64 had sex no more than twice a year, up from 7% in the 1990s; 13% among regular churchgoers against 18% among others. Only 11% of them called their marriage "not too happy" ([IFS](https://ifstudies.org/blog/does-parenthood-really-ruin-couples-sex-lives)). People in sexless marriages were more likely to have considered divorce ([Donnelly](https://www.myjoyonline.com/when-sex-leaves-the-marriage)). (Moderate) A risk sign, not a sentence.
+
+**Moves**
+
+- Pair desire with admiration: say what you desire about your partner and what you admire beyond their body. (derivation from 4.4a, which studied wives)
+- Show desire openly, and be attentive outside the bedroom. (derivation from 4.4b and 4.4d)
+- Talk about desire in calm moments outside the bedroom, and try what you talk about (4.4c).
+- Unsure whether your partner is in the mood? Ask warmly instead of guessing (4.4k).
+- Protect it. Aim for about weekly (4.4j); keep touch going on days without sex; be willing to meet each other's needs without keeping score, while either of you can always decline (4.4i). Whoever wants less: say "not tonight" with a counter-offer. Whoever wants more: hear it without sulking. (derivation from 4.4g, 4.4i and 4.4j)
+- Treat a dip of more than a month as a topic, not a verdict. If a gap lasts more than a few months, see a sex therapist together, early. (derivation from 4.4h and 4.4l; the intervals are guesses)
+
+### 4.5 · Compliments and admiration
+
+**Findings**
+
+- **4.5a · Plain reassurance bounces off.** A positive statement far from self-belief triggers counterarguments; people low in self-esteem felt worse after repeating "I'm a lovable person" ([Wood et al. 2009](https://pubmed.ncbi.nlm.nih.gov/19493324/)). (Weak: two replications found no effect, [Flynn & Bordieri 2020](https://contextualscience.org/node/29886))
+- **4.5b · Compliments land when given lasting meaning.** People low in self-esteem who described what a partner's compliment meant for them and the relationship felt better and more secure, still two weeks later ([Marigold et al. 2007](https://pubmed.ncbi.nlm.nih.gov/17279847/)). (Moderate: student couples)
+- A compliment on a partner's body helps only alongside valuing the rest of them (4.4a).
+
+**Moves**
+
+- Give your view as yours, specific, true and not inflated: "I can only tell you what I see." (derivation from 4.5a)
+- When a compliment is brushed off, don't debate or escalate: "You don't have to agree. I'm just telling you how I see you." (derivation from 4.5a)
+- Make it lasting: tie compliments to time and to the person ("I've thought that since the day we met"), and now and then ask what one meant to them. (derivation from 4.5b)
+- Let actions carry it: how you look at them, touch them and light up around them (4.7f).
+
+### 4.6 · Support when one of you is low
+
+One of you is low or has gone quiet, and the other is supporting. The Profile's roles table says which way it usually runs; both sides read the whole node.
+
+**Findings**
+
+- **4.6a · Good support does both, in order:** comfort, reassurance and practical help in adversity; then encouragement, help with planning and availability without hovering once the person is ready. Support that ignores what the person wants raises stress ([Feeney & Collins 2015](https://pmc.ncbi.nlm.nih.gov/articles/PMC4356946)). (Moderate)
+- **4.6b · Help works best unnoticed.** Bar-exam takers' distress rose least on days of support they didn't notice (Bolger et al. 2000); in 85 couples, effective support downplayed helper roles and kept the spotlight off the problem ([Howland & Simpson 2010](https://socialinteractionlab.psych.umn.edu/sites/socialinteractionlab.psych.umn.edu/files/files/2010/2010/Howland%2520%2526%2520Simpson%2520%2528PS%252C%25202010%2529.pdf), which also reports Bolger). (Moderate)
+- **4.6c · Caring reminders work; pressure doesn't.** Encouragement and reminders that seek agreement went with behavior change and better mood; pressure and guilt didn't change behavior, worsened mood and went with hiding the habit ([Scholz et al. 2021](https://www.frontiersin.org/journals/psychology/articles/10.3389/fpsyg.2020.613546/full)). (Moderate)
+- **4.6d · Endless problem-talk can deepen the low.** Rehashing problems with a close friend built closeness but predicted more anxiety and depression in girls ([Rose et al. 2007, via EurekAlert](https://www.eurekalert.org/news-releases/499384)). (Weak for adults)
+- **4.6e · The threshold for more than a low stretch.** NIMH describes depression as symptoms most of the day, nearly every day, for at least two weeks: low mood or lost interest, plus things like sleep and appetite changes, hopelessness, guilt and withdrawal ([NIMH](https://www.nimh.nih.gov/health/publications/depression)). (Not graded: a clinical description)
+
+**Moves**
+
+Before the next low stretch, on a good day. The person who goes low knows their pattern better than any study.
+
+1. Ask: "When you're in one of those stretches, what helps and what doesn't?" How much contact, advice or company, and which reminders feel caring (4.6a, 4.6c).
+2. Agree a minimum signal, such as one short daily message ("low, but okay").
+3. Plan for both of you being down at once: lower expectations, keep the minimum signal, no big conversations.
+
+During a low stretch, if you are supporting:
+
+1. Comfort first, with no deadline: "Take the time you need. I'm here." (4.6a)
+2. Look after the basics quietly and fold help into ordinary talk; one warm reminder, said once (4.6b, 4.6c).
+3. Listen fully, then turn gently to one next step or to something else (4.6d).
+4. Once they are ready, encourage and help plan, without taking over or hovering (4.6a).
+
+If you are the one who goes quiet: say on a good day what helps, send the minimum signal, and say when you are ready for help. (derivation from 4.6a)
+
+When it is more than a low stretch:
+
+- Don't push professional help during ordinary lows; keep it as a safety net. The threshold is 4.6e.
+- Say it once, then leave the door open: "I'm worried about you. If you ever want to talk to someone outside all this, I'll help you find them." The decision is theirs.
+- Danger overrides everything: if they talk about ending their life or are in danger, help them contact local emergency or crisis services immediately.
+
+### 4.7 · Gifts and gestures
+
+**Findings**
+
+- **4.7a · Asked-for gifts feel more thoughtful.** Across five studies, recipients appreciated gifts they had asked for more than unrequested ones; givers expected no difference ([Gino & Flynn 2011, via Stanford GSB](https://www.gsb.stanford.edu/faculty-research/publications/give-them-what-they-want-benefits-explicitness-gift-exchange)). (Moderate: mostly wish-list gifts, North American samples)
+- **4.7b · Price doesn't buy appreciation.** In three studies, givers expected pricier gifts to be appreciated more; recipients reported no difference ([Flynn & Adams 2009, via Stanford GSB](https://www.gsb.stanford.edu/insights/research-confirms-its-thought-counts)). (Moderate)
+- **4.7c · A little mystery stretches the glow.** People given a small unexpected gift stayed happier longer when its reason was hard to work out ([Wilson et al. 2005](https://stafforini.com/works/wilson-2005-pleasures-uncertainty-prolonging/)). (Moderate) Unpredictable timing helps; uncertainty about your interest never does (1.2c).
+- **4.7d · Concentrate, vary, don't repeat.** Five kind acts done in one day raised happiness; the same five spread across a week did not ([Lyubomirsky, Sheldon & Schkade 2005, via Greater Good](https://ggia.berkeley.edu/practice/36)). Varied kind acts beat one act repeated (Sheldon, Boehm & Lyubomirsky 2012, [as reported by Fritz & Lyubomirsky](https://www.escholarship.org/content/qt1m3343gh/qt1m3343gh.pdf)), and variety plus continued appreciation slowed adaptation to a positive change ([Sheldon & Lyubomirsky 2012](https://escholarship.org/content/qt1nr1250m/qt1nr1250m.pdf)). (Moderate)
+- **4.7e · Money doesn't make it grand.** Men who spent $2,000–4,000 on an engagement ring had about 1.3 times the divorce rate of those who spent $500–2,000; among women, weddings over $20,000 went with more divorce (Francis-Tan & Mialon 2015, via [NBC News](https://www.nbcnews.com/better/business/diamonds-aren-t-forever-why-cheaper-engagement-rings-may-mean-ncna892266) and [Psychology Today](https://www.psychologytoday.com/intl/blog/the-myths-of-sex/202402/the-bigger-the-bling-the-shorter-the-marriage)). (Moderate: correlational)
+- **4.7f · Actions can carry more than words.** Among 513 Chinese adults, women preferred sweet actions over sweet words and rated partners who acted as warmer and more trustworthy ([Shu & Zeng 2025, via PsyPost](https://www.psypost.org/study-finds-women-tend-to-favor-sweet-actions-over-sweet-words-in-romantic-partners/)). (Moderate: imagined scenarios)
+- **4.7g · Couples run on need, not tit-for-tat.** In communal relationships people give in response to needs; in exchange relationships, to repay benefits ([Clark & Mills 1979](https://clarkrelationshiplab.yale.edu/sites/default/files/files/Interpersonal%20attraction%20in%20exchance%20and%20commual%20relationships.pdf)). (Strong for the distinction)
+
+**Moves**
+
+Small things often are the base (4.1); a grand gesture is rare punctuation at a turning point.
+
+Small gifts:
+
+- **Ask what they like.** It moves the surprise rather than spending it: they may expect a gift someday, but not which day or why. (derivation from 4.7a and 4.7c)
+- **Pick micro-occasions.** The end of a hard week, a small win they told you about. Only you know these, so they can't be predicted (4.7c).
+- **No schedule.** The same date every month turns a gift into an expectation. (derivation from 4.7c and 4.7d)
+- **Wait a couple of weeks after they mention wanting something.** The next day reads as a box ticked; two weeks later reads as remembered. (derivation from 2.2a and 4.7c; the two-week gap is a guess)
+- **Modest and well-timed beats big** (4.7b). A one-line card that names the occasion is enough, and bringing it yourself beats having it delivered.
+
+Grand gestures. A gesture is grand when it clears all three bars; a small one clears one. (derivation from L3 and L5)
+
+| Bar | What counts | What doesn't |
+| --- | --- | --- |
+| Costly to fake (L3) | Time, travel, effort, a skill or a change in yourself, with a cost they can see | Money alone (4.7b, 4.7e) |
+| Touches their core (L5) | What they hold dearest | A passing preference |
+| Unasked-for | Outside your routine; a moment only you would know | A fixed date or a schedule |
+
+- **A handful a year at most,** at turning points or when something big hits your partner or their family. (derivation from 4.1b and 4.7d; "a handful a year" is a guess)
+- **Pay in effort, not money** (4.7b, 4.7e, 2.3b).
+- **Leave nothing to repay:** modest, no ask attached, nothing implied about what you expect back. (derivation from 4.7g)
+- **Never on a schedule.** Repeated, a grand gesture becomes an expectation (4.7d).
+- **Keep the scale in step with the stage** (2.3a).
+
+### 4.8 · Pressure points
+
+Moving in or closing a distance, money, a first baby and outside stress speed up both routes in 5.1.
+
+**Findings**
+
+- **4.8a · Money stress strains couples through mood.** Economic pressure raises each partner's distress, which raises conflict; mutual support and good joint problem-solving weaken those links ([Conger et al. 1999](https://searchworks.jioinstitute.edu.in/articles/asx__1772262)). The pattern holds across ethnic groups and outside the US ([Masarik et al. 2016](https://escholarship.org/uc/item/5n29c8gs)). (Strong)
+- **4.8b · Money fights outweigh the rest.** In 4,574 couples, financial disagreements predicted divorce more strongly than any other kind of disagreement, for wives and husbands ([Dew et al. 2012](https://scholarsarchive.byu.edu/facpub/4526)). For women, arguments about sex also predicted it ([CTV News](https://www.ctvnews.ca/business/fighting-over-money-is-a-top-predictor-of-divorce-study-shows-1.1369392)). Outside stress drains the energy a relationship needs ([APA Monitor](https://www.apa.org/monitor/2013/04/marriage)). (Strong for money)
+- **4.8c · The first baby is the classic pressure point.** Among 43 couples who became parents, 67% of the wives reported falling marital satisfaction, against 49% of childless wives; a strong marital friendship buffered the fall ([Shapiro, Gottman & Carrère 2000, via APA Monitor](https://www.apa.org/monitor/jan01/parenthood)). (Moderate)
+
+**Moves**
+
+- **Prepare for each pressure point.** Before moving in or closing a distance, the wedding and a first baby, talk through roles, money, family duties and time apart. Take a couples' course before the first child. (derivation from 4.8c, and from 3.2b by analogy with the premarital course)
+- **Under money pressure, support each other and treat it as a joint problem** (4.8a).
+- **Hold a check-in before each transition,** and watch for logistics crowding out everything else (5.1).
+
+### 4.9 · Standing habits
+
+1. **No silent verdicts.** The danger is a verdict formed in silence. Promise each other: before either of you decides it can't work, say so aloud and agree a set period of real effort, with outside help if needed. (derivation from 5.1d and 3.1c)
+2. **A weekly check-in.** Twenty to thirty minutes at a fixed time: what went well, one thing that bothered each of you, one thing each needs next week. Small things get said while they are small. (derivation from 5.1d and 5.1e; the weekly format is a guess)
+3. **Feed warmth when nothing is wrong.** The late route in 5.1a is a shortage of positives, not a surplus of fights: turn toward bids, show affection, say what you admire, keep doing new things (4.1, 4.3, 4.5).
+4. **Walls and windows.** Glass's image: a window between the two of you, walls toward everyone else. Bring relationship worries to each other first, keep no secret friendships, and tell each other when someone is getting close. (derivation from 5.2a)
+5. **Get help early, and review yearly.** Treat counseling as a check-up at the first gridlocked topic or the first month of distance, not as a last resort. Once a year, read Branch 5 together and check the early signs. (derivation from 3.2b and the slow timeline in 5.1a; the yearly review is a guess)
+
+## Branch 5 · Strain and endings
+
+**What is being read.** Whether the two of you are still investing. Loving couples rarely end from one blow. Warmth drains away, or conflict turns contemptuous; silence, a fading sex life and sometimes an affair are how the drain shows, and the pressure points in 4.8 speed it up. This branch can be reached from any stage.
+
+### 5.1 · The two routes
+
+| Stage | Quiet route | The move that stops it | Loud route | The move that stops it |
+| --- | --- | --- | --- | --- |
+| 1 | A setback or a busy stretch | Keep the agreed minimum signal (4.6) | A disagreement | Soft start, one topic at a time (4.2c) |
+| 2 | Small things go unsaid | Say it within days, as a request (4.2) | Harsh start-up, criticism of character | Name the act, not the person |
+| 3 | Warmth fades: fewer bids, less touch | Weekly check-in, new things together (4.9, 4.3g) | Defensiveness | Agree with the part you can |
+| 4 | Desire fades and sex goes quiet | Talk about desire, not around it (4.4) | Contempt, the worst of the four | Say what you admire, often (4.5) |
+| 5 | Parallel lives; someone else listens | Walls and windows (4.9) | Stonewalling: one of you shuts down | Pause, and return another day |
+| End | Late divorce, about 16 years in (Gottman's emotionally disengaged couples) |  | Early divorce, about 5.6 years in (Gottman's openly hostile couples) |  |
+
+A sexless marriage and an affair sit late on the quiet route; its cheapest exit is the second stage, when small things first go unsaid. (derivation from 5.1a, 5.1b and 5.2a; the order of the stages is a guess)
+
+**Findings**
+
+- **5.1a · Two routes, two timings.** In 79 couples followed for 14 years, hostility during conflict predicted early divorce, while a lack of positive emotion predicted later divorce. The late group were "alienated and avoidant" ([Gottman & Levenson 2000, via UW News](https://washington.edu/news/?p=9646)). Couples with the four patterns divorced 5.6 years after the wedding on average, the emotionally disengaged 16.2 ([Gottman Institute](https://www.gottman.com/blog/research/)). (Moderate: one small sample, analysed after the fact)
+- **5.1b · Lost warmth, not more fights.** In 168 couples followed for 13 years, divorcing couples were set apart by disillusionment: less love, less affection, less belief that the spouse is responsive, more ambivalence. Rising negativity explained little ([Huston et al. 2001](https://pubmed.ncbi.nlm.nih.gov/11220443/)). Those who divorced after seven years had been the most affectionate newlyweds, and their affection fell steeply in year one ([Health24 on Huston](https://www.health24.com/Sex/News/Are-you-heading-for-divorce-20120721)). Whirlwind, idealized courtships were the most exposed ([Psychology Today](https://www.psychologytoday.com/us/articles/200001/will-your-marriage-last)). (Moderate)
+- **5.1c · A happy start is no shield.** Among 136 couples satisfied through their first four years, those divorced by year ten had shown more anger, contempt and blame and less support as newlyweds, with equal commitment ([Lavner & Bradbury 2012](https://zendy.io/pdf-viewer/10.1037/a0025966), [summary](https://www.huffpost.com/entry/why-do-happy-newlyweds-ev_b_1269205)). (Moderate)
+- **5.1d · Unsaid things fuel the quiet route.** Couples headed for late divorce "stifle things and do not raise issues" ([Gottman, via UW News](https://washington.edu/news/?p=9646)). (Moderate) Unspoken doubts before a wedding point the same way (3.1c).
+- **5.1e · What people say ended it.** Among 886 divorcing parents, the top reasons were "growing apart" (55%) and "not able to talk together" (53%) ([Hawkins et al. 2012](https://scholarsarchive.byu.edu/facpub/5121)). Among 52 divorced people, lack of commitment (75%), infidelity (60%) and conflict (58%) led; the usual final straws were infidelity, domestic violence and substance use ([Scott et al. 2013](https://pmc.ncbi.nlm.nih.gov/articles/PMC4012696)). A national US sample named infidelity, incompatibility, drinking or drugs, and growing apart ([Amato & Previti 2003, via IFS](https://ifstudies.org/blog/reasons-people-give-for-divorce)). An affair is one common route, not a required step. (Moderate: recalled after the fact)
+- **5.1f · Wives usually end marriages, but not dating relationships.** Women initiated 69% of divorces, while dating breakups were gender-neutral; married women rated their relationships lower than married men did ([Rosenfeld 2015, via ASA](https://sciencedaily.com/releases/2015/08/150822154900.htm)). (Moderate: 92 divorces) What works in courtship can stop working once roles and housework arrive.
+- Also in play: most conflicts are never solved (4.2e), stable couples keep five positives per negative (4.2f), withdrawal hurts whoever does it (4.2g), and a drop in sexual satisfaction leads a drop in the relationship (4.4h).
+
+**Moves**
+
+Watch for the early signs, and make the first move while it is cheap. The Profile records your exposure to each route.
+
+| Route | Early signs | First move |
+| --- | --- | --- |
+| Quiet drift | Small news goes unshared; complaints get rehearsed in your head; calls feel like duty; less touch and affection | Say small things within days (4.2); keep the weekly check-in (4.9); feed warmth when nothing is wrong (4.1) |
+| Loud escalation | Criticism of character, sarcasm, eye-rolls, defensiveness | Soft start, one topic, early repair (4.2) |
+| Desire gap | One of you stops initiating; "no" becomes the default; sex stops being talked about | Talk about expectations early (3.2); treat a dip as a topic, not a verdict (4.4) |
+| Slide into an affair | Confiding relationship worries to someone else; a friendship you don't mention | Keep confidences inside the two of you; mention anyone getting close (5.2) |
+| Pressure points | Logistics crowd out everything else; money arguments; both depleted at once | A check-in before each transition (4.8) |
+
+### 5.2 · Affairs
+
+**Findings**
+
+- **5.2a · Affairs happen in good marriages, through friends.** In US survey data, 20% of men and 13% of women had had sex outside their marriage; attending religious services was the one factor that lowered the odds for both sexes ([Wang, IFS](https://ifstudies.org/blog/who-cheats-more-the-demographics-of-cheating-in-america)). In Glass's research, 56% of men and 34% of women in affairs called their marriages happy ([Psychology Today](https://www.psychologytoday.com/us/articles/201207/promise-promiscuity)). Of 210 unfaithful partners she treated, 82% began with someone who was at first "just a friend," and secret emotional intimacy was the first warning sign ([Glass 2003, excerpt](https://valsec.barnesandnoble.com/w/not-just-friends/shirley-p-glass/1100623194)). (Weak to Moderate: clinical samples, older data) For people who would never cheat on impulse, the risk is a slide.
+
+**Moves**
+
+- Keep walls and windows (4.9).
+- When someone besides your partner starts hearing your relationship worries, bring them to your partner first, and mention the friendship. (derivation from 5.2a)
+
+### 5.3 · Doubts and deciding
+
+**Moves**
+
+- Say doubts early, in words and gently; never fade out (3.1c; L3 trust).
+- When you start to think it can't work, say so aloud and agree a period of real effort, with help, before deciding (4.9, no silent verdicts).
+- Get help at the first gridlocked topic or the first month of distance (4.9).
+- If the other person has declined or ended it, that ends the pursuit (Ground rules). Go to 5.4.
+
+### 5.4 · If it ends
+
+Friendship after a breakup is possible, though thinner than the closeness before it. How the relationship ends decides most of the odds. This node is about ending well and accepting it; it is not for winning someone back against their wishes.
+
+**Findings**
+
+- **5.4a · Common but thinner.** About 60% of people stay friends after a romantic split (Griffith, [via Greater Good](https://greatergood.berkeley.edu/article/item/how_men_and_women_can_be_friends)). Ex-partner friendships tend to be less supportive and trusting than never-romantic ones, most when the breakup wasn't mutual. (Moderate)
+- **5.4b · Commitment helps.** In 143 young adults followed through a breakup, higher commitment before it predicted more closeness after it ([Tan et al. 2015](https://eld.bl.uk/catalog/100062708315_0x000001)). (Moderate)
+- **5.4c · Friends first predicts friends after** (Metts, Cupach & Bejlovec 1989, secondhand via [this overview](https://bakadesuyo.com/?p=18762); Schneider & Kenny 2000, via [a textbook summary](https://digfir-published.macmillanusa.com/reflect3e/reflect3e_ch11_20.html)). (Moderate)
+- **5.4d · How it ends matters.** Mutual endings in a positive tone predicted friendship; avoidance and withdrawal worked against it; ending by neglect, unsupportive networks and new partners were barriers (Metts et al. 1989 and Hill, Rubin & Peplau 1976, both secondhand via the overview in 5.4c; [Busboom et al. 2002](https://zendy.io/title/10.1111/1475-6811.00014)). (Moderate)
+- **5.4e · Why you stay friends matters.** Staying friends for security or practical reasons went with better outcomes; lingering romantic hope went with heartbreak, depression, jealousy and trouble finding someone new ([Griffith et al. 2017](https://zendy.io/title/10.1111/pere.12197); [summary](https://www.psychologytoday.com/us/blog/the-psychology-relationships/202111/should-you-stay-friends-ex)). (Moderate)
+
+| Factor | Effect on friendship afterwards | From |
+| --- | --- | --- |
+| Friends before the romance | Friends first predicts friends after | 5.4c |
+| Commitment and satisfaction before the end | Higher commitment predicted more closeness afterwards | 5.4b |
+| A mutual, kind ending, in words | Predicts friendship | 5.4d |
+| Ending by going quiet or by neglect | Works against it | 5.4d |
+| Lingering romantic hope | Goes with heartbreak, jealousy and trouble finding someone new | 5.4e |
+| Support from family and friends | Unsupportive networks are a barrier | 5.4d |
+| A new partner later | A known barrier to friendship quality | 5.4d |
+
+Realistic version: warm, occasional contact, not the old closeness. (derivation from 5.4a and 5.4d)
+
+**Moves**
+
+- **Agree how you would end:** spoken, kind and decided together (5.4d).
+- **Say doubts early, in words.** Fading out is the ending style that blocks friendship (5.4d).
+- **Take a gap first:** little contact until neither holds romantic hope, then try friendship (5.4e; the length of the gap is untested).
+- **Where families are involved, tell them together,** as a joint decision, so neither side blames the other.
+- **Let it shrink when either of you finds a new partner;** it is a known barrier (5.4d).
+
+---
+
+# Part 3 · Reference
+
+## Myths
+
+Popular claims from pickup and pop psychology, with their status and the place in the tree that settles each one. Prune them before you build on them.
+
+| Claim | Status | See |
+| --- | --- | --- |
+| "Alpha/beta" ranks, from wolves | Weak | 1.3a, L4c |
+| Women want "bad boys" when fertile | Weak | 1.3b |
+| Women only care about money | Overstated | L4d |
+| Nice guys finish last | Wrong as stated | L4c |
+| Opposites attract | Not supported | 2.1a |
+| Playing hard to get works | Mostly wrong | 1.2b, 1.2c |
+| Pheromone sprays | Not supported | 1.1b |
+| Be seen with women, she'll copy | Partly true | 1.2d |
+| "Happy wife, happy life": just give in | Overstated | 4.2a, 4.2b |
+| Tell her she's beautiful until she believes it | Mostly wrong | 4.5a, 4.5b |
+| When the dopamine fades, the love is over | Overstated | 4.3e, 4.3g |
+| Oxytocin is the love hormone | Overstated | 4.3d |
+| Strong couples don't fight | Wrong as stated | 4.2e, 4.2f |
+| Most marriages end because of cheating | Overstated | 5.1e |
+| Happy marriages are affair-proof | Wrong | 5.2a |
+| Men want sex, women want love | Overstated | 4.4f, 4.4b, 4.3b |
+| More sex means a happier marriage | Overstated | 4.4j |
+| Bigger gestures prove bigger love | Overstated | 4.1b, 4.7e |
+
+## Sources
+
+Every page opened for this manual, grouped by the part of the tree where it is first cited.
+
+**Not opened.** Cited from general knowledge and marked "(not opened)" where they appear: Hamilton 1964, Tinbergen 1963, Tooby & Cosmides 1992, Trivers 1972, Buss & Schmitt 1993, Gangestad & Simpson 2000, Zahavi 1975, Grafen 1990, Buss 1989, Henrich & Gil-White 2001, Mech 1999, Reis & Shaver 1988, Fisher 1998, Aron et al. 2000.
+
+**Secondhand.** Cited as summarized in a linked page, not read directly: Curtis & Ellison 2002, Vaaler et al. 2009, Call & Heaton 1997, Metts, Cupach & Bejlovec 1989, Hill, Rubin & Peplau 1976, Bolger et al. 2000, Jensen-Campbell, Graziano & West 1995, Sheldon, Boehm & Lyubomirsky 2012, Schneider & Kenny 2000.
+
+**Trunk**
+
+- [Schmitt et al. 2003, Desire for sexual variety in 52 nations](https://kops.uni-konstanz.de/items/version/1177)
+- [Sear & Mace 2008, Who keeps children alive?](https://eprints.lse.ac.uk/21225)
+- [Buss et al. 1990, International preferences in selecting mates: 37 cultures](https://cris.haifa.ac.il/en/publications/international-preferences-in-selecting-mates-a-study-of-37-cultur/)
+- [Walter et al. 2020, Sex differences in mate preferences across 45 countries](https://research.dial.uclouvain.be/entities/publication/64745541-03fa-451f-80c2-a599186484e3)
+- [Li et al. 2002, The necessities and luxuries of mate preferences](https://ink.library.smu.edu.sg/soss_research/718)
+- [Jensen-Campbell, Graziano & West 1995, summarized by Psychology Today](https://www.psychologytoday.com/us/blog/meet-catch-and-keep/201405/do-nice-guys-really-finish-last)
+- [Eastwick & Finkel 2008, Sex differences in mate preferences revisited](https://pubmed.ncbi.nlm.nih.gov/18211175/)
+- [Eastwick et al. 2014, Predictive validity of ideal partner preferences (meta-analysis)](https://www.ncbi.nlm.nih.gov/pubmed/23586697/)
+
+**Branch 1 · Meeting**
+
+- [Roberts et al. 2009, Body odour, men's confidence and visual attractiveness](https://dspace.stir.ac.uk/handle/1893/10030)
+- [Hare et al. 2017, Putative human pheromones (UWA news)](https://www.news.uwa.edu.au/archive/201703089446/research/do-pheromones-exist-humans/)
+- [Eastwick et al. 2007, Selective versus unselective romantic desire](https://elifinkel.squarespace.com/s/Eastwicketal_2007_000.pdf)
+- [Whitchurch, Wilson & Gilbert 2011, Uncertainty can increase romantic attraction](https://stafforini.com/works/whitchurch-2011-he-loves-me/)
+- [Gouda-Vossos et al. 2018, Mate choice copying in humans (meta-analysis)](https://link.springer.com/10.1007/s40750-018-0099-y)
+- [Jones et al. 2018, No compelling evidence that facial-masculinity preferences track hormones](https://researchportal.bath.ac.uk/en/publications/no-compelling-evidence-that-preferences-for-facial-masculinity-tr/)
+
+**Branch 2 · Talking and dating**
+
+- [Montoya, Horton & Kirchner 2008, Actual and perceived similarity (meta-analysis)](https://researchportal.murdoch.edu.au/esploro/outputs/journalArticle/Is-actual-similarity-necessary-for-attraction/991005635870107891)
+- [Kurtz & Algoe, Shared laughter (Greater Good)](https://greatergood.berkeley.edu/article/item/how_laughter_brings_us_together)
+- [Bressler, Martin & Balshine 2006, Production and appreciation of humor](https://experts.mcmaster.ca/scholarly-works/290401)
+- [Aron et al. 1997, 36 questions for increasing closeness (Greater Good)](https://ggia.berkeley.edu/practice/36_questions_for_increasing_closeness)
+- [Strutzenberg et al. 2017, Love-bombing: a narcissistic approach to relationship formation](https://scholarworks.uark.edu/discoverymag/vol18/iss1/14/)
+- [Sozou & Seymour 2005, Costly but worthless gifts facilitate courtship](https://researchonline.lse.ac.uk/id/eprint/17034)
+- [Stafford & Merolla 2007, Idealization and reunions in long-distance dating](https://www.scilit.net/publications/551be18c02394506e57b1161fee856f0)
+- [FiveThirtyEight on Stafford, Merolla & Castle 2006](https://fivethirtyeight.com/datalab/are-long-distance-relationships-doomed/)
+
+**Branch 3 · Committing**
+
+- [Dyrenforth et al. 2010, Actor, partner and similarity effects in three countries](https://pubmed.ncbi.nlm.nih.gov/20718544/)
+- [Malouff et al. 2010, Five-Factor Model and partners' relationship satisfaction](https://www.infona.pl/resource/bwmeta1.element.elsevier-480424f7-da57-350f-ac32-6246bec7bd09)
+- [Lavner, Karney & Bradbury 2012, Premarital doubts and four-year outcomes](https://pmc.ncbi.nlm.nih.gov/articles/PMC3525794)
+- [Dew 2007, Financial strain, disagreements and marital instability](https://doi.org/10.1007/s10834-007-9074-7)
+- [Stanley, Amato, Johnson & Markman 2006, Premarital education and marital stability](https://data.zhenzhi.com/details/1/861345910)
+- [UPI on Stanley et al. 2006 (Phys.org)](https://phys.org/news/2006-06-premarital-divorce.html)
+- [Wright, Rosato & O'Reilly 2016, Religious heterogamy and marital dissolution](https://link.springer.com/article/10.1007/s10680-016-9398-9)
+- [Schafer, Kwon & Carr 2019, Religious heterogamy and partnership quality in later life](https://pmc.ncbi.nlm.nih.gov/articles/PMC7357957)
+- [Dissertation summarizing Call & Heaton 1997 on joint attendance](https://drum.lib.umd.edu/bitstream/1903/102/1/dissertation.pdf)
+- [Sinclair et al. 2014, Revisiting the Romeo and Juliet effect](https://econtent.hogrefe.com/doi/10.1027/1864-9335/a000181)
+
+**Branch 4 · Keeping**
+
+- [On Wisconsin, on Gottman's research](https://onwisconsin.uwalumni.com/?p=17374)
+- [Diener, Sandvik & Pavot 1991, Happiness is the frequency, not the intensity, of positive affect](https://link.springer.com/chapter/10.1007/978-90-481-2354-4_10)
+- [Hall 2017, Humor in romantic relationships (KU News)](https://news.ku.edu/2017/02/08/relationship-success-tied-not-joking-shared-sense-humor)
+- [Hall 2019, Humor production in long-term relationships](https://www.degruyterbrill.com/document/doi/10.1515/humor-2018-0005/html)
+- [Gottman et al. 1998, Accepting influence and newlywed stability (UW News)](https://www.washington.edu/news/1998/02/20/husbands-willingness-to-be-influenced-by-wife-share-power-are-key-predictors-of-newlywed-happiness-stability-uw-study-shows/)
+- [Stanley, Bradbury & Markman 2000, Critique of Gottman et al. 1998](https://www.proquest.com/docview/219750581)
+- [Impett, Gable & Peplau 2005, Approach and avoidance motives for sacrifice (Greater Good)](https://greatergood.berkeley.edu/article/item/sacrificial_rights_and_wrongs/)
+- [Impett et al. 2014, The costs of perceived partner suppression during sacrifice](https://labsites.rochester.edu/lelab/wp-content/uploads/2020/06/Impett-et-al.-2014-The-costs-of-perceived-partner-suppression-during-relationship-sacrifice.pdf)
+- [Le & Impett 2013, Suppression during sacrifice in highly interdependent people](https://www.psychologicalscience.org/journals/psychological-science/0956797613475365/)
+- [Carrère & Gottman 1999, Predicting divorce from the first three minutes](https://pubmed.ncbi.nlm.nih.gov/10526767/)
+- [Gottman Institute, perpetual problems and the 5:1 ratio](https://www.gottman.com/blog/everything-turns-into-an-argument/)
+- [Gottman research summary, the 5:1 ratio across conflict styles](https://gottmancouplesretreats.com/?p=915)
+- [Schrodt, Witt & Shimkowski 2014, Demand/withdraw meta-analysis](https://informahealthcare.com/doi/full/10.1080/03637751.2013.813632)
+- [Fisher et al. 2002, Defining the brain systems of lust, romantic attraction and attachment](https://helenfisher.com/defining-the-brain-systems-of-lust-romantic-attraction-and-attachment/)
+- [Fisher, on how the three systems interact](https://helenfisher.com/?p=13)
+- [Diamond 2003, Distinguishing romantic love and sexual desire](https://scilit.com/publications/c3b3c89e7a5b2f69c89aa6fa88280685)
+- [Diamond 2004, Emerging perspectives on love and desire](https://www.psychologicalscience.org/journals/current-directions/j.0963-7214.2004.00287.x/)
+- [Fisher, Xu, Aron & Brown 2016, Romantic love as a natural addiction](https://pmc.ncbi.nlm.nih.gov/articles/PMC4861725)
+- [Berendzen et al. 2023, voles without oxytocin receptors (NPR)](https://www.npr.org/sections/health-shots/2023/01/27/1152009605/prairie-voles-oxytocin-love-hormone-bonding-study)
+- [Nave, Camerer & McCullough 2015, Does oxytocin increase trust?](https://pubmed.ncbi.nlm.nih.gov/26581735/)
+- [O'Leary et al. 2012, Is long-term love more than a rare phenomenon?](https://researchconnect.stonybrook.edu/en/publications/is-long-term-love-more-than-a-rare-phenomenon-if-so-what-are-its-/)
+- [Acevedo et al. 2012, Neural correlates of long-term intense romantic love](https://pmc.ncbi.nlm.nih.gov/articles/PMC3277362)
+- [Muise et al. 2019, Self-expanding activities and sexual desire (York University)](https://www.yorku.ca/research/2019/10/04/broadening-horizons-key-to-romantic-satisfaction-new-research-finds-2/)
+- [Xu et al. 2014, Novel activity with a partner and reward-region activity](https://doaj.org/article/1ba10c463f58451198d1aaa410f2b1ab)
+- [Acevedo & Aron 2009, Does a long-term relationship kill romantic love? (APA)](https://www.apa.org/news/press/releases/2009/03/romance-relationships)
+- [Meltzer & McNulty 2014, Tell me I'm sexy and otherwise valuable](https://pmc.ncbi.nlm.nih.gov/articles/PMC3964620)
+- [Meltzer, McNulty & Maner 2017, Valued for sex by a committed partner](https://link.springer.com/article/10.1007/s10508-015-0622-1)
+- [Birnbaum et al. 2016, Partner responsiveness and sexual desire](https://cris.biu.ac.il/en/publications/intimately-connected-the-importance-of-partner-responsiveness-for/)
+- [Birnbaum on responsiveness from strangers vs partners (Israel21c)](https://www.israel21c.org/?p=79656)
+- [Frederick et al. 2017, What keeps passion alive? (EurekAlert)](https://www.eurekalert.org/pub_releases/2016-02/cu-cue022416.php)
+- [Bogaert, Visser & Pozzebon 2015, Object-of-desire themes in fantasies](https://aminer.org/pub/55a6ae6665ce054aad70db1a/gender-differences-in-object-of-desire-self-consciousness-sexual-fantasies)
+- [Joyal, Cossette & Lapierre 2015, What is an unusual sexual fantasy? (The Week)](https://theweek.com/articles/442451/relax-sexual-fantasies-arent-that-strange)
+- [Joyal et al. 2015, sample details (Newswise)](https://www.newswise.com/articles/sexual-fantasies-are-you-normal)
+- [Baumeister, Catanese & Vohs 2001, Is there a gender difference in strength of sex drive?](https://acnpsearch.tweb-dev.unibo.it/singlejournalindex/82985695)
+- [Murray & Milhausen 2012, Desire and relationship duration (Live Science)](https://www.livescience.com/18233-women-lose-sexual-desire.html)
+- [McNulty, Maxwell, Meltzer & Baumeister 2019, Sex-differentiated changes in sexual desire](https://experts.mcmaster.ca/scholarly-works/3038756)
+- [PsyPost on McNulty et al. 2019](https://www.psypost.org/a-divergence-of-sexual-desires-in-newlywed-couples-predicts-lower-marital-satisfaction/)
+- [Park et al. 2023, Sexual satisfaction predicts future relationship satisfaction](https://ps.psychopen.eu/index.php/ps/article/view/11869)
+- [Day et al. 2015 on desire mismatches (Psychology Today)](https://www.psychologytoday.com/us/blog/the-passion-paradox/201504/when-your-partner-wants-do-it-you-dont)
+- [Muise et al. 2013, Sexual communal strength (In-Mind)](https://in-mind.org/node/749)
+- [Muise, Schimmack & Impett 2016, Sexual frequency and well-being (Scientific American)](https://www.scientificamerican.com/article/keeping-up-with-the-joneses-in-bed/)
+- [HuffPost on sexual frequency, including the doubling experiment](https://huffingtonpost.co.uk/entry/sexual-frequency_b_8636622)
+- [Muise et al. 2016, Men underperceive their partner's sexual desire](https://pubmed.ncbi.nlm.nih.gov/27176775/)
+- [HuffPost on Muise et al. 2016](https://www.huffingtonpost.ca/https%3A%2F%2Fwww.huffingtonpost.ca%2F2016%2F05%2F18%2Fmen-women-mood-for-sex_n_10024864.html)
+- [IFS, Sexless marriages in 2021–2024 survey data](https://ifstudies.org/blog/does-parenthood-really-ruin-couples-sex-lives)
+- [Donnelly on sexless marriage](https://www.myjoyonline.com/when-sex-leaves-the-marriage)
+- [Wood, Perunovic & Lee 2009, Positive self-statements: power for some, peril for others](https://pubmed.ncbi.nlm.nih.gov/19493324/)
+- [Flynn & Bordieri 2020, On the failure to replicate past findings regarding positive affirmations](https://contextualscience.org/node/29886)
+- [Marigold, Holmes & Ross 2007, Reframing compliments from romantic partners](https://pubmed.ncbi.nlm.nih.gov/17279847/)
+- [Feeney & Collins 2015, Thriving through relationships](https://pmc.ncbi.nlm.nih.gov/articles/PMC4356946)
+- [Howland & Simpson 2010, How invisible support works, with Bolger et al. 2000](https://socialinteractionlab.psych.umn.edu/sites/socialinteractionlab.psych.umn.edu/files/files/2010/2010/Howland%2520%2526%2520Simpson%2520%2528PS%252C%25202010%2529.pdf)
+- [Scholz et al. 2021, Partner social control in three diary studies](https://www.frontiersin.org/journals/psychology/articles/10.3389/fpsyg.2020.613546/full)
+- [Rose, Carlson & Waller 2007, Co-rumination (EurekAlert)](https://www.eurekalert.org/news-releases/499384)
+- [NIMH, Depression](https://www.nimh.nih.gov/health/publications/depression)
+- [Gino & Flynn 2011, Give them what they want (Stanford GSB)](https://www.gsb.stanford.edu/faculty-research/publications/give-them-what-they-want-benefits-explicitness-gift-exchange)
+- [Flynn & Adams 2009, Money can't buy love (Stanford GSB)](https://www.gsb.stanford.edu/insights/research-confirms-its-thought-counts)
+- [Wilson et al. 2005, The pleasures of uncertainty](https://stafforini.com/works/wilson-2005-pleasures-uncertainty-prolonging/)
+- [Lyubomirsky, Sheldon & Schkade 2005, five acts of kindness in one day (Greater Good)](https://ggia.berkeley.edu/practice/36)
+- [Fritz & Lyubomirsky, on dosage and on Sheldon, Boehm & Lyubomirsky 2012 (varied kind acts)](https://www.escholarship.org/content/qt1m3343gh/qt1m3343gh.pdf)
+- [Sheldon & Lyubomirsky 2012, Testing the hedonic adaptation prevention model](https://escholarship.org/content/qt1nr1250m/qt1nr1250m.pdf)
+- [Francis-Tan & Mialon 2015, ring spending and divorce (NBC News)](https://www.nbcnews.com/better/business/diamonds-aren-t-forever-why-cheaper-engagement-rings-may-mean-ncna892266)
+- [Francis-Tan & Mialon 2015, wedding costs and divorce (Psychology Today)](https://www.psychologytoday.com/intl/blog/the-myths-of-sex/202402/the-bigger-the-bling-the-shorter-the-marriage)
+- [Shu & Zeng 2025, sweet actions over sweet words (PsyPost)](https://www.psypost.org/study-finds-women-tend-to-favor-sweet-actions-over-sweet-words-in-romantic-partners/)
+- [Clark & Mills 1979, Interpersonal attraction in exchange and communal relationships](https://clarkrelationshiplab.yale.edu/sites/default/files/files/Interpersonal%20attraction%20in%20exchance%20and%20commual%20relationships.pdf)
+- [Conger, Rueter & Elder 1999, Couple resilience to economic pressure](https://searchworks.jioinstitute.edu.in/articles/asx__1772262)
+- [Masarik et al. 2016, Couple resilience to economic pressure over time and generations](https://escholarship.org/uc/item/5n29c8gs)
+- [Dew, Britt & Huston 2012, Examining the relationship between financial issues and divorce](https://scholarsarchive.byu.edu/facpub/4526)
+- [CTV News on Dew et al. 2012](https://www.ctvnews.ca/business/fighting-over-money-is-a-top-predictor-of-divorce-study-shows-1.1369392)
+- [APA Monitor 2013, What makes marriages last, including stress](https://www.apa.org/monitor/2013/04/marriage)
+- [Shapiro, Gottman & Carrère 2000, The baby and the marriage (APA Monitor)](https://www.apa.org/monitor/jan01/parenthood)
+
+**Branch 5 · Strain and endings**
+
+- [Gottman & Levenson 2000, Predicting when couples divorce (UW News)](https://washington.edu/news/?p=9646)
+- [Gottman Institute, research history with the 5.6 and 16.2 year figures](https://www.gottman.com/blog/research/)
+- [Huston et al. 2001, The connubial crucible (PubMed)](https://pubmed.ncbi.nlm.nih.gov/11220443/)
+- [Health24 on Huston et al. 2001](https://www.health24.com/Sex/News/Are-you-heading-for-divorce-20120721)
+- [Psychology Today, Will your marriage last? (Huston's PAIR Project)](https://www.psychologytoday.com/us/articles/200001/will-your-marriage-last)
+- [Lavner & Bradbury 2012, Why do even satisfied newlyweds eventually go on to divorce?](https://zendy.io/pdf-viewer/10.1037/a0025966)
+- [HuffPost summary of Lavner & Bradbury 2012](https://www.huffpost.com/entry/why-do-happy-newlyweds-ev_b_1269205)
+- [Hawkins, Willoughby & Doherty 2012, Reasons for divorce and openness to reconciliation](https://scholarsarchive.byu.edu/facpub/5121)
+- [Scott et al. 2013, Reasons for divorce and recollections of premarital intervention](https://pmc.ncbi.nlm.nih.gov/articles/PMC4012696)
+- [Stanley (IFS), Reasons people give for divorce, including Amato & Previti 2003](https://ifstudies.org/blog/reasons-people-give-for-divorce)
+- [Rosenfeld 2015, Who wants the breakup? (ScienceDaily)](https://sciencedaily.com/releases/2015/08/150822154900.htm)
+- [Wang 2018, Who cheats more? (IFS)](https://ifstudies.org/blog/who-cheats-more-the-demographics-of-cheating-in-america)
+- [Psychology Today, The promise of promiscuity, with Glass's 1985 figures](https://www.psychologytoday.com/us/articles/201207/promise-promiscuity)
+- [Glass 2003, Not "Just Friends" (excerpt)](https://valsec.barnesandnoble.com/w/not-just-friends/shirley-p-glass/1100623194)
+- [How men and women can be friends, with the 60% figure (Greater Good)](https://greatergood.berkeley.edu/article/item/how_men_and_women_can_be_friends)
+- [Tan, Agnew, VanderDrift & Harvey 2015, Committed to us](https://eld.bl.uk/catalog/100062708315_0x000001)
+- [Overview citing Metts et al. 1989 and Hill, Rubin & Peplau 1976](https://bakadesuyo.com/?p=18762)
+- [Schneider & Kenny 2000, friends before and after a romance (textbook summary)](https://digfir-published.macmillanusa.com/reflect3e/reflect3e_ch11_20.html)
+- [Busboom et al. 2002, Resources and barriers to friendship after dissolution](https://zendy.io/title/10.1111/1475-6811.00014)
+- [Griffith, Gillath, Zhao & Martinez 2017, Staying friends with ex-romantic partners](https://zendy.io/title/10.1111/pere.12197)
+- [Griffith et al. 2017, outcomes by reason (Psychology Today)](https://www.psychologytoday.com/us/blog/the-psychology-relationships/202111/should-you-stay-friends-ex)

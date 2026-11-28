@@ -1,0 +1,9 @@
+# Fitted copies hold private details about real people. Never commit them.
+my-manual*.md
+*fitted*.md
+fitted/
+private/
+
+# Editor and system files
+.DS_Store
+*.swp
