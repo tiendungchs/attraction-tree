@@ -50,4 +50,4 @@ The version is on the line under the opening of `attraction-tree.md` and in this
 
 The setup interview adapts [Matt Pocock's grilling skill](https://www.aihero.dev/skills-grilling).
 
-© 2026 [your name]. Licensed under [Creative Commons Attribution 4.0 International](https://creativecommons.org/licenses/by/4.0/): you may share and adapt it, with credit. See [`LICENSE`](LICENSE).
+© 2026 NGUYEN Tien Dung. Licensed under [Creative Commons Attribution 4.0 International](https://creativecommons.org/licenses/by/4.0/): you may share and adapt it, with credit. See [`LICENSE`](LICENSE).
