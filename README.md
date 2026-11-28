@@ -8,9 +8,9 @@ The whole thing is one file: [`attraction-tree.md`](attraction-tree.md).
 
 ## Use it
 
-1. Download [`attraction-tree.md`](attraction-tree.md).
+1. Download [`attraction-tree.md`](attraction-tree.md), and read its [Ground rules](attraction-tree.md#ground-rules) before you describe anyone.
 2. Attach it to an AI model that can work with a long document. Turn on web search if it has one.
-3. Paste the starter prompt from the file's "Start here" section with your own description, answer the interview, and save the manual it writes for you.
+3. Paste the [starter prompt](attraction-tree.md#starter-prompt) with your own description, answer the interview, and save the manual it writes for you.
 
 After that, attach your manual whenever you have a relationship question and ask the assistant to file what is new.
 
