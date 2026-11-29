@@ -158,6 +158,7 @@ These rules bind every claim added to the manual. Where the core itself still fa
 - **A derivation is reasoning, never a finding.** It is advice, or a reading of the situation, that follows from something already in the manual. Its tag names that basis: a level, a finding ID or a Profile fact, as in "(derivation from L3 and 2.2a)". If no basis can be named, it does not go in. It never sits inside a finding: in a node it goes under Moves, and in the trunk in the level's own text, such as its Consequences. "Derivation" is never the label for a claim that failed to find a source.
 - **Derivations can stack, as long as the chain shows.** A derivation may rest on another derivation when its tag says so ("itself a derivation"). Anyone can then trace it back to a graded finding or a Profile fact and count the steps. The longer the chain, the less weight it deserves.
 - **Guesses inside a derivation are named.** A number, an interval or an ordering that nothing supports is called a guess in the tag.
+- **Every move names its basis.** Each move under a node's Moves heading names what it rests on, in brackets or in its own words. A bare reference, such as "(4.2c)", "(L3)" or "(Ground rules)", means the move does what that finding, node, level or rule supports; "derivation from" means it goes a step beyond. A line that introduces a list or a table may name the basis once for everything under it. Otherwise each item and each row names its own, and a table may do so in a column headed "Grows from".
 - **No invented citations.** Never cite a source that was not opened, and never supply an author, a year or a figure from memory as if it were checked.
 - **A study that was not opened is cited "via" the page that was.** When a study is known only from another page (a press release, a news story, another paper), the citation names the study without a link, then "via" and a link to the page that was read, as in "Reis & Shaver 1988, via Laurenceau et al. 1998", where only the second name is a link. If the page names no paper, the citation names the researcher or the research instead. A link always opens what its text names. The manual then says about the study only what that page reports. Once the study itself is opened, even as an abstract, the citation links it and "via" comes off.
 - **A grade goes up only when a new source earns it,** and a caveat or a citation is never dropped.
@@ -558,9 +559,9 @@ Most pickup moves grow from a real branch. Each verdict judges a move on its evi
 | Pre-selection, social proof | 1.2d social proof | Reframe | Real friendships, including with the sex you date. Staged jealousy is a debt if it is found out (L3), and the tree holds no finding that supports it |
 | "Tests" and congruence | L3b receivers probe signals | Reframe | Treat challenges as normal questions; answer calmly and honestly |
 | Physical escalation | L5 interest signal; needs a clear, ongoing yes | Reframe | Go gradually, read the response, pull back the moment they do |
-| Canned openers, routines | Lowers your own anxiety | Loan | Swap for situational remarks and real curiosity soon |
+| Canned openers, routines | L3 acted confidence is a loan; a script lowers your own anxiety | Loan | Swap for situational remarks and real curiosity soon |
 | Scarcity tactics: timed replies, "rules" | 1.2a and 1.2b selectivity; 1.2c uncertainty | Drop | Staged delay failed where it was tested (1.3c), and uncertainty is small and fragile (1.2c). What raised value in 1.2a was being selective and worth an effort, shown alongside clear interest in the one person (1.2b); a busy life limits your availability on its own |
-| Negging (backhanded put-downs) | Tries to lower the other person's self-perceived value | Drop | Attacks the kindness row and signals insecurity; no research support |
+| Negging (backhanded put-downs) | L5 value is an estimate; tries to lower the other person's estimate of their own | Drop | Attacks the kindness row and signals insecurity; no research support |
 | Peacocking (loud outfits) | L3 display, but cheap and easy to fake | Drop | Good fit, grooming and a consistent personal style instead |
 | Overstating yourself, or misstating your situation or intent | L2 they choose on what they know | Loan or debt | What they chose you on is the first thing long contact checks (L3) |
 
@@ -634,17 +635,17 @@ Between visits:
 - Agree the minimum signal early (4.6). At a distance, silence is the only signal.
 - Book the next visit before leaving (2.4a).
 
-On a first visit or a reunion, the risks are the reunion effect and treating the visit as a holiday instead of real life:
+On a first visit or a reunion, the risks are the reunion effect (2.4b) and treating the visit as a holiday instead of real life (2.4a):
 
-1. Keep day one short and light. Travel fatigue and some awkwardness are normal, not a verdict.
-2. Consider your own accommodation: room to breathe and, where it applies, respect for their family.
-3. Mix holiday with ordinary life: an errand, a meal at home, a friend of theirs, a quiet evening.
+1. Keep day one short and light, and read no verdict into tiredness or awkwardness: each of you is meeting the person behind an idealized picture. (derivation from 2.4a and 2.4b)
+2. Consider your own accommodation: room to breathe and, where it applies, respect for their family. (derivation from 2.4b for the room and 3.4a for the family)
+3. Mix holiday with ordinary life: an errand, a meal at home, a friend of theirs, a quiet evening. (derivation from 2.4a and L3: ordinary days are what an idealized picture gets checked against)
 4. Build in time apart most days; lost autonomy is a known reunion strain (2.4b).
-5. Check in midway on what each of you wants more or less of. Agree beforehand that either can say "this isn't clicking" without drama.
+5. Check in midway on what each of you wants more or less of. Agree beforehand that either can say "this isn't clicking" without drama. (derivation from 3.1c and 5.1d)
 6. Treat a small disagreement as data: repair without contempt, turning toward each other (4.1a, 4.2d).
-7. Plan for affection, and ask ahead what is fine in public and in front of their family. Ask rather than assume where their line on physical intimacy is, and treat their line as the line.
+7. Plan for affection, and ask ahead what is fine in public and in front of their family. Ask rather than assume where their line on physical intimacy is, and treat their line as the line. (Ground rules, Consent; derivation from 3.4a for the family)
 
-What a visit shows that video cannot:
+What a visit shows that video cannot (derivation from L3, on what each stage lets a person check, and from the Level 4 table, on what each row is read from):
 
 - How they handle fatigue, a plan going wrong or a small disagreement.
 - How they treat people who can do nothing for them.
@@ -668,7 +669,7 @@ What a visit shows that video cannot:
 **Moves**
 
 - Screen for stability, kindness and dependability first (3.1a, 3.1b), then shared life goals (3.2).
-- Watch how they handle stress, conflict and people who can do nothing for them. It previews married life, and they check the same in you.
+- Watch how they handle stress, conflict and people who can do nothing for them. It previews married life, and they check the same in you. (derivation from 3.1a and 3.1b, and from the Level 4 table, on what stability and kindness are read from)
 - Say doubts early, in words and gently; a doubt left unsaid feeds the quiet route (3.1c, 5.1d).
 
 ### 3.2 · The big questions
@@ -680,7 +681,7 @@ What a visit shows that video cannot:
 
 **Moves**
 
-- Raise the big questions in person: children, faith and values, money, and where to live. Goals have to match for practical reasons: you cannot half-have a child.
+- Raise the big questions in person: children, faith and values, money, and where to live. Goals have to match for practical reasons: you cannot half-have a child. (derivation from L1 and L5: each of you is choosing a co-investor for decades, and fit includes direction)
 - Talk money early (3.2a). Will either of you support parents, how much and for how long? Which debts come with each of you?
 - Talk about sex before the wedding, outside the bedroom: how often each of you hopes for, who initiates, how a "not tonight" is said and heard (4.4), what you will do if desires diverge. (derivation from 4.4c, 4.4g and 4.4i)
 - Take a premarital course before the wedding (3.2b).
@@ -700,7 +701,7 @@ The risk sits where differing belief meets daily life: raising children, holiday
 
 - **Whoever believes or practices less:** don't let your partner or their family assume more belief than you hold. It is something they are choosing you on, and a marriage will find it out (the discovery test, L3). Join their worship or practice where you honestly can, at a pace you can sustain for decades (3.3b). Mocking or undermining what they hold reads as contempt (4.2d).
 - **Whoever believes or practices more:** ask what your partner can honestly offer instead of assuming it. (derivation from L3)
-- **Both:** say what you would hope for if you could choose (worship, prayer, children, holidays) and where your own line falls on each. Keep saying it as your views move. Honor both sets of parents' religious wishes where you can.
+- **Both:** say what you would hope for if you could choose (worship, prayer, children, holidays) and where your own line falls on each. Keep saying it as your views move. Honor both sets of parents' religious wishes where you can. (derivation from 3.3a and 5.1d; from 3.4a for the parents)
 
 ### 3.4 · Their family and friends
 
@@ -711,21 +712,21 @@ The risk sits where differing belief meets daily life: raising children, holiday
 
 **Moves**
 
-- Join the team; don't compete with it. Tell your partner what you admire about their family and show it to the family. Making them choose between you and their family puts that approval at risk (3.4a).
-- Before you meet them, ask your partner: forms of address, customs, a suitable gift, topics to avoid, affection in front of the family. Let your partner decide how and when to introduce you.
-- Show the Level 4 rows: be punctual, keep every small promise, speak plainly about your plans, respect your partner's choices in front of them.
+- Join the team; don't compete with it. Tell your partner what you admire about their family and show it to the family. Making them choose between you and their family puts that approval at risk. (derivation from 3.4a and L0a)
+- Before you meet them, ask your partner: forms of address, customs, a suitable gift, topics to avoid, affection in front of the family. Let your partner decide how and when to introduce you. (derivation from 3.4a and from "Their network assesses you" in L1, itself a derivation: your partner knows what their family reads)
+- Show the Level 4 rows: be punctual, keep every small promise, speak plainly about your plans, respect your partner's choices in front of them. (derivation from "Their network assesses you" in L1, itself a derivation, and from the Level 4 table, on what dependability and direction are read from)
 
 ### 3.5 · Making it official
 
 **Findings**
 
-None of its own yet.
+None of its own yet; the moves rest on L3b, 1.2c, 4.6a and 5.1d, and on the habits in 4.9.
 
 **Moves**
 
-- Define "official" aloud: what exclusivity means, and who gets told.
-- Set ground rules together: how you share problems (the headline early, before it's solved, without asking for help), and what each of you needs when low (4.6).
-- Agree the standing habits in 4.9 before you need them, the first one above all: no silent verdicts.
+- Define "official" aloud: what exclusivity means, and who gets told. (derivation from 1.2c and L3b: doubt about where things stand goes with feeling worse, and what is not asked aloud gets tested in secret)
+- Set ground rules together: how you share problems (the headline early, before it's solved, without asking for help), and what each of you needs when low. (derivation from 5.1d and 4.6a; the steps are in 4.6)
+- Agree the standing habits before you need them, the first one above all: no silent verdicts (4.9, where each habit names its own basis).
 
 ### 3.6 · If you are at a distance
 
@@ -738,7 +739,7 @@ None of its own yet; the moves rest on 2.4a and 2.4b.
 **Moves**
 
 - Decide near the end of a visit, after ordinary situations, not on day one (2.4a).
-- Add to "official": how often you visit, and the plan and timeline for closing the distance.
+- Add to "official": how often you visit, and the plan and timeline for closing the distance. (derivation from 2.4a, on the gaps between visits, and 2.4b)
 - Closing the distance is a pressure point (2.4b); prepare for it as 4.8 says.
 
 **Gaps.** This branch has little on moving in together before marriage, on a partner who has children or an earlier marriage, or on differences of culture and family expectation beyond faith. Most of its findings come from married couples; committing without marrying is barely covered.
@@ -781,16 +782,18 @@ One of you probably yields more easily and the other pushes harder; the Profile'
 
 Assertive means direct, not loud: the Level 4 row is assertiveness with kindness. Neediness is mood and choices bending to keep the other person's approval (1.2a); withholding opinions so nothing can go wrong drifts toward it.
 
-| Domain | Your stance |
-| --- | --- |
-| Their own choices: body, work, family duties, faith | Offer your view once if it matters; then back their choice fully |
-| Shared decisions: plans, money, where to live, children | State your view and your reason plainly; decide together |
-| Your values and boundaries: honesty, how you are treated, what you believe | Hold them calmly; explain without defending |
-| Small things | Yield freely, and mean it |
+How firmly to hold a view depends on whose decision it is. Each stance below is a derivation from the findings its row names; the split into four domains is a reading, untested as a set.
+
+| Domain | Your stance | Grows from |
+| --- | --- | --- |
+| Their own choices: body, work, family duties, faith | Offer your view once if it matters; then back their choice fully | 4.6a support that ignores what the person wants raises stress; 4.6c pressure fails where a reminder that seeks agreement works, by analogy from changing a habit |
+| Shared decisions: plans, money, where to live, children | State your view and your reason plainly; decide together | 4.2a accepting influence; L4 assertiveness with kindness |
+| Your values and boundaries: honesty, how you are treated, what you believe | Hold them calmly; explain without defending | 4.2b yielding to escape a conflict goes with a worse relationship; 4.2d defensiveness; L4 emotional stability |
+| Small things | Yield freely, and mean it | 4.2b a sacrifice made to please, with nothing held back |
 
 If you tend to yield:
 
-- **Say it once.** "Can I tell you what I think?" Then your view and one reason, in two or three sentences, and: "That's how I see it. It's your call, and I'm with you either way." Then be with them either way. If they push back hard, don't repeat it louder; say "Let's both think about it" and return another day.
+- **Say it once.** "Can I tell you what I think?" Then your view and one reason, in two or three sentences, and: "That's how I see it. It's your call, and I'm with you either way." Then be with them either way. If they push back hard, don't repeat it louder; say "Let's both think about it" and return another day. (derivation from the first row of the table above, itself a derivation, and from 4.2c for the soft opening)
 - **Before you yield, ask:** am I giving way because I agree, because it matters more to them than to me, or because I fear their reaction? The first two are love. The third, as a habit, is the neediness 1.2a warns about. The test is whether the yielding feels freely chosen. (derivation from 4.2b and 1.2a)
 - Being moved by your partner's reasons is good; having none of your own to offer is not (4.2a).
 
@@ -898,8 +901,8 @@ One of you is low or has gone quiet, and the other is supporting. The Profile's 
 Before the next low stretch, on a good day. The person who goes low knows their pattern better than any study.
 
 1. Ask: "When you're in one of those stretches, what helps and what doesn't?" How much contact, advice or company, and which reminders feel caring (4.6a, 4.6c).
-2. Agree a minimum signal, such as one short daily message ("low, but okay").
-3. Plan for both of you being down at once: lower expectations, keep the minimum signal, no big conversations.
+2. Agree a minimum signal, such as one short daily message ("low, but okay"). (derivation from 4.2g and 1.2c: silence leaves the other person guessing where things stand)
+3. Plan for both of you being down at once: lower expectations, keep the minimum signal, no big conversations. (derivation from 4.8b and 4.2c)
 
 During a low stretch, if you are supporting:
 
@@ -912,8 +915,8 @@ If you are the one who goes quiet: say on a good day what helps, send the minimu
 
 When it is more than a low stretch:
 
-- Don't push professional help during ordinary lows; keep it as a safety net. The threshold is 4.6e.
-- Say it once, then leave the door open: "I'm worried about you. If you ever want to talk to someone outside all this, I'll help you find them." The decision is theirs.
+- Don't push professional help during ordinary lows; keep it as a safety net (derivation from 4.6c). The threshold is in 4.6e.
+- Say it once, then leave the door open: "I'm worried about you. If you ever want to talk to someone outside all this, I'll help you find them." The decision is theirs. (derivation from 4.6c)
 - Danger overrides everything in this node: if they talk about ending their life or are in danger, the Safety ground rule applies.
 
 ### 4.7 · Gifts and gestures
@@ -938,7 +941,7 @@ Small gifts:
 - **Pick micro-occasions.** The end of a hard week, a small win they told you about. Only you know these, so they can't be predicted (4.7c). Unpredictable timing is what helps; uncertainty about your interest is a different matter (derivation from 4.7c and 1.2c).
 - **No schedule.** The same date every month turns a gift into an expectation. (derivation from 4.7c and 4.7d)
 - **Wait a couple of weeks after they mention wanting something.** The next day reads as a box ticked; two weeks later reads as remembered. (derivation from 2.2a and 4.7c; the two-week gap is a guess)
-- **Modest and well-timed beats big** (4.7b). A one-line card that names the occasion is enough, and bringing it yourself beats having it delivered.
+- **Modest and well-timed beats big** (4.7b). A one-line card that names the occasion is enough, and bringing it yourself beats having it delivered. (derivation from 2.3b and L3)
 
 Grand gestures. A gesture is grand when it clears all three bars; a small one clears one. (derivation from L3 and L5)
 
@@ -978,7 +981,7 @@ None of its own yet; each habit names the findings it rests on.
 
 1. **No silent verdicts.** The danger is a verdict formed in silence. Promise each other: before either of you decides it can't work, say so aloud and agree a set period of real effort, with outside help if needed. (derivation from 5.1d and 3.1c)
 2. **A weekly check-in.** Twenty to thirty minutes at a fixed time: what went well, one thing that bothered each of you, one thing each needs next week. Small things get said while they are small. (derivation from 5.1d and 5.1e; the weekly format is a guess)
-3. **Feed warmth when nothing is wrong.** The late route in 5.1a is a shortage of positives, not a surplus of fights; the moves that feed it are in 4.1, 4.3 and 4.5.
+3. **Feed warmth when nothing is wrong.** The late route is a shortage of positives, not a surplus of fights; the moves that feed warmth are in 4.1, 4.3 and 4.5. (derivation from 5.1a and 5.1b)
 4. **Walls and windows.** Glass's image: a window between the two of you, walls toward everyone else. Bring relationship worries to each other first, keep no secret friendships, and tell each other when someone is getting close. (derivation from 5.2a)
 5. **Get help early, and review yearly.** Treat counseling as a check-up at the first gridlocked topic or the first month of drift, not as a last resort. Once a year, read Branch 5 together and check the early signs. (derivation from 3.2b and the slow timeline in 5.1a; the yearly review is a guess)
 
@@ -1007,10 +1010,10 @@ There are two routes, quiet and loud, and each step has a move that stops it.
 | Step | Quiet route | The move that stops it | Loud route | The move that stops it |
 | --- | --- | --- | --- | --- |
 | 1 | A setback or a busy stretch | Keep the agreed minimum signal (4.6) | A disagreement | Soft start, one topic at a time (4.2c) |
-| 2 | Small things go unsaid | Say it within days, as a request (4.2) | Harsh start-up, criticism of character | Name the act, not the person |
-| 3 | Warmth fades: fewer bids, less touch | Weekly check-in, new things together (4.9, 4.3g) | Defensiveness | Agree with the part you can |
+| 2 | Small things go unsaid | Say it within days, as a request (4.2) | Harsh start-up, criticism of character | Name the act, not the person (4.2) |
+| 3 | Warmth fades: fewer bids, less touch | Weekly check-in, new things together (4.9, 4.3g) | Defensiveness | Agree with the part you can (4.2) |
 | 4 | Desire fades and sex goes quiet | Talk about desire, not around it (4.4) | Contempt | Say what you admire, often (4.5) |
-| 5 | Parallel lives; someone else listens | Walls and windows (4.9) | Stonewalling: one of you shuts down | Pause, and return another day |
+| 5 | Parallel lives; someone else listens | Walls and windows (4.9) | Stonewalling: one of you shuts down | Pause, and return another day (4.2) |
 | End | Late divorce (5.1a) |  | Early divorce (5.1a) |  |
 
 A sexless marriage and an affair sit late on the quiet route; its cheapest exit is the second step, when small things first go unsaid. (derivation from 5.1a, 5.1b and 5.2a; the order of the steps is a guess)
@@ -1065,7 +1068,7 @@ This node is for ending well and accepting it, not for winning someone back agai
 - **Agree how you would end:** spoken, kind and decided together (5.4d).
 - **Say it in words.** Fading out is the ending style that blocks friendship (5.4d).
 - **Take a gap first:** little contact until neither holds romantic hope, then try friendship (5.4e; the length of the gap is untested).
-- **Where families are involved, tell them together,** as a joint decision, so neither side blames the other.
+- **Where families are involved, tell them together,** as a joint decision, so neither side blames the other. (derivation from 5.4d: a mutual ending, and a network that stays supportive)
 - **Let it shrink when either of you finds a new partner;** it is a known barrier (5.4d).
 
 **Gaps.** This branch has little on repairing a relationship after an affair, on separation and reconciliation, on grief after an ending, or on co-parenting after one. It has no finding yet on when ending is the better choice.
@@ -1103,7 +1106,7 @@ Popular claims from pickup and pop psychology, with their status and the place i
 
 Places where the core does not yet meet its own "Rules for evidence". Each is marked where it stands and waits for a pass with the sources open. A branch's Gaps paragraph lists what the tree does not cover; this list is about what it covers on thin support. Fixing an item is a change to the core: adding an opened source is a free edit, and a regrade is a proposal.
 
-- **Moves with no named basis.** Most of 3.4 and 3.5, the visit list in 2.4 and the stance table in 4.2 name no finding, level or Profile fact.
+None is open.
 
 ## Sources
 
