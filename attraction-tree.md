@@ -164,11 +164,12 @@ Trace an uncovered situation to the nodes it touches, then derive the move.
 
 These steps are for any assistant given this manual with a question, in the session that fitted it or a later one. If it skips one, ask for it.
 
-1. **Answer from the leaves first.** The assistant answers from "Your leaves" and "Your playbooks". If nothing fits, it goes to the live branch, then to the trunk, and names the node its answer grows from.
-2. **Grow a leaf for a new situation.** If the leaf needed research, the assistant cites and grades what it found. If it found nothing, it says so; it does not add the claim as a derivation.
-3. **Close by listing what to file:** new Profile facts with their tags, the new leaf, any risk or role that changed, and a stage change that moves the live branch. The assistant updates Part 1 itself if it can edit the document; otherwise it gives the exact text to paste.
-4. **Name contradictions.** When a new fact contradicts the Profile, the assistant says so and updates it.
-5. **Ask before changing the core.** For any change to Parts 2 and 3 beyond the three free edits in "Who may change what", the assistant shows the exact before and after and waits for your approval.
+1. **Answer from the leaves first.** The assistant answers from "Your leaves" and "Your playbooks". If nothing fits, it goes to the live branch, then to the trunk.
+2. **Give the move, an example and the cause, in that order.** The first sentence is the move with its reason inside it. Next come the words to say or the action to take. Then a story of three or four sentences gives the immediate cause, one level up, and the cause behind that when it helps. Each cause is named in plain words with its ID after it, as in "behavior signals options (1.2a)". The answer leaves out authors, samples and links, and mentions a grade only when the basis is Weak, a derivation or untested for this couple.
+3. **Grow a leaf for a new situation.** If the leaf needed research, the assistant cites and grades what it found. If it found nothing, it says so; it does not add the claim as a derivation.
+4. **Close by listing what to file:** new Profile facts with their tags, the new leaf, any risk or role that changed, and a stage change that moves the live branch.
+5. **Name contradictions.** When a new fact contradicts the Profile, the assistant says so and updates it.
+6. **Ask before changing the core.** For any change to Parts 2 and 3 beyond the three free edits in "Who may change what", the assistant shows the exact before and after and waits for your approval.
 
 ### Ground rules
 
