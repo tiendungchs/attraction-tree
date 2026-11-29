@@ -1,8 +1,8 @@
 # The Attraction Tree: a first-principles manual for one relationship
 
-The Attraction Tree is a manual for one relationship, at any stage from a crush to a marriage. It reasons from first principles: a trunk of evolutionary theory explains why attraction and lasting bonds work as they do, and five branches carry that reasoning stage by stage down to concrete moves. Reasoning can go wrong, so it is checked against published research: each finding is graded by how well the evidence holds, and advice that is untested is marked as such. Reasoning that far down also branches without end, so the tree is fitted: you describe the two of you to an AI model, it interviews you, and it grows only the leaves that apply to you. As the relationship changes, the manual grows with it.
+The Attraction Tree is a manual for one relationship, at any stage from looking for someone to a marriage. It reasons from first principles: a trunk of evolutionary theory explains why attraction and lasting bonds work as they do, and six branches carry that reasoning stage by stage down to concrete moves. Reasoning can go wrong, so it is checked against published research: each finding is graded by how well the evidence holds, and advice that is untested is marked as such. Reasoning that far down also branches without end, so the tree is fitted: you describe the two of you to an AI model, it interviews you, and it grows only the leaves that apply to you. As the relationship changes, the manual grows with it.
 
-This file is the blank template, and "Start here" below shows how to fit it. It works whether the other person is a crush, a girlfriend or boyfriend, a fiancé(e), a husband or a wife. It is written for anyone, though most of the research behind it sampled Western, mixed-sex couples, and the manual says where that limits a finding.
+This file is the blank template, and "Start here" below shows how to fit it. It works whether there is no one yet, or the other person is a crush, a girlfriend or boyfriend, a fiancé(e), a husband or a wife. It is written for anyone, though most of the research behind it sampled Western, mixed-sex couples, and the manual says where that limits a finding.
 
 Template v2 · November 2026
 
@@ -12,7 +12,7 @@ Template v2 · November 2026
 | --- | --- | --- |
 | How to use this manual | The reading order, the rules, and what an assistant does with each later question | Kept |
 | 1 · The two of you | Your Profile, live index, leaves and playbooks | Blank; filled from your answers |
-| 2 · The tree | A trunk of theory and five branches holding the findings and the general moves: one branch for each of four stages, and one for strain and endings | Kept as written. Conditions that don't apply are cut, and sourced findings may be added |
+| 2 · The tree | A trunk of theory and six branches holding the findings and the general moves: one branch for each of five stages, from searching to keeping, and one for strain and endings | Kept as written. Conditions that don't apply are cut, and sourced findings may be added |
 | 3 · Reference | Open problems and sources | Kept |
 
 ### Set it up
@@ -31,9 +31,9 @@ I've attached the Attraction Tree template. Follow its "Instructions for the AI"
 and fit it to my situation.
 
 Me: [age, gender, a few lines on who you are and how you tend to act in relationships]
-The other person: [who they are to you; age, gender; what they are like]
+The other person: [who they are to you; age, gender; what they are like; or "no one yet"]
 Us: [how you met, how long, where things stand, in person or long distance]
-What I want: [start something / deepen it / fix a recurring problem /
+What I want: [find someone / start something / deepen it / fix a recurring problem /
               decide whether to commit / keep a marriage strong]
 On my mind right now: [a situation, a worry, a coming event]
 ```
@@ -69,7 +69,7 @@ If the user asks to skip the interview, fit from their description, mark every a
 
 | Round | Settles | Ask about |
 | --- | --- | --- |
-| 1 · Roots | The live branch | Who the other person is and the stage (crush, talking, dating, exclusive, engaged, married, separated). The user's goal. Short-term, long-term or undecided, and what the other person seems to want. Ages, genders, the pronouns and name or nickname to use. How they met and how long ago. What the other person has said or done that shows interest or commitment, and anything that shows the opposite. Whether anything in the relationship involves fear, coercion, violence or a clear no |
+| 1 · Roots | The live branch | Who the other person is and the stage (no one yet, crush, talking, dating, exclusive, engaged, married, separated). With no one yet, Branch 0 is live and the later rounds ask only about the user and the settings they spend time in. The user's goal. Short-term, long-term or undecided, and what the other person seems to want. Ages, genders, the pronouns and name or nickname to use. How they met and how long ago. What the other person has said or done that shows interest or commitment, and anything that shows the opposite. Whether anything in the relationship involves fear, coercion, violence or a clear no |
 | 2 · Conditions and roles | Which "If" nodes stay, and who holds which role | In person or at a distance. Whether the two differ in religion, in practice or in belief. For each pattern in the Profile's roles table that this stage can reach, which of them tends to which side, and what they said or did that shows it |
 | 3 · The two people | The Profile | What the other person seems to value in the user. How the other person handles stress, disagreement and people who can do nothing for them. How they like to be cared for. The user's strengths, rough edges and Level 4 rows below threshold. The pattern they fall into together. Faith, culture, family, money, children, health, where to live |
 | 4 · Situations | Leaves and playbooks | Moments the user keeps meeting and does not know how to handle. Events and dates in the next twelve months. What already works and must not be broken. What was tried and backfired. For long-term goals, the status of each screening row and the exposure to each row of the watch table in 5.1 |
@@ -116,7 +116,7 @@ Act from your leaves in the moment. When no leaf fits, go to your live branch an
 ### How the tree is numbered
 
 - **Trunk.** Levels are L0 to L5, and their findings are lettered: L4b.
-- **Branches.** Branches 1 to 4 are the stages in order: Meeting (a crush, someone new), Talking and dating, Committing (becoming exclusive, engaged) and Keeping (married, or settled and committed). Branch 5, Strain and endings, is not a stage: it can be reached from any of them, and it is the live branch while a relationship is under strain, separated or ending. Each branch opens with what is being read and closes with its gaps.
+- **Branches.** Branches 0 to 4 are the stages in order: Searching (no one in mind yet), Meeting (a crush, someone new), Talking and dating, Committing (becoming exclusive, engaged) and Keeping (married, or settled and committed). Branch 5, Strain and endings, is not a stage: it can be reached from any of them, and it is the live branch while a relationship is under strain, separated or ending. Each branch opens with what is being read and closes with its gaps.
 - **Nodes.** Each branch holds numbered nodes (4.2), and each node's findings are lettered (4.2a). Every node has two headings in a fixed order, Findings then Moves, with nothing outside them; a node with no finding of its own says so. Moves are advice, however briefly put: where one would cost you, the tree names the cost instead of forbidding it.
 - **"If" nodes** apply only under a condition, such as living at a distance. They are cut whole when the condition is absent.
 - **One home per finding.** A finding is stated once, at the node it supports. Everything else, including your leaves, cites its ID. IDs are never reused or renumbered; a new finding takes the next free letter in its node.
@@ -206,7 +206,7 @@ The facts everything below builds on. {{Two sentences: where the signs are stron
 
 ### The relationship
 
-- **Who and stage:** {{crush, talking, dating, exclusive, engaged, married, separated; for how long}}
+- **Who and stage:** {{no one yet, crush, talking, dating, exclusive, engaged, married, separated; for how long}}
 - **Names and pronouns:** {{how this manual refers to each of you}}
 - **Goal:** {{what you want from this relationship, and from this manual}}
 - **Strategy (L2):** {{long-term, short-term or undecided; what the other person seems to want, and how you know}}
@@ -296,7 +296,7 @@ They are checking the same rows in you.
 
 > **FIT:** This is the map from the couple to the core. Keep it short.
 
-- **Live branch:** {{1 to 5, and why}}
+- **Live branch:** {{0 to 5, and why}}
 - **Nodes carrying the weight now:** {{node IDs, one line each on why}}
 - **"If" nodes:** {{kept or cut, each with its reason}}
 - **Sex-specific findings in the live branch:** {{finding IDs whose studied population differs from this couple, each marked "applies" or "untested here"}}
@@ -349,7 +349,8 @@ Trunk · the same at every stage
   L4 Mate value       Kindness, intelligence, stability, direction, looks
   L5 Three estimates  Each reads the other's value, specific interest and fit
      │
-Branches · 1 to 4 are the stages; 5 can be reached from any of them
+Branches · 0 to 4 are the stages; 5 can be reached from any of them
+  0 Searching           No one yet: where couples meet, who is in the pool, how picky
   1 Meeting             A few cues; the first filter; where pickup advice lives
   2 Talking and dating  Does the first impression hold? Similarity, disclosure, pace
   3 Committing          Choosing a co-investor: traits, the big questions, family
@@ -411,6 +412,7 @@ The sex that invests more per child is choosier. A woman's minimum investment is
 
 The long-term column adds requirements without removing the short-term ones: a spouse must still attract.
 
+- Before any first meeting, a long-term search turns on where you spend your time: which pools, and how often you see the same people (Branch 0).
 - The skills of a first meeting (approaching, not being boring, ease, chemistry) pass the first filter. Necessary, not sufficient (Branch 1).
 - The other person then switches to long-term evaluation and checks whether the first impression holds (Branch 2). What a technique is worth depends on whether it survives that switch (L3).
 - A spouse is chosen over months of close observation, so Branches 3 and 4 carry most of the weight for a lasting partner.
@@ -439,6 +441,7 @@ Cheap, fakeable signals get discounted over time (derivation from L3a). In a one
 
 | Stage | What the other person can check | So |
 | --- | --- | --- |
+| 0 · Searching | A profile, or what friends say of you | A profile is a few cheap cues; meet soon, and in settings where you will be seen again (0.3, 0.5a) |
 | 1 · Meeting | A few cues from one conversation | A bluff can pass here; whether it is a loan or a debt depends on how long the contact runs |
 | 2 · Talking and dating | Weeks of behavior, and whether your signals contradict each other | Congruence matters most |
 | 3 · Committing | Months of behavior, you under stress, friends' and family's views | Hard-to-fake signals carry the decision |
@@ -475,6 +478,7 @@ Cheap, fakeable signals get discounted over time (derivation from L3a). In a one
 
 | Stage | What weighs most | Where |
 | --- | --- | --- |
+| 0 · Searching | Your own standing sets who replies; the pool's mix sets the terms | L4b, 0.4, 0.5c |
 | 1 · Meeting | Thresholds first; in person, looks predict initial interest for both sexes | L4b, L4d, 1.1 |
 | 2 · Talking and dating | Humor, intelligence and warmth, as they show in conversation | 2.1, 2.2 |
 | 3 · Committing | Emotional stability, kindness and dependability, then shared goals | 3.1, 3.2 |
@@ -498,6 +502,102 @@ The mechanics behind each estimate live in the branch where they do most of thei
 | Similarity | 2.1a |
 | Responsiveness and disclosure | 2.2a |
 | Shared novelty | 4.3g |
+
+## Branch 0 · Searching
+
+> **FIT:** This is the live branch when the user has no one in mind. Part 1 then records only the user (You, the goal, the strategy) and the settings they spend time in; the sections about the other person stay empty until someone appears, and the live branch moves to 1.
+
+**What is being read.** No one is reading you in particular yet; everyone you meet will run the first filter in Branch 1. The work here comes before that: choosing where to spend your time so that you meet enough eligible people, often enough, for interest to grow both ways. Read as a market (L0), your odds are roughly the number of eligible people you meet, times how often you meet each again, times the share where interest turns out mutual, over the time you have. Each node below works on one of those terms. (derivation from L0 and L5; the product is a way of laying out the terms, not a tested model)
+
+### 0.1 · Where couples meet
+
+**Findings**
+
+- **0.1a · For most of human history, kin did much of the matching.** Across 190 hunting and gathering societies, almost all reproduction took place within marriage, and marriage was regulated by parents and close kin, with stronger control over daughters than sons ([Apostolou 2007](https://wrap.warwick.ac.uk/id/eprint/31169)). In HRAF's summary of that coding, marriages were mostly parental arrangements in 130 cases, 69.9% of them ([HRAF](https://hraf.yale.edu/hypotheses/112)); by Walker et al.'s account, arrangement by parents or close kin was the primary mode in 85% of the sample. A reconstruction on the 15 of those societies with genetic data puts arranged marriage back at least to the first migrations out of Africa, and calls the earlier record equivocal: 3 of the 8 African hunter-gatherer societies in the sample marry by courtship ([Walker et al. 2011](https://pmc.ncbi.nlm.nih.gov/articles/PMC3083418/)). (Moderate for recorded foraging societies: one author's coding of ethnographies, with the shares known here second-hand; Weak for the deep past: a reconstruction on 15 societies that its authors call equivocal)
+- **0.1b · Online has displaced friends as the main route.** In a national US survey of heterosexual couples, the share who met online rose from 2% of couples who met in 1995 to 39% in 2017, overtaking meeting through friends around 2013. Over the same years meeting through friends fell from 33% to 20%, family from 15% to 7%, coworkers from 19% to 11%, school from 10% to 5%, church from 7% to 4% and neighbors from 8% to 3%. Bars and restaurants rose, entirely through couples who met online and then met first in a bar or restaurant. Friends are dropping out of online meetings too: 11.2% of couples who met online in 2009 were brought together by a friend, against 3.7% in 2017 ([Rosenfeld, Thomas & Hausen 2019](https://pmc.ncbi.nlm.nih.gov/articles/PMC6731751)). Among all partnered US adults in 2022, whatever the length of their relationship, 10% had met their partner on a dating site or app, and one in five of those under 30 ([Pew 2023](https://www.pewresearch.org/internet/2023/02/02/the-who-where-and-why-of-online-dating-in-the-u-s/)). (Moderate: large US surveys that agree on the direction; one country, recalled answers, and a low cumulative response rate)
+- **0.1c · Online matters most where the local pool is thin.** In a 2009 US survey of 3,009 partnered adults, 41% of same-sex couples formed in the previous ten years had met online, against 17% of heterosexual couples, and over 60% of same-sex couples who met in 2008 and 2009. Among heterosexuals, meeting online tracked how scarce single partners were at each age, which the authors read as support for their thin-market account. Having home internet went with being partnered (71.8% against 35.9%), which may run either way, while the share of US adults aged 30 to 49 with a partner stayed at 72% to 73% from 1995 to 2009 ([Rosenfeld & Thomas 2012](https://public.data.donders.ru.nl/dccn/DSC_3010000.11_518_v1/Data%20challenge%20files/Documents/0003122412448050.pdf)). In 2022, 24% of partnered lesbian, gay and bisexual adults had met their partner online, against 9% of straight adults ([Pew 2023](https://www.pewresearch.org/internet/2023/02/02/the-who-where-and-why-of-online-dating-in-the-u-s/)). (Moderate: two US surveys agree; the same-sex samples are small, and the internet link is not shown to be a cause)
+
+**Moves**
+
+- Use more than one route. Online is now the largest single route for heterosexual couples, and still not the only one (0.1b).
+- Tell friends and family that you are looking, and for what. The network brokered matches for most of human history, and it vets you both before you meet; fewer people now use it, so it is a route few people compete in. (derivation from 0.1a, 0.1b and L1's "Their network assesses you"; untested: the tree holds no study of asking for introductions)
+- If your local pool is thin (you date your own sex, you are older, you live somewhere small), weight the search toward online (0.1c).
+
+### 0.2 · Does the route matter?
+
+**Findings**
+
+- **0.2a · How a couple met barely predicts how they fare.** Following US couples from 2009 to 2015, meeting online did not predict breaking up: about 7.0% a year against 7.3% for couples who met offline, once demographics were controlled, in data with 80% power to detect a 1.5-fold difference in the odds. Couples who met on dating websites married faster ([Rosenfeld 2017](https://sociologicalscience.com/download/vol-4/september/SocSci_v4_490to510.pdf)). Retrospective 2017 data found the same: how couples met had no significant effect on breakup once the decade of meeting was controlled ([Rosenfeld, Thomas & Hausen 2019](https://pmc.ncbi.nlm.nih.gov/articles/PMC6731751)). One survey of 19,131 Americans married between 2005 and 2012, more than a third of whom met online, found slightly fewer breakups (5.96% against 7.67%) and slightly higher satisfaction (5.64 against 5.48) among those who met online. eHarmony commissioned the survey, one author advised the company and another had directed its research lab, and the authors call the effects quite small ([Cacioppo et al. 2013](https://pmc.ncbi.nlm.nih.gov/articles/PMC3690854)). In a 2018 Swiss national survey of 3,245 partnered adults, the 104 who had met their partner through an app did not differ from offline couples in marriage intentions or wish for children; those not yet living together had stronger intentions to move in, and women who met through an app had stronger intentions to have a child within three years ([Potarca 2020](https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0243733)). (Moderate: independent national samples in two countries find no penalty; the one advantage found is small and came from a survey a dating company commissioned)
+- **0.2b · App users want relationships too, and not first of all.** Among 163 young Dutch adults who had used Tinder, love was a stronger motive than casual sex (2.24 against 1.88 on a 5-point scale), though excitement and the app's trendiness ranked higher still; men scored higher on casual sex ([Sumter, Vandenbosch & Ligtenberg 2017](https://repository.uantwerpen.be/docman/irua/d715fa/133447_2017_05_17.pdf)). (Weak: one small convenience sample)
+
+**Moves**
+
+- Choose a route for who is in it and what it lets you check, not for its reputation (0.2a).
+- On an app, read each person's intent from what they say and do; the app tells you little about it either way (0.2b; derivation from L3).
+
+### 0.3 · Proximity and repeated contact
+
+**Findings**
+
+- **0.3a · Distance decides who meets.** In a housing project for married student veterans, the two main factors in who became friends were the distance between houses and the direction they faced; in another project, residents who resented living there made few friends with neighbors, so contact was necessary but not sufficient. Students seated next to each other in class got to know each other more often than non-neighbors (Festinger 1953 and Byrne & Buehler 1955, via [Lott & Lott 1965](https://www.uni-muenster.de/imperia/md/content/psyifp/aeechterhoff/vorlesungkommunikation/lott_groupcohesattr_psychbull1965.pdf)). When 54 first-year students were given random seats at their first meeting, those seated next to each other, and even those in the same row, rated their friendship as closer a year later (Back, Schmukle & Egloff 2008, via [ScienceDaily](https://www.sciencedaily.com/releases/2008/06/080602163842.htm)). In the Dutch population register, half of the 144,624 opposite-sex couples who began living together in 2004 had lived within 6 km of each other beforehand, and 1 km was the most common distance; in a 1932 study, a third of married couples in Philadelphia had lived within five blocks of each other before marrying (Bossard 1932, via [Haandrikman et al. 2008](https://nidi.nl/shared/content/output/2008/psp-14-05-haandrikman.pdf)). The rise and limits of liking with exposure are in 1.2e. (Moderate: old field studies, one small randomized study and a whole national register agree; only the small study assigned proximity at random)
+
+**Moves**
+
+Choose your settings by three tests (derivation from 0.3a, 1.2e and L2, which needs months of contact for a long-term choice; the third test is a guess that it keeps you there long enough):
+
+1. Eligible people are there.
+2. You would see the same people again and again.
+3. You would do it anyway.
+
+- Stay in a few recurring settings for months rather than sampling many once: liking grows with repeated contact, and long contact is what shows hard-to-fake traits (derivation from 0.3a, 1.2e and L3; "months" is a guess).
+- Where you live, work and spend your evenings sets your pool more than any technique does; change the setting if the pool in it is wrong (derivation from 0.3a and 0.4a).
+- Exposure helps only from a decent start, and contact without goodwill makes no friends (1.2e, 0.3a).
+
+### 0.4 · Who is in the pool
+
+**Findings**
+
+- **0.4a · The sex ratio sets the terms.** In a national US sample of 986 unmarried women at four-year colleges, those on campuses with more women gave more negative appraisals of campus men and relationships, went on fewer traditional dates and were less likely to have had a college boyfriend; the authors call the effects substantively small ([Uecker & Regnerus 2010](https://pmc.ncbi.nlm.nih.gov/articles/PMC3130599/)). In the 1910 US census, among 21,973 men, status mattered more for marrying where men outnumbered women: the model predicts 56% of low-status and 60% of high-status 30-year-olds married in a balanced state, against 24% and 46% in a state with many more men ([Pollet & Nettle 2008](https://pmc.ncbi.nlm.nih.gov/articles/PMC2412948/)). Across 48 nations, interest in sex without commitment was lower where men were a larger share of the population ([Barber 2008](https://cdn3.psychologytoday.com/assets/attachments/3343/cross-national-differences-in-sociosexuality.pdf), reanalyzing [Schmitt 2005](https://www.cambridge.org/core/journals/behavioral-and-brain-sciences/article/abs/sociosexuality-from-argentina-to-zimbabwe-a-48nation-study-of-sex-culture-and-strategies-of-human-mating/E6442571B8E524AE8CAF7613BD4CECC8)). A review calls the evidence mixed and argues that gender norms decide whether a sex-ratio effect shows at all ([Hagen & Scelza 2024](https://www.cambridge.org/core/product/33A525F6047F01C8425BEC785D9255E2/core-reader)). (Moderate: consistent in campus, historical and cross-national data, all correlational, and a review that finds it mixed)
+- **0.4b · Online, men pursue and women are flooded.** On one US dating site, more than 80% of first messages came from men, and men's messages to women more desirable than themselves never drew a reply rate above 21% ([Bruch & Newman 2018](https://pmc.ncbi.nlm.nih.gov/articles/PMC6082652)). In data from another US site, 77.1% of contacts were men writing to women; men replied to women 26.4% of the time, women to men 15.9% ([Fiore et al. 2010](https://gwern.net/doc/sociology/technology/2010-fiore.pdf)). Test accounts that liked every Tinder profile around them, mostly in London, matched 0.6% of the time as men and 10.5% as women; in a small survey, a third of men said they regularly liked most profiles, while 93% of women said they liked only profiles they were attracted to ([Tyson et al. 2016](https://arxiv.org/pdf/1607.01952)). Among Americans who had dated online in the previous five years, 57% of men against 24% of women felt they got too few messages, and women were five times as likely to feel they got too many (30% against 6%); 60% of female users aged 18 to 34 had been contacted again after saying they were not interested, and 57% had been sent explicit messages or images they did not ask for ([Pew 2020](https://www.pewresearch.org/internet/2020/02/06/the-virtues-and-downsides-of-online-dating/)). Among single Americans looking for a partner, men were more likely than women to have used a site or app in the past year (50% against 37%) ([Pew 2023](https://www.pewresearch.org/internet/2023/02/02/the-who-where-and-why-of-online-dating-in-the-u-s/)). (Moderate: large US surveys and several single-site datasets agree on the direction; the Tinder figures come from test accounts with stock photos)
+
+**Moves**
+
+- Before choosing a setting, ask how many eligible, single people of the sex you date are in it, how many rivals, and how many want what you want (derivation from 0.4a and L0's market).
+- A setting where your sex is the scarcer one improves your terms; pick it for a real interest too, or you will not stay long enough for 0.3 to work (derivation from 0.4a and 0.3a).
+- If you are a man on a mixed-sex app, expect a low base rate, and spend most of your effort in settings with repeated contact; liking everyone is common among men and is the opposite of the selective interest that gets returned (derivation from 0.4b, 0.3a and 1.2b).
+- If you are a woman on a mixed-sex app, volume is not the problem, filtering is: decide before you start what you are screening for (derivation from 0.4b and 0.5b). Someone who keeps writing after a no has shown you what they do with one (Ground rules, Consent).
+
+### 0.5 · How many, and how picky
+
+**Findings**
+
+- **0.5a · Whom you will desire cannot be read from a profile.** In two speed-dating samples of 163 and 187 students, more than 100 traits and preferences measured beforehand predicted how much a person desired others in general and was desired in general, but none of their combinations predicted who desired whom in particular. That person-specific desire was the largest share of the variance, and it was best predicted, after each date, by feelings of chemistry ([Joel, Eastwick & Finkel 2017](https://www.gwern.net/doc/psychology/2017-joel.pdf)). A review of online dating found that it gives unprecedented access to potential partners, but reduces people to profiles, and that a large pool can bring on an evaluative mindset that objectifies partners; a short spell of messaging before meeting helps, and a long one can hurt when the meeting fails to match it. It found no compelling evidence that matching algorithms work ([Finkel et al. 2012](http://faculty.wcas.northwestern.edu/eli-finkel/documents/2012_FinkelEastwickKarneyReisSprecher_PSPI.pdf)). The gap between stated ideals and actual desire is L4d. (Moderate: two samples with an out-of-sample test, on one campus and after four minutes; the algorithm verdict is a review's reading of absent evidence)
+- **0.5b · Abundance makes choosers shallower and more rejecting.** Across 84 speed-dating events with 3,738 people, choosers faced with more options paid less attention to traits that take time to assess, such as occupation and education, and more to those seen at a glance, such as height and weight ([Lenton & Francesconi 2010](https://doi.org/10.1177/0956797610364958)); in the same events, more varied sets of dates drew fewer proposals and more people who proposed to no one ([Lenton & Francesconi 2011](https://pmc.ncbi.nlm.nih.gov/articles/PMC3130243/)). In three studies of online photo choice, the chance of accepting a partner fell by 27% on average from the first option to the last, through falling satisfaction with the pictures and with one's own success; in one study the fall was found only in women ([Pronk & Denissen 2020](https://dspace.library.uu.nl/bitstream/handle/1874/409664/1948550619866189.pdf?sequence=1)). Forty users swiping real profiles for five minutes showed no change in selectivity ([Cohen & Todd 2018](https://escholarship.org/content/qt3v4040kr/qt3v4040kr.pdf?t=sgipfl)). Students who chose from 24 profiles rather than 6 were less satisfied with their choice a week later ([D'Angelo & Toma 2017](https://doi.org/10.1080/15213269.2015.1121827)). (Moderate for the shift in cues: a large field dataset, correlational; Weak for growing rejection and dissatisfaction: small studies, mostly of photos rather than available people, with one null result)
+- **0.5c · People aim a little above themselves, and their standards track their own standing.** On one US dating site, men and women wrote to people about 25% more desirable than themselves, with desirability measured from who wrote to and answered whom; writing longer messages to them paid off in only one of the four cities studied ([Bruch & Newman 2018](https://pmc.ncbi.nlm.nih.gov/articles/PMC6082652)). On another site with over a million users, users' own popularity predicted the popularity of those they contacted (r = .17 for men, .26 for women), and writing to someone of similar popularity did not raise the chance of a reply ([Taylor et al. 2011](https://people.ischool.berkeley.edu/~coye/Pubs/Articles/MatchingHypothesis2011.pdf)). Among 158 speed-daters in their twenties, the threshold each person used to say yes tracked their self-rated attractiveness (r = .81 for women, .69 for men); offer rates stayed roughly flat through the evening, and the data could not settle whether people adjusted their thresholds as it went ([Beckage et al. 2009](https://escholarship.org/uc/item/9tz3r94n)). In two experiments, rejection or acceptance by the other sex shifted mating aspirations, through changes in self-esteem ([Kavanagh, Robins & Ellis 2010](https://doi.org/10.1037/a0018188)). That a search which adjusts its aspiration to the offers and rejections it receives does well comes from a simulation ([Todd & Miller 1999](https://web.archive.org/web/2020/https://abcwest.cogs.indiana.edu/pmwiki/pdf/todd.frompride.1999.pdf)). (Moderate for where people aim: large site datasets; Weak for how standards adjust: one small speed-dating analysis, two small experiments read as an abstract, and a model)
+- **0.5d · Searching can burn you out.** Among 493 single app users followed over 12 weeks (190 to the end), emotional exhaustion and a sense of inefficacy rose over time, more in those who were depressed, anxious or lonely ([Sharabi, Von Feldt & Ha 2024](https://doi.org/10.1177/14614448241286788)). In a national US panel of 521 app users, people felt lonelier when they used apps for social approval but not when they used them to look for a relationship, and felt lonelier and less satisfied when they believed they were not attracting partners ([Stević et al. 2025](https://doi.org/10.1177/20563051251346888)). (Weak: two surveys read as abstracts, one with heavy attrition)
+
+**Moves**
+
+- Meet in person soon. Whom you will desire shows only in contact, and a long run of messages before a first meeting can hurt (0.5a).
+- Screen profiles only on what a profile can show and what would end it anyway, such as wanting children, faith or where to live, and leave chemistry to the meeting (derivation from 0.5a and 3.2).
+- Keep each round of browsing short, and stop when you notice you are rejecting everyone; the drift shows in the choosing, not in the options (derivation from 0.5b; the length of a round is a guess).
+- Write to the people you actually want, including some a little above you: most people do, and it costs only a lower reply rate (0.5c, 0.4b). Set your standard from how people respond to you over weeks, not from one bad evening, which shifts aspirations through self-esteem (derivation from 0.5c).
+- Raising your own Level 4 rows widens the pool that replies (derivation from 0.5c and L4b); clear the thresholds first (L4).
+- Use apps to look for someone, not to check that you are wanted, and pause when the search starts to exhaust you (0.5d).
+
+### 0.6 · Time
+
+**Findings**
+
+- **0.6a · Desirability moves with age differently for each sex.** On one US dating site, the average woman's desirability fell from age 18 to 60, while men's peaked around 50; more education always raised men's desirability, and for women an undergraduate degree was the most desirable level ([Bruch & Newman 2018](https://pmc.ncbi.nlm.nih.gov/articles/PMC6082652)). (Moderate: a large behavioral dataset from one site in four US cities over one month)
+- **0.6b · For a family, the woman's age sets the deadline.** A simulation of 10,000 couples, calibrated on age-specific pregnancy chances in historical natural-fertility populations and on Dutch IVF results, puts the latest age for the woman to start trying, for a 90% chance of one, two or three children, at 32, 27 and 23 without IVF and 35, 31 and 28 with it; for a 75% chance, at 37, 34 and 31 without IVF; for 50%, at 41, 38 and 35. The authors say the conclusions would have been more persuasive if drawn from large prospective studies ([Habbema et al. 2015](https://academic.oup.com/humrep/article/30/9/2215/621769)). (Weak: a model, calibrated on real data but not tested against outcomes)
+
+**Moves**
+
+- If you want children, work back from the family size you want and the chance you will accept (0.6b), then add the time a search and a courtship take. The deadline runs on the woman's age, whichever of you is searching (derivation from 0.6b and Branch 3; how long a courtship takes is a guess for each couple).
+- Treat the search as a project with a time budget and settings chosen on purpose, not as waiting to be found (derivation from 0.3a and 0.6).
+
+**Gaps.** This branch covers where to look and how to search. It does not cover what to do on arrival: profiles, first messages and approaching someone are first impressions, for Branch 1. It has little on matchmakers, speed dating as a route or singles events; on cultures where families still arrange or broker marriages; on same-sex pools beyond 0.1c; on safety when meeting strangers from apps; or on a plan for self-improvement aimed at the search.
 
 ## Branch 1 · Meeting
 
@@ -567,7 +667,7 @@ Most pickup moves grow from a real branch. Each verdict judges a move on its evi
 | Peacocking (loud outfits) | L3 display, but cheap and easy to fake | Drop | Good fit, grooming and a consistent personal style instead |
 | Overstating yourself, or misstating your situation or intent | L2 they choose on what they know | Loan or debt | What they chose you on is the first thing long contact checks (L3) |
 
-**Gaps.** This branch covers first conversations and pickup advice. It has little on a crush of long standing (a friend, a colleague, a classmate), on meeting through apps, on women making the approach, or on same-sex meeting. It has nothing yet for a reader with no particular person in mind: where and how to meet people, and self-improvement aimed at a goal.
+**Gaps.** This branch covers first conversations and pickup advice. It has little on a crush of long standing (a friend, a colleague, a classmate), on profiles and first messages on apps, on women making the approach, or on same-sex meeting. Where to meet people is in Branch 0; self-improvement aimed at a goal is not covered yet.
 
 ## Branch 2 · Talking and dating
 
@@ -1126,6 +1226,45 @@ Every page a citation links, grouped by the part of the tree where it is first c
 - [Jensen-Campbell, Graziano & West 1995, Dominance, prosocial orientation, and female preferences: do nice guys really finish last? (abstract, read from the OpenAlex record)](https://doi.org/10.1037/0022-3514.68.3.427)
 - [Eastwick & Finkel 2008, Sex differences in mate preferences revisited](https://pubmed.ncbi.nlm.nih.gov/18211175/)
 - [Eastwick et al. 2014, Predictive validity of ideal partner preferences (meta-analysis)](https://www.ncbi.nlm.nih.gov/pubmed/23586697/)
+
+**Branch 0 · Searching**
+
+- [Apostolou 2007, Sexual selection under parental choice: the role of parents in the evolution of human mating (abstract)](https://wrap.warwick.ac.uk/id/eprint/31169)
+- [HRAF, hypothesis page on Apostolou 2007, with the share of parental arrangements](https://hraf.yale.edu/hypotheses/112)
+- [Walker, Hill, Flinn & Ellsworth 2011, Evolutionary history of hunter-gatherer marriage practices, with Apostolou's 85% figure](https://pmc.ncbi.nlm.nih.gov/articles/PMC3083418/)
+- [Rosenfeld, Thomas & Hausen 2019, Disintermediating your friends: how online dating in the United States displaces other ways of meeting](https://pmc.ncbi.nlm.nih.gov/articles/PMC6731751)
+- [Pew Research Center 2023, The who, where and why of online dating in the U.S.](https://www.pewresearch.org/internet/2023/02/02/the-who-where-and-why-of-online-dating-in-the-u-s/)
+- [Rosenfeld & Thomas 2012, Searching for a mate: the rise of the Internet as a social intermediary (publisher's PDF, on a Radboud University data repository)](https://public.data.donders.ru.nl/dccn/DSC_3010000.11_518_v1/Data%20challenge%20files/Documents/0003122412448050.pdf)
+- [Rosenfeld 2017, Marriage, choice, and couplehood in the age of the Internet](https://sociologicalscience.com/download/vol-4/september/SocSci_v4_490to510.pdf)
+- [Cacioppo et al. 2013, Marital satisfaction and break-ups differ across on-line and off-line meeting venues](https://pmc.ncbi.nlm.nih.gov/articles/PMC3690854)
+- [Potarca 2020, The demography of swiping right: couples who met through dating apps in Switzerland](https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0243733)
+- [Sumter, Vandenbosch & Ligtenberg 2017, Love me Tinder: untangling emerging adults' motivations for using the dating application Tinder (author's version)](https://repository.uantwerpen.be/docman/irua/d715fa/133447_2017_05_17.pdf)
+- [Lott & Lott 1965, Group cohesiveness as interpersonal attraction, with Festinger 1953 and Byrne & Buehler 1955](https://www.uni-muenster.de/imperia/md/content/psyifp/aeechterhoff/vorlesungkommunikation/lott_groupcohesattr_psychbull1965.pdf)
+- [ScienceDaily, the Association for Psychological Science's release on Back, Schmukle & Egloff 2008, Becoming friends by chance](https://www.sciencedaily.com/releases/2008/06/080602163842.htm)
+- [Haandrikman et al. 2008, Geography matters: patterns of spatial homogamy in the Netherlands, with Bossard 1932](https://nidi.nl/shared/content/output/2008/psp-14-05-haandrikman.pdf)
+- [Uecker & Regnerus 2010, Bare market: campus sex ratios, romantic relationships, and sexual behavior](https://pmc.ncbi.nlm.nih.gov/articles/PMC3130599/)
+- [Pollet & Nettle 2008, Driving a hard bargain: sex ratio and male marriage success in a historical US population](https://pmc.ncbi.nlm.nih.gov/articles/PMC2412948/)
+- [Barber 2008, Cross-national variation in the motivation for uncommitted sex: the role of disease and social risks](https://cdn3.psychologytoday.com/assets/attachments/3343/cross-national-differences-in-sociosexuality.pdf)
+- [Schmitt 2005, Sociosexuality from Argentina to Zimbabwe: a 48-nation study of sex, culture, and strategies of human mating (abstract)](https://www.cambridge.org/core/journals/behavioral-and-brain-sciences/article/abs/sociosexuality-from-argentina-to-zimbabwe-a-48nation-study-of-sex-culture-and-strategies-of-human-mating/E6442571B8E524AE8CAF7613BD4CECC8)
+- [Hagen & Scelza 2024, Sex ratios and gender norms: why both are needed to understand sexual conflict in humans](https://www.cambridge.org/core/product/33A525F6047F01C8425BEC785D9255E2/core-reader)
+- [Bruch & Newman 2018, Aspirational pursuit of mates in online dating markets](https://pmc.ncbi.nlm.nih.gov/articles/PMC6082652)
+- [Fiore et al. 2010, Who's right and who writes (a third-party copy)](https://gwern.net/doc/sociology/technology/2010-fiore.pdf)
+- [Tyson, Perta, Haddadi & Seto 2016, A first look at user activity on Tinder (arXiv)](https://arxiv.org/pdf/1607.01952)
+- [Pew Research Center 2020, The virtues and downsides of online dating](https://www.pewresearch.org/internet/2020/02/06/the-virtues-and-downsides-of-online-dating/)
+- [Joel, Eastwick & Finkel 2017, Is romantic desire predictable? Machine learning applied to initial romantic attraction (a third-party copy)](https://www.gwern.net/doc/psychology/2017-joel.pdf)
+- [Finkel, Eastwick, Karney, Reis & Sprecher 2012, Online dating: a critical analysis from the perspective of psychological science](http://faculty.wcas.northwestern.edu/eli-finkel/documents/2012_FinkelEastwickKarneyReisSprecher_PSPI.pdf)
+- [Lenton & Francesconi 2010, How humans cognitively manage an abundance of mate options (abstract, read from the OpenAlex record)](https://doi.org/10.1177/0956797610364958)
+- [Lenton & Francesconi 2011, Too much of a good thing? Variety is confusing in mate choice](https://pmc.ncbi.nlm.nih.gov/articles/PMC3130243/)
+- [Pronk & Denissen 2020, A rejection mind-set: choice overload in online dating](https://dspace.library.uu.nl/bitstream/handle/1874/409664/1948550619866189.pdf?sequence=1)
+- [Cohen & Todd 2018, No changes in speed and selectivity in mobile dating choices over time (abstract)](https://escholarship.org/content/qt3v4040kr/qt3v4040kr.pdf?t=sgipfl)
+- [D'Angelo & Toma 2017, There are plenty of fish in the sea: the effects of choice overload and reversibility on online daters' satisfaction with selected partners (abstract, read from the OpenAlex record)](https://doi.org/10.1080/15213269.2015.1121827)
+- [Taylor, Fiore, Mendelsohn & Cheshire 2011, "Out of my league": a real-world test of the matching hypothesis](https://people.ischool.berkeley.edu/~coye/Pubs/Articles/MatchingHypothesis2011.pdf)
+- [Beckage, Todd, Penke & Asendorpf 2009, Testing sequential patterns in human mate choice using speed dating](https://escholarship.org/uc/item/9tz3r94n)
+- [Kavanagh, Robins & Ellis 2010, The mating sociometer: a regulatory mechanism for mating aspirations (abstract, read from the OpenAlex record)](https://doi.org/10.1037/a0018188)
+- [Todd & Miller 1999, From pride and prejudice to persuasion: satisficing in mate search (archived copy, opening pages)](https://web.archive.org/web/2020/https://abcwest.cogs.indiana.edu/pmwiki/pdf/todd.frompride.1999.pdf)
+- [Sharabi, Von Feldt & Ha 2024, Burnt out and still single: susceptibility to dating app burnout over time (abstract, read from the OpenAlex record)](https://doi.org/10.1177/14614448241286788)
+- [Stević, Lee, Liu & Hancock 2025, Of loving and losing (abstract, read from the OpenAlex record)](https://doi.org/10.1177/20563051251346888)
+- [Habbema, Eijkemans, Leridon & te Velde 2015, Realizing a desired family size: when should couples start?](https://academic.oup.com/humrep/article/30/9/2215/621769)
 
 **Branch 1 · Meeting**
 
