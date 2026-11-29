@@ -131,7 +131,6 @@ A grade rates the evidence behind the finding it follows, including a finding th
 - **Weak:** small studies, failed replications or lore without data.
 - *Derivation* marks advice that follows from the tree but is untested. It carries no grade.
 - **Not graded** marks a sourced description or figure whose strength was not weighed, such as a clinical definition.
-- **(no source cited)** marks a graded claim that names no source at all. Treat it as provisional until someone opens a source and links it; these claims are listed under "Open problems" in Part 3.
 
 Two cautions apply to every branch:
 
@@ -383,7 +382,7 @@ The sex that invests more per child is choosier. A woman's minimum investment is
 
 - **Choice runs both ways.** A committed man invests heavily, so he chooses too: each of you is picking a co-investor for decades.
 - **A chooser asks two questions:** what would this person pass on (health, looks, confidence), and what would they give (competence, resources, kindness, commitment)? Pickup calls this "attraction vs comfort." The person who credibly shows both wins.
-- **L1d · Paternity uncertainty.** Men evolved to weigh fidelity cues and to be jealous of sexual infidelity. Women's matching risk is losing his investment, so they watch emotional loyalty. (Moderate: the difference is real, its size depends on measurement; no source cited)
+- **L1d · Paternity uncertainty.** A man can invest unknowingly in a child that is not his; a woman's matching risk is losing his investment to a rival. The predicted difference in jealousy appears: among 63,894 US adults, 54% of heterosexual men and 35% of heterosexual women said a partner's sexual infidelity would upset them more than an emotional one, while gay, lesbian and bisexual men and women did not differ ([Frederick & Fales 2016](https://europepmc.org/article/MED/25518816)). In 1,074 Norwegian students it was as large on rating scales as on forced choices ([Bendixen, Kennair & Buss 2015](https://labs.la.utexas.edu/buss/files/2015/09/jealousy-2015.pdf)), though a meta-analysis of 47 samples found it smaller on rating scales (Sagarin et al. 2012, secondhand via Bendixen et al.), and a critical review found it only in hypothetical choices, contradicted by reported reactions to real infidelity ([Harris 2003](https://europepmc.org/article/MED/12676643)). (Moderate: the difference is real among heterosexuals, and its size depends on measurement)
 - **Their network assesses you.** A woman's mother, sisters and close friends were her ancestral support system. A partner's family and close friends still read you, and their read is part of the assessment (3.4).
 
 ### Level 2 · Strategy: short-term and long-term
@@ -419,7 +418,7 @@ In a one-shot game with a stranger, bluffing can pay. In a repeated game the oth
 | A trait you never built, or a false account of something they chose you on, such as your situation or your intent | The discovery lowers their trust in your other signals too | A debt, called in once the contact runs long enough |
 
 - **Congruence.** A signal that contradicts behavior is discounted and drags down trust in the other signals.
-- **L3b · Probing is normal.** Challenges and teases check whether you are who you seem. The stronger pickup claim, that women "test" on purpose and often, has no data behind it. (Weak: lore on both counts; no source cited)
+- **L3b · Probing is normal.** People test a partner without saying so: 181 respondents described "secret tests" for learning where an opposite-sex relationship stood, women reported more of them than men, and they were most common while a friendship was turning romantic ([Baxter & Wilmot 1984](https://academic.oup.com/hcr/article-abstract/11/2/171/4587742)). A tease is a playful provocation that can end friendly or hostile ([Keltner et al. 2001](https://europepmc.org/article/MED/11316012)). Those tests ask how the other person feels about the relationship. The pickup claim, that women deliberately test a man's status or confidence, is a different one: no study of it was found, and a review of pickup claims against the research does not mention it ([Oesch & Miklousic 2012](https://pmc.ncbi.nlm.nih.gov/articles/PMC10429087)). (Weak: one self-report study for the testing, none for the pickup claim)
 - **The cheapest way to show a trait is to have it.** Real confidence, meaning competence plus not needing one particular outcome, costs nothing to show. Acted confidence costs effort and is a loan: it buys time to build the real thing, and it holds only until something tests it.
 - **Hard-to-fake signals worth building:** fitness, a mastered skill, a real social circle, keeping your word, generosity with your time.
 
@@ -502,11 +501,11 @@ The mechanics behind each estimate live in the branch where they do most of thei
 
 **Findings**
 
-- **1.2a · Behavior signals options.** Being unhurried, not over-investing early and taking a no calmly read as high value; neediness reads as few options. (Moderate; no source cited)
+- **1.2a · Behavior signals options.** How easy you are to get is read as a cue to your value. In three experiments, people rated an opposite-sex stranger as a more valued mate, and desired them more, when the stranger was selective or took effort to win over. The authors add that being too easy to attract may read as desperate, and that seeming disinterested or arrogant backfires ([Birnbaum, Zholtack & Reis 2020, via University of Rochester](https://www.rochester.edu/newscenter/why-playing-hard-to-get-may-work-435602/); [the first author's account](https://www.psypost.org/new-study-sheds-light-on-how-and-why-being-hard-to-get-can-make-you-seem-more-desirable/)). Among 116 speed-daters, the anxiously attached were less popular and less selective, beyond the effect of looks ([McClure et al. 2010](https://europepmc.org/article/MED/20573948)). (Moderate: staged first encounters, and one speed-dating sample)
 - **1.2b · Selective interest beats general interest.** Speed-daters who desired most of their dates were desired less in return (r = −.41), while desire aimed at one person tended to be returned ([Eastwick et al. 2007](https://elifinkel.squarespace.com/s/Eastwicketal_2007_000.pdf)). (Strong)
 - **1.2c · Uncertainty is a small, fragile effect.** Women unsure how much a man liked them rated him most attractive, in one study of 47 students rating profiles ([Whitchurch et al. 2011](https://stafforini.com/works/whitchurch-2011-he-loves-me/)). (Weak) Prolonged uncertainty turns into anxiety.
 - **1.2d · Social proof.** Women rated men more desirable when shown with a woman; men showed no clear effect ([Gouda-Vossos et al. 2018](https://link.springer.com/10.1007/s40750-018-0099-y)). It may be general social learning, and the meta-analysis found moderate publication bias toward positive results. (Moderate)
-- **1.2e · Repeated exposure.** Liking grows with repeated pleasant contact, unless the first reaction was negative. (Strong; no source cited)
+- **1.2e · Repeated exposure.** Liking rises with repeated exposure and then levels off or falls, an inverted U, across 81 articles ([Montoya et al. 2017](https://europepmc.org/article/MED/28263645)). Between people it holds in live contact: strangers of the same sex liked each other more the longer they talked and the more often they chatted online ([Reis et al. 2011](https://www.sas.rochester.edu/psy/people/faculty/reis_harry/assets/pdf/ReisManiaciCaprarielloEastwickFinkel_2011.pdf)). It does not rescue a bad start: exposure raised liking for positive images and not for negative ones ([Mrkva & Van Boven 2020](https://par.nsf.gov/servlets/purl/10198302)), and more familiarity with obnoxious people brought more dislike (Ebbesen, Kjos & Konečni 1976, secondhand via Reis et al.). One dissent: when people only learned more facts about someone, liking fell on average as differences surfaced ([Norton, Frost & Ariely 2007](https://europepmc.org/article/MED/17201545)). (Strong for the basic effect; contested for learning more about a person)
 
 **Moves**
 
@@ -514,6 +513,7 @@ The mechanics behind each estimate live in the branch where they do most of thei
 - Manufactured hot-and-cold is weighed in 1.3 (1.2c).
 - A real social life helps (1.2d). A staged one is a debt if it is found out (L3).
 - Prefer settings with repeated contact: shared activities, friends of friends, classes, community groups. They give time to show long-term traits. (derivation from L2 and 1.2e)
+- Stay unhurried, don't over-invest early and take a no calmly: chasing any yes reads as few options, and calm under rejection is what emotional stability is read from. (derivation from 1.2a and L4)
 - When an invitation meets "I'm busy": one clear, easy offer with a time. Without a counter-offer, let it go warmly. (derivation from 1.2a; their interest is information, L5)
 
 ### 1.3 · Pickup advice, sorted
@@ -752,7 +752,7 @@ None of its own yet; the moves rest on 2.4a and 2.4b.
 - **4.2a · Accepting influence is a strength.** In 130 newlywed couples followed for six years, husbands who accepted their wives' influence had happier, more stable marriages ([Gottman et al. 1998, via UW News](https://www.washington.edu/news/1998/02/20/husbands-willingness-to-be-influenced-by-wife-share-power-are-key-predictors-of-newlywed-happiness-stability-uw-study-shows/)). (Moderate: critics question the sampling and controls; [Stanley, Bradbury & Markman 2000](https://www.proquest.com/docview/219750581))
 - **4.2b · Why you yield matters more than how often.** In dating couples' two-week diaries, sacrifices made to please a partner or grow closer went with better mood and relationship quality; those made to avoid conflict or guilt went with worse mood, lower satisfaction and more breakups ([Impett et al. 2005, via Greater Good](https://greatergood.berkeley.edu/article/item/sacrificial_rights_and_wrongs/)). (Moderate) Partners sense hidden feelings during a sacrifice, and it costs them ([Impett et al. 2014](https://labsites.rochester.edu/lelab/wp-content/uploads/2020/06/Impett-et-al.-2014-The-costs-of-perceived-partner-suppression-during-relationship-sacrifice.pdf)). For people with a strongly interdependent self, more common in Asian cultures, holding back negative feelings while sacrificing felt authentic ([Le & Impett 2013](https://www.psychologicalscience.org/journals/psychological-science/0956797613475365/)). The test is whether the yielding feels freely chosen.
 - **4.2c · The start decides the end.** In 124 newlywed couples, the first three minutes of a conflict discussion predicted divorce or stability six years later ([Carrère & Gottman 1999](https://pubmed.ncbi.nlm.nih.gov/10526767/)). (Moderate)
-- **4.2d · Four patterns to avoid.** Gottman linked four patterns to divorce: criticism of character, contempt (the worst), defensiveness and stonewalling (timings in 5.1a). (Moderate: the patterns are supported; the famous 90%-plus prediction figures are disputed)
+- **4.2d · Four patterns to avoid.** Gottman linked four patterns to divorce: criticism of character, contempt (the worst: his institute calls it the single greatest predictor), defensiveness and stonewalling ([Gottman Institute](https://www.gottman.com/blog/the-four-horsemen-recognizing-criticism-contempt-defensiveness-and-stonewalling/); timings in 5.1a). In 73 couples studied four years apart, the group at greater risk of dissolution showed more defensiveness, stubbornness and withdrawal ([Gottman & Levenson 1992](https://europepmc.org/article/MED/1403613)). The famous 90%-plus prediction figures are disputed: by 2001 no such equation had been checked on fresh couples from the general population, and a demonstration equation that classified 90% of the sample it was built on was right only 29% of the time when it predicted divorce in a new one ([Heyman & Slep 2001](https://pmc.ncbi.nlm.nih.gov/articles/PMC1622921)). (Moderate: the patterns are supported, also in 5.1c; the prediction figures are not)
 - **4.2e · Most conflicts never get solved.** About 69% of couple conflicts are perpetual, in happy couples too ([Gottman Institute](https://www.gottman.com/blog/everything-turns-into-an-argument/)). (Moderate) Unsolved is normal; the harm comes from a problem never raised, or raised with contempt.
 - **4.2f · Avoiding conflict is survivable; losing positives is not.** Stable couples keep about five positive moves per negative one during conflict, whether their style is volatile or conflict-avoiding; couples headed for divorce average 0.8 ([Gottman research summary](https://gottmancouplesretreats.com/?p=915)). (Moderate)
 - **4.2g · Withdrawal hurts whoever does it.** Across 74 studies (14,255 people), the demand-withdraw pattern went with lower satisfaction, less intimacy and poorer communication (r = .36), equally harmful whichever partner withdrew ([Schrodt et al. 2014](https://informahealthcare.com/doi/full/10.1080/03637751.2013.813632)). (Strong for the link; the direction is unclear)
@@ -1066,7 +1066,7 @@ Popular claims from pickup and pop psychology, with their status and the place i
 | Women only care about money | Overstated | L4d |
 | Nice guys finish last | Wrong as stated | L4c |
 | Opposites attract | Not supported | 2.1a |
-| Playing hard to get works | Mostly wrong | 1.2b, 1.2c |
+| Playing hard to get works | Partly true | 1.2a, 1.2b, 1.2c |
 | Pheromone sprays | Not supported | 1.1b |
 | Be seen with women, she'll copy | Partly true | 1.2d |
 | "Happy wife, happy life": just give in | Overstated | 4.2a, 4.2b |
@@ -1084,9 +1084,8 @@ Popular claims from pickup and pop psychology, with their status and the place i
 
 Places where the core does not yet meet its own "Rules for evidence". Each is marked where it stands and waits for a pass with the sources open. A branch's Gaps paragraph lists what the tree does not cover; this list is about what it covers on thin support. Fixing an item is a change to the core: adding an opened source is a free edit, and a regrade is a proposal.
 
-- **Graded findings that cite no source:** L1d, L3b, 1.2a and 1.2e. 1.2a carries the most weight, because many moves and several 1.3 verdicts cite it. 4.2d names Gottman but links no page and carries no marker.
-- **Grades to settle.** L4a and 4.3a have no grade of their own; their tables grade row by row. 3.2a is "Not graded" although it has a source. 5.2a carries a split grade, "Weak to Moderate". 1.3a and 1.3b were regraded to rate their evidence instead of the claim they answer, and each rests on one source. L0a, L0b and L3a are graded on theory alone: their sources are models and arguments, and no test is cited.
-- **Second-hand reading has two labels.** "Secondhand" has a list in Sources, while about 30 more citations are marked "via" a press release, a news story or a blog and counted as opened. Neither label is defined under "Evidence grades", and the two secondhand citations in 3.3a link no page. The labels need defining, and the "via" citations need tracing to their papers. Three secondhand sources had no page that could be opened: Tinbergen 1963, Zahavi 1975 and Reis & Shaver 1988.
+- **Grades to settle.** L4a and 4.3a have no grade of their own; their tables grade row by row. 3.2a is "Not graded" although it has a source. 5.2a carries a split grade, "Weak to Moderate". 1.3a and 1.3b were regraded to rate their evidence instead of the claim they answer, and each rests on one source. L0a, L0b and L3a are graded on theory alone: their sources are models and arguments, and no test is cited. 1.2a's source found that seeming harder to get raised a person's perceived value, which bears on a verdict written before it was opened: the "Drop" on scarcity tactics in 1.3.
+- **Second-hand reading has two labels.** "Secondhand" has a list in Sources, while about 30 more citations are marked "via" a press release, a news story or a blog and counted as opened. Neither label is defined under "Evidence grades", and the two secondhand citations in 3.3a link no page. The labels need defining, and the "via" citations need tracing to their papers. Four secondhand sources had no page that could be opened: Tinbergen 1963, Zahavi 1975, Reis & Shaver 1988 and Sagarin et al. 2012.
 - **Reasoning inside findings.** Several findings carry a sentence of interpretation after their grade, for example L1c, 1.2c, 4.2e and 5.1f. By the rules these are derivations: each needs a tag or a place under Moves.
 - **Moves with no named basis.** Most of 3.4 and 3.5, the visit list in 2.4 and the stance table in 4.2 name no finding, level or Profile fact.
 
@@ -1094,7 +1093,7 @@ Places where the core does not yet meet its own "Rules for evidence". Each is ma
 
 Every page opened for this manual, grouped by the part of the tree where it is first cited.
 
-**Secondhand.** Cited as summarized in a linked page, not read directly: Curtis & Ellison 2002, Vaaler et al. 2009, Call & Heaton 1997, Metts, Cupach & Bejlovec 1989, Hill, Rubin & Peplau 1976, Bolger et al. 2000, Jensen-Campbell, Graziano & West 1995, Sheldon, Boehm & Lyubomirsky 2012, Schneider & Kenny 2000, Tinbergen 1963, Zahavi 1975, Reis & Shaver 1988.
+**Secondhand.** Cited as summarized in a linked page, not read directly: Curtis & Ellison 2002, Vaaler et al. 2009, Call & Heaton 1997, Metts, Cupach & Bejlovec 1989, Hill, Rubin & Peplau 1976, Bolger et al. 2000, Jensen-Campbell, Graziano & West 1995, Sheldon, Boehm & Lyubomirsky 2012, Schneider & Kenny 2000, Tinbergen 1963, Zahavi 1975, Reis & Shaver 1988, Sagarin et al. 2012, Ebbesen, Kjos & Konečni 1976.
 
 **Trunk**
 
@@ -1104,10 +1103,16 @@ Every page opened for this manual, grouped by the part of the tree where it is f
 - [Trivers 1972, Parental investment and sexual selection](https://joelvelasco.net/teaching/3330/trivers72-parentalinvestment.pdf)
 - [Schmitt et al. 2003, Desire for sexual variety in 52 nations](https://kops.uni-konstanz.de/items/version/1177)
 - [Sear & Mace 2008, Who keeps children alive?](https://eprints.lse.ac.uk/21225)
+- [Frederick & Fales 2016, Upset over sexual versus emotional infidelity among gay, lesbian, bisexual, and heterosexual adults (Europe PMC)](https://europepmc.org/article/MED/25518816)
+- [Bendixen, Kennair & Buss 2015, Jealousy: strong sex differences using both forced choice and continuous measures, with Sagarin et al. 2012](https://labs.la.utexas.edu/buss/files/2015/09/jealousy-2015.pdf)
+- [Harris 2003, A review of sex differences in sexual jealousy (Europe PMC)](https://europepmc.org/article/MED/12676643)
 - [Buss & Schmitt 1993, Sexual strategies theory (Europe PMC)](https://europepmc.org/article/MED/8483982)
 - [Gangestad & Simpson 2000, The evolution of human mating: trade-offs and strategic pluralism](https://doi.org/10.1017/S0140525X0000337X)
 - [Grafen 1990, Biological signals as handicaps, with Zahavi 1975](https://smg.media.mit.edu/library/Grafen.BioSignalsHandicaps.pdf)
 - [Penn & Számadó 2020, The Handicap Principle: how an erroneous hypothesis became a scientific principle (Europe PMC)](https://europepmc.org/article/MED/31642592)
+- [Baxter & Wilmot 1984, "Secret tests": social strategies for acquiring information about the state of the relationship (abstract)](https://academic.oup.com/hcr/article-abstract/11/2/171/4587742)
+- [Keltner et al. 2001, Just teasing: a conceptual analysis and empirical review (Europe PMC)](https://europepmc.org/article/MED/11316012)
+- [Oesch & Miklousic 2012, The dating mind: evolutionary psychology and the emerging science of human courtship](https://pmc.ncbi.nlm.nih.gov/articles/PMC10429087)
 - [Buss et al. 1990, International preferences in selecting mates: 37 cultures](https://cris.haifa.ac.il/en/publications/international-preferences-in-selecting-mates-a-study-of-37-cultur/)
 - [Buss 1989, Sex differences in human mate preferences: 37 cultures](https://www.cambridge.org/core/journals/behavioral-and-brain-sciences/article/sex-differences-in-human-mate-preferences-evolutionary-hypotheses-tested-in-37-cultures/0E112ACEB2E7BC877805E3AC11ABC889)
 - [Walter et al. 2020, Sex differences in mate preferences across 45 countries](https://research.dial.uclouvain.be/entities/publication/64745541-03fa-451f-80c2-a599186484e3)
@@ -1121,9 +1126,16 @@ Every page opened for this manual, grouped by the part of the tree where it is f
 
 - [Roberts et al. 2009, Body odour, men's confidence and visual attractiveness](https://dspace.stir.ac.uk/handle/1893/10030)
 - [Hare et al. 2017, Putative human pheromones (UWA news)](https://www.news.uwa.edu.au/archive/201703089446/research/do-pheromones-exist-humans/)
+- [Birnbaum, Zholtack & Reis 2020, No pain, no gain: being hard to get and perceived mate value (University of Rochester)](https://www.rochester.edu/newscenter/why-playing-hard-to-get-may-work-435602/)
+- [Birnbaum on Birnbaum, Zholtack & Reis 2020 (PsyPost)](https://www.psypost.org/new-study-sheds-light-on-how-and-why-being-hard-to-get-can-make-you-seem-more-desirable/)
+- [McClure et al. 2010, A signal detection analysis of chronic attachment anxiety at speed dating (Europe PMC)](https://europepmc.org/article/MED/20573948)
 - [Eastwick et al. 2007, Selective versus unselective romantic desire](https://elifinkel.squarespace.com/s/Eastwicketal_2007_000.pdf)
 - [Whitchurch, Wilson & Gilbert 2011, Uncertainty can increase romantic attraction](https://stafforini.com/works/whitchurch-2011-he-loves-me/)
 - [Gouda-Vossos et al. 2018, Mate choice copying in humans (meta-analysis)](https://link.springer.com/10.1007/s40750-018-0099-y)
+- [Montoya et al. 2017, A re-examination of the mere exposure effect (meta-analysis; Europe PMC)](https://europepmc.org/article/MED/28263645)
+- [Reis et al. 2011, Familiarity does indeed promote attraction in live interaction, with Ebbesen, Kjos & Konečni 1976](https://www.sas.rochester.edu/psy/people/faculty/reis_harry/assets/pdf/ReisManiaciCaprarielloEastwickFinkel_2011.pdf)
+- [Mrkva & Van Boven 2020, Salience theory of mere exposure](https://par.nsf.gov/servlets/purl/10198302)
+- [Norton, Frost & Ariely 2007, Less is more: the lure of ambiguity, or why familiarity breeds contempt (Europe PMC)](https://europepmc.org/article/MED/17201545)
 - [Mech 1999, Alpha status, dominance, and division of labor in wolf packs](https://digitalcommons.unl.edu/usgsnpwrc/353/)
 - [Jones et al. 2018, No compelling evidence that facial-masculinity preferences track hormones](https://researchportal.bath.ac.uk/en/publications/no-compelling-evidence-that-preferences-for-facial-masculinity-tr/)
 
@@ -1164,6 +1176,9 @@ Every page opened for this manual, grouped by the part of the tree where it is f
 - [Impett et al. 2014, The costs of perceived partner suppression during sacrifice](https://labsites.rochester.edu/lelab/wp-content/uploads/2020/06/Impett-et-al.-2014-The-costs-of-perceived-partner-suppression-during-relationship-sacrifice.pdf)
 - [Le & Impett 2013, Suppression during sacrifice in highly interdependent people](https://www.psychologicalscience.org/journals/psychological-science/0956797613475365/)
 - [Carrère & Gottman 1999, Predicting divorce from the first three minutes](https://pubmed.ncbi.nlm.nih.gov/10526767/)
+- [Gottman Institute, The Four Horsemen: criticism, contempt, defensiveness and stonewalling](https://www.gottman.com/blog/the-four-horsemen-recognizing-criticism-contempt-defensiveness-and-stonewalling/)
+- [Gottman & Levenson 1992, Marital processes predictive of later dissolution (Europe PMC)](https://europepmc.org/article/MED/1403613)
+- [Heyman & Slep 2001, The hazards of predicting divorce without crossvalidation](https://pmc.ncbi.nlm.nih.gov/articles/PMC1622921)
 - [Gottman Institute, perpetual problems and the 5:1 ratio](https://www.gottman.com/blog/everything-turns-into-an-argument/)
 - [Gottman research summary, the 5:1 ratio across conflict styles](https://gottmancouplesretreats.com/?p=915)
 - [Schrodt, Witt & Shimkowski 2014, Demand/withdraw meta-analysis](https://informahealthcare.com/doi/full/10.1080/03637751.2013.813632)
