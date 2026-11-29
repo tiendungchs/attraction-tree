@@ -13,7 +13,7 @@ Template v2 · November 2026
 | How to use this manual | The reading order, the rules, and what an assistant does with each later question | Kept |
 | 1 · The two of you | Your Profile, live index, leaves and playbooks | Blank; filled from your answers |
 | 2 · The tree | A trunk of theory and five branches holding the findings and the general moves: one branch for each of four stages, and one for strain and endings | Kept as written. Conditions that don't apply are cut, and sourced findings may be added |
-| 3 · Reference | Myths, open problems and sources | Kept |
+| 3 · Reference | Open problems and sources | Kept |
 
 ### Set it up
 
@@ -77,7 +77,7 @@ If the user asks to skip the interview, fit from their description, mark every a
 
 ### Step 3 · Fit the document
 
-Produce one document in this order: the title and the first paragraph under it, then the line "Fitted from template v2 · {month and year}" in place of the template's version line; How to use this manual; Part 1 (Profile, Live index, Your leaves, Your playbooks); Part 2 (the tree, as written); Part 3 (Myths, Open problems, Sources). Leave out the rest of the opening, "Start here" and these instructions; everything the user and a later assistant need is in "How to use this manual".
+Produce one document in this order: the title and the first paragraph under it, then the line "Fitted from template v2 · {month and year}" in place of the template's version line; How to use this manual; Part 1 (Profile, Live index, Your leaves, Your playbooks); Part 2 (the tree, as written); Part 3 (Open problems, Sources). Leave out the rest of the opening, "Start here" and these instructions; everything the user and a later assistant need is in "How to use this manual".
 
 1. **Leave the core as written.** Parts 2 and 3 are not rewritten in the user's voice. You may make the two free edits named in "Who may change what"; anything else is a proposal.
 2. **Names and voice.** The core says "you", "your partner" and "they". Record the names and pronouns the user chose in the Profile and use them throughout Part 1.
@@ -155,6 +155,7 @@ Two cautions apply to every branch:
 These rules bind every claim added to the manual. Where the core itself still falls short of them, the debt is listed under "Open problems" in Part 3.
 
 - **Facts need a source.** A claim about what is true (what a study found, a number, what people tend to do) enters only with a source that was opened, cited and graded. With no source it stays out of the manual and waits under Open questions as something to check.
+- **A popular claim is settled in a finding.** When a piece of dating lore or pop psychology is checked, what the research found is written as a finding at the node the claim touches, with a source and a grade like any other: the part that holds and the part that fails are both stated as what the studies found. The manual keeps no list of myths, because a verdict kept in two places goes stale in one.
 - **A derivation is reasoning, never a finding.** It is advice, or a reading of the situation, that follows from something already in the manual. Its tag names that basis: a level, a finding ID or a Profile fact, as in "(derivation from L3 and 2.2a)". If no basis can be named, it does not go in. It never sits inside a finding: in a node it goes under Moves, and in the trunk in the level's own text, such as its Consequences. "Derivation" is never the label for a claim that failed to find a source.
 - **Derivations can stack, as long as the chain shows.** A derivation may rest on another derivation when its tag says so ("itself a derivation"). Anyone can then trace it back to a graded finding or a Profile fact and count the steps. The longer the chain, the less weight it deserves.
 - **Guesses inside a derivation are named.** A number, an interval or an ordering that nothing supports is called a guess in the tag.
@@ -507,7 +508,7 @@ The mechanics behind each estimate live in the branch where they do most of thei
 **Findings**
 
 - **1.1a · Scent works through your confidence.** Men given a scented deodorant felt more confident. Women rated their silent videos, not their photos, as more attractive, without smelling them ([Roberts et al. 2009](https://dspace.stir.ac.uk/handle/1893/10030)). (Moderate)
-- **1.1b · The chemicals sold as pheromones show no effect.** The two chemicals sold as human pheromones, androstadienone and estratetraenol, had no effect on how 94 people rated the attractiveness of opposite-sex faces, in a double-blind test ([Hare et al. 2017](https://europepmc.org/article/MED/28405372)). (Moderate)
+- **1.1b · The chemicals sold as pheromones show no effect.** The two chemicals sold as human pheromones, androstadienone and estratetraenol, had no effect on how 94 people rated the attractiveness of opposite-sex faces, in a double-blind test ([Hare et al. 2017](https://europepmc.org/article/MED/28405372)). A review of the field finds no robust evidence that any of the four steroid molecules claimed as human pheromones is one, and holds that the positive results are most likely false positives: small samples, publication bias and no replication ([Wyatt 2015](https://europepmc.org/article/MED/25740891)). (Moderate: one double-blind test and one critical review)
 - Also in play: thresholds (L4b) and looks in person (L4d).
 
 **Moves**
@@ -541,6 +542,7 @@ The mechanics behind each estimate live in the branch where they do most of thei
 - **1.3a · "Alpha" and "beta" ranks are a weak model.** The alpha-wolf model came from captive wolves; wild packs are mostly families ([Mech 1999](https://digitalcommons.unl.edu/usgsnpwrc/353/)). Rank is still real in the wild: in three Yellowstone packs, high social rank was the strongest predictor of leading, and the breeding pair's threats usually kept other wolves from breeding. What the field data reject is a linear pecking order ([Peterson et al. 2002](https://www.wolf.org/wp-content/uploads/2013/09/262leadershipbehavior.pdf)), and dominant wolves were no more often aggressive than subordinates ([Creel 2005](https://www.esf.edu/biology/faculty/documents/Creel2005dominanceaggressionsocialcarnivores.pdf)). In people there are two ladders, prestige (respect given freely for skill) and dominance (deference taken through intimidation) ([Henrich & Gil-White 2001](https://stafforini.com/works/henrich-2001-evolution-prestige-freely/), the distinction), and both work: among 191 students in 36 same-sex groups, dominance and prestige each predicted influence, and only prestige went with being liked ([Cheng et al. 2013](https://joey-t-cheng.squarespace.com/s/two-ways-to-the-top.pdf)); among the men of two Tsimane villages in Bolivia, the dominant and the prestigious both had more surviving children and more affairs ([von Rueden, Gurven & Kaplan 2011](https://pmc.ncbi.nlm.nih.gov/articles/PMC3107626/)). As a partner, prestige is the one preferred: in vignette experiments, college women chose high prestige over low and low dominance over high, and preferred dominance only in an athletic contest and for a short-term partner ([Snyder, Kirkpatrick & Barrett 2008](https://doi.org/10.1111/j.1475-6811.2008.00208.x)); L4c has the rest. (Moderate: wolf field studies of a few packs, most sharing one author; for people, one student experiment, one small society and one set of vignettes)
 - **1.3b · No fertile-phase taste for "bad boys".** The largest longitudinal study (584 women) found no compelling link between hormone levels and preference for masculine faces ([Jones et al. 2018](https://researchportal.bath.ac.uk/en/publications/no-compelling-evidence-that-preferences-for-facial-masculinity-tr/)). Studies that confirmed ovulation by hormone test agree. A preregistered study of 157 women found no shift toward masculine bodies ([Jünger et al. 2018](https://www.psych.uni-goettingen.de/de/biopers/publications_department/juenger-et-al/@@download/pdf_file)) and none toward dominant, competitive behavior in videos of men ([Stern, Gerlach & Penke 2020](https://www.psych.uni-goettingen.de/de/biopers/publications_department/juengeretal/@@download/pdf_file)); 110 women showed none for masculine faces or bodies ([Marcinkowska, Galbarczyk & Jasienska 2018](https://europepmc.org/article/MED/29161637)). Two meta-analyses of the older studies disagree: one found shifts toward cues of genetic quality in short-term attraction and none in long-term ([Gildersleeve, Haselton & Fales 2014](https://europepmc.org/article/MED/24564172)); the other found none, and none in the studies that verified the cycle phase ([Wood et al. 2014](https://dornsife.usc.edu/wendy-wood/wp-content/uploads/sites/183/2023/10/Wood_Kresser_Joshi_Louie_2014.pdf)). Two limits, both from Stern et al.: competitive behavior was attractive at every phase, and fertile women rated all the men slightly higher. (Moderate: hormone-checked studies agree on no shift; one older meta-analysis dissents, and the behavior study showed courtship, not rivalry between men)
 - **1.3c · Staged elusiveness fails where it has been tested.** Five experiments set out to show that a hard-to-get date is valued more, and all five failed. In a sixth, 42 of 71 men chose the woman who was hard for other men to get and keen on them; 6 chose the one who was hard for everyone ([Walster et al. 1973](https://stafforini.com/works/walster-1973-playing-hard-get/)). In two later studies, acting hard to get raised wanting and lowered liking, and only in someone already set on the pursuit; otherwise it lowered both ([Dai, Dong & Jia 2014](https://www.gsb.stanford.edu/faculty-research/publications/when-does-playing-hard-get-increase-romantic-attraction)). In a preregistered experiment, 543 adults read about a first date: a text the next morning drew the most interest and one after two days the least, and the delay did not make the sender seem a better catch ([Teichmann et al. 2025](https://pubdata.leuphana.de/server/api/core/bitstreams/de2635db-6f61-4fbd-a36e-f83cff315919/content)). (Moderate: experiments that agree, on profiles, scenarios and first meetings; no study of delayed replies inside a conversation was found)
+- **1.3d · "Nice guys finish last" fails for a date.** In two experiments, 48 and then 194 college women read a script of two men competing for a date. They chose the nice version of the man most often, then the middling one, then the jerk, and rated the nice one more intelligent and considerate; for a casual sexual partner, looks appeared to matter more than niceness (Urbaniak & Kilmann 2003, via [PsyPost](https://www.psypost.org/for-majority-of-women-nice-guys-finish-first/)). What niceness needs beside it is in L4c. (Moderate: students choosing from a script, known here from a news report)
 
 **Moves**
 
@@ -578,6 +580,7 @@ Most pickup moves grow from a real branch. Each verdict judges a move on its evi
 - **2.1a · Similarity, especially perceived similarity.** Across 313 studies similarity predicted attraction, and in existing relationships only perceived similarity did ([Montoya et al. 2008](https://researchportal.murdoch.edu.au/esploro/outputs/journalArticle/Is-actual-similarity-necessary-for-attraction/991005635870107891)). (Strong)
 - **2.1b · Shared laughter reads as similarity,** and similarity raises liking (Kurtz & Algoe 2017, via [Greater Good](https://greatergood.berkeley.edu/article/item/how_laughter_brings_us_together)). In 71 couples telling how they met, the share of the conversation spent laughing together went with relationship quality, closeness and support, beyond all their other laughter ([Kurtz & Algoe 2015](https://europepmc.org/article/MED/26957946)). (Moderate)
 - **2.1c · The dating-stage humor gap.** Women favor men who make them laugh; men favor women who laugh at their jokes ([Bressler, Martin & Balshine 2006](https://experts.mcmaster.ca/scholarly-works/290401)). What matters later is in 4.1c and 4.1d. (Moderate)
+- **2.1d · Couples are alike, not opposite.** Across 199 studies of male-female couples, partners resembled each other on all 22 traits examined, from extraversion (r = .08) to political values (r = .58). Among up to 79,074 couples in the UK Biobank, the correlations for 133 traits ran from −.18 for being a morning or an evening person to .87 for birth year. Political and religious attitudes, education and some substance use were the most alike; personality was among the least, and still alike ([Horwitz et al. 2023](https://europepmc.org/article/MED/37653148)). (Strong: a meta-analysis and a large cohort; a correlation between partners shows who pairs up, not what first attracts)
 
 **Moves**
 
@@ -720,7 +723,8 @@ The risk sits where differing belief meets daily life: raising children, holiday
 
 **Findings**
 
-None of its own yet; the moves rest on L3b, 1.2c, 4.6a and 5.1d, and on the habits in 4.9.
+- **3.5a · Men say "I love you" first.** Across six studies of current and past relationships, people expected women to confess love first, and it was men who did. Men were also the happier to hear it, and how each sex took a confession depended on whether the couple had had sex ([Ackerman, Griskevicius & Li 2011](https://europepmc.org/article/MED/21319910)). An online sample from seven countries on three continents found the same order and no sex difference in the reaction: avoidantly attached people were less happy to hear it, and anxiously attached people happier ([Watkins et al. 2022](https://doi.org/10.1177/02654075221075264)). (Moderate: replicated across seven countries in an online sample; the two papers differ on the reaction)
+- Also in play: secret tests (L3b), doubt about where things stand (1.2c), support that fits the person (4.6a), unsaid things (5.1d) and the habits in 4.9.
 
 **Moves**
 
@@ -775,6 +779,8 @@ None of its own yet; the moves rest on 2.4a and 2.4b.
 - **4.2e · Most conflicts never get solved.** About 69% of couple conflicts are perpetual, in happy couples too (Gottman's research, via [the Gottman Institute](https://www.gottman.com/blog/everything-turns-into-an-argument/)). (Moderate)
 - **4.2f · Avoiding conflict is survivable; losing positives is not.** Among 73 couples seen four years apart, three kinds stayed stable (validating, volatile and conflict-avoiding) and two did not ([Gottman 1993](https://europepmc.org/article/MED/8450108)). By the Gottmans' own summary, what the stable kinds share is about five positive moves per negative one during conflict, against 0.8 in couples headed for divorce (the same research, via [a Gottman retreat site](https://gottmancouplesretreats.com/?p=915)). (Moderate)
 - **4.2g · Withdrawal hurts whoever does it.** Across 74 studies (14,255 people), the demand-withdraw pattern went with lower satisfaction, less intimacy and poorer communication (r = .36), equally harmful whichever partner withdrew ([Schrodt et al. 2014](https://informahealthcare.com/doi/full/10.1080/03637751.2013.813632)). (Strong for the link; the direction is unclear)
+- **4.2h · "Happy wife, happy life" fails its test.** Each partner's satisfaction predicted their own and the other's later satisfaction, with no difference between men and women: from one day to the next among 901 couples keeping diaries in Canada and the US, and from one year to the next among 3,405 couples in a German panel ([Johnson et al. 2022](https://europepmc.org/article/MED/35939691)). (Strong for satisfaction: two large samples in three Western countries, all mixed-sex couples)
+- **4.2i · Directness helps when the problem is serious.** In two longitudinal studies of newlyweds, blaming, commanding and rejecting predicted steeper declines in a spouse's own satisfaction where the couple's problems were minor, and steadier satisfaction where they were severe, through changes in the problems themselves; indirect negative communication went with lower satisfaction either way ([McNulty & Russell 2010](https://europepmc.org/article/MED/20307131)). A later review draws the same line: direct opposition helps when a serious problem has to be addressed and the partner is able to change, and can harm when the partner is not secure enough to respond; affection and validation can harm when a serious problem needs changing ([Overall & McNulty 2017](https://europepmc.org/article/MED/28025652)). (Moderate: two newlywed samples, and a review co-written by one of their authors)
 
 **Moves**
 
@@ -825,7 +831,7 @@ Both of you:
 
 - **4.3b · Separable but linked.** Love can exist without desire and desire without love, but the links run both ways, especially in women: romantic love can create desire, not only follow it ([Diamond 2003](https://scilit.com/publications/c3b3c89e7a5b2f69c89aa6fa88280685), [2004](https://www.psychologicalscience.org/journals/current-directions/j.0963-7214.2004.00287.x/)). (Moderate)
 - **4.3c · Romance resembles addiction.** Early love engages the same dopamine regions as drugs, with craving, tolerance, withdrawal and relapse ([Fisher et al. 2016](https://pmc.ncbi.nlm.nih.gov/articles/PMC4861725)). "Needing a higher dose" is an analogy drawn from these symptoms, not a tested mechanism. (Moderate for the brain overlap)
-- **4.3d · Oxytocin is not the whole story.** Prairie voles bred without oxytocin receptors still formed pair bonds and raised their young, although earlier drug studies had found the receptor's signalling critical to bonding ([Berendzen et al. 2023](https://europepmc.org/article/MED/36708707)). The human oxytocin-raises-trust finding replicates poorly ([Nave, Camerer & McCullough 2015](https://pubmed.ncbi.nlm.nih.gov/26581735/)). Attachment is solid in behavior; its chemistry has backups. (Weak for the human chemistry)
+- **4.3d · Oxytocin is not the whole story.** Prairie voles bred without oxytocin receptors still formed pair bonds and raised their young, although earlier drug studies had found the receptor's signalling critical to bonding ([Berendzen et al. 2023](https://europepmc.org/article/MED/36708707)). In people, new lovers do show more of it: 60 couples three months into a relationship had higher plasma oxytocin than 43 singles, the level went with affectionate touch and with worries about the partner, and it told apart the couples still together six months later from those who had separated ([Schneiderman et al. 2012](https://europepmc.org/article/MED/22281209)). The measure itself is in doubt: a review found the commercial tests favored in human research since 2004 unreliable on unextracted samples, tagging other molecules along with oxytocin ([McCullough, Churchland & Mendez 2013](https://europepmc.org/article/MED/23665533)). The human oxytocin-raises-trust finding replicates poorly ([Nave, Camerer & McCullough 2015](https://pubmed.ncbi.nlm.nih.gov/26581735/)). Attachment is solid in behavior; its chemistry has backups. (Weak for the human chemistry)
 - **4.3e · Intense love often lasts.** In a random US sample, 40% of people married over 10 years were "very intensely in love"; in a New York sample, 29% ([O'Leary et al. 2012](https://researchconnect.stonybrook.edu/en/publications/is-long-term-love-more-than-a-rare-phenomenon-if-so-what-are-its-/)). (Moderate: self-report)
 - **4.3f · A long-married brain can respond like new love.** In 17 people married an average of 21 years and still intensely in love, the VTA responded to the spouse's photo much as in new love, alongside attachment regions. VTA activity tracked romantic-love scores and felt closeness ([Acevedo et al. 2012](https://pmc.ncbi.nlm.nih.gov/articles/PMC3277362)). (Moderate: small, affluent sample; novelty not measured)
 - **4.3g · Novelty is the best-supported fuel.** Lasting intense love went with shared novel and challenging activities, affection and sex, positive thoughts about the partner and thinking of them when apart (O'Leary et al. 2012, in 4.3e). Novel, exciting activities raised relationship quality in experiments ([Aron et al. 2000](https://europepmc.org/article/MED/10707334)) and, across three studies of established couples, went with higher sexual desire ([Muise et al. 2019](https://europepmc.org/article/MED/30265020)). Partners playing novel games together showed more reward-region activity than in routine games ([Xu et al. 2014](https://doaj.org/article/1ba10c463f58451198d1aaa410f2b1ab), smokers). Arousal on its own is weaker ground: four laboratory attempts to reproduce the fear-and-attraction finding of the "shaky bridge" paper (Dutton & Aron 1974) all failed, one of them an exact copy of that paper's laboratory study ([Kenrick, Cialdini & Linder 1979](https://gwern.net/doc/psychology/1979-kenrick.pdf)). That novelty keeps the married VTA active is an inference: the scans and the novelty data come from different studies. (Moderate)
@@ -1033,6 +1039,7 @@ Watch for the early signs, and make the first move while it is cheap. The last t
 **Findings**
 
 - **5.2a · Affairs happen in good marriages, through friends.** In the US General Social Survey for 2010 to 2016, 20% of men and 13% of women who had ever married reported sex with someone other than their spouse while married; attending religious services was the only factor that predicted lower odds in both sexes ([Wang, IFS](https://ifstudies.org/blog/who-cheats-more-the-demographics-of-cheating-in-america)). In Glass's research, 56% of men and 34% of women in affairs called their marriages happy (Glass's 1985 figures, via [Psychology Today](https://www.psychologytoday.com/us/articles/201207/promise-promiscuity); [Glass, in an interview](https://www.survivinginfidelity.com/documents/library/articles/discovery/getting-beyond-betrayal/)). Of 210 unfaithful partners she treated in her own practice, 82% began with someone who was at first "just a friend," and she names secret emotional intimacy as the first warning sign ([Glass 2003, excerpt](https://www.barnesandnoble.com/w/not-just-friends/shirley-p-glass/1100623194)). (Moderate for the survey rates: self-reported, and analysed in a blog post, not a paper; Weak for Glass's figures: her own questionnaire and therapy samples, older data, no methods given)
+- **5.2b · A marriage in trouble raises the odds, and an affair deepens the trouble.** In a 17-year study (N = 1,475), proneness to divorce predicted later extramarital sex, and extramarital sex in turn lowered marital happiness, raised proneness to divorce and raised the odds of divorce ([Previti & Amato 2004](https://doi.org/10.1177/0265407504041384)). (Moderate: one long panel)
 
 **Moves**
 
@@ -1076,31 +1083,6 @@ This node is for ending well and accepting it, not for winning someone back agai
 ---
 
 # Part 3 · Reference
-
-## Myths
-
-Popular claims from pickup and pop psychology, with their status and the place in the tree that settles each one. Prune them before you build on them.
-
-| Claim | Status | See |
-| --- | --- | --- |
-| "Alpha/beta" ranks, from wolves | Not supported | 1.3a, L4c |
-| Women want "bad boys" when fertile | Not supported | 1.3b |
-| Women only care about money | Overstated | L4d |
-| Nice guys finish last | Wrong as stated | L4c |
-| Opposites attract | Not supported | 2.1a |
-| Playing hard to get works | Partly true | 1.2a, 1.2b, 1.2c, 1.3c |
-| Pheromone sprays | Not supported | 1.1b |
-| Be seen with women, she'll copy | Partly true | 1.2d |
-| "Happy wife, happy life": just give in | Overstated | 4.2a, 4.2b |
-| Tell her she's beautiful until she believes it | Mostly wrong | 4.5a, 4.5b |
-| When the dopamine fades, the love is over | Overstated | 4.3e, 4.3g |
-| Oxytocin is the love hormone | Overstated | 4.3d |
-| Strong couples don't fight | Wrong as stated | 4.2e, 4.2f |
-| Most marriages end because of cheating | Overstated | 5.1e |
-| Happy marriages are affair-proof | Wrong | 5.2a |
-| Men want sex, women want love | Overstated | 4.4f, 4.4b, 4.3b |
-| More sex means a happier marriage | Overstated | 4.4j |
-| Bigger gestures prove bigger love | Overstated | 4.1b, 4.7e |
 
 ## Open problems
 
@@ -1149,6 +1131,7 @@ Every page a citation links, grouped by the part of the tree where it is first c
 
 - [Roberts et al. 2009, Body odour, men's confidence and visual attractiveness](https://dspace.stir.ac.uk/handle/1893/10030)
 - [Hare et al. 2017, Putative sex-specific human pheromones do not affect gender perception, attractiveness ratings or unfaithfulness judgements of opposite sex faces (Europe PMC)](https://europepmc.org/article/MED/28405372)
+- [Wyatt 2015, The search for human pheromones: the lost decades and the necessity of returning to first principles (Europe PMC)](https://europepmc.org/article/MED/25740891)
 - [Birnbaum, Zholtack & Reis 2020, No pain, no gain: perceived partner mate value mediates the desire-inducing effect of being hard to get (abstract, read from the OpenAlex record)](https://doi.org/10.1177/0265407520927469)
 - [University of Rochester, on Birnbaum, Zholtack & Reis 2020, with the authors' comments](https://www.rochester.edu/newscenter/why-playing-hard-to-get-may-work-435602/)
 - [Birnbaum on Birnbaum, Zholtack & Reis 2020 (PsyPost)](https://www.psypost.org/new-study-sheds-light-on-how-and-why-being-hard-to-get-can-make-you-seem-more-desirable/)
@@ -1178,6 +1161,7 @@ Every page a citation links, grouped by the part of the tree where it is first c
 - [Walster et al. 1973, "Playing hard to get": understanding an elusive phenomenon](https://stafforini.com/works/walster-1973-playing-hard-get/)
 - [Dai, Dong & Jia 2014, When does playing hard to get increase romantic attraction? (abstract)](https://www.gsb.stanford.edu/faculty-research/publications/when-does-playing-hard-get-increase-romantic-attraction)
 - [Teichmann et al. 2025, How the timing of texting triggers romantic interest after the first date](https://pubdata.leuphana.de/server/api/core/bitstreams/de2635db-6f61-4fbd-a36e-f83cff315919/content)
+- [PsyPost, on Urbaniak & Kilmann 2003, Physical attractiveness and the "nice guy paradox"](https://www.psypost.org/for-majority-of-women-nice-guys-finish-first/)
 
 **Branch 2 · Talking and dating**
 
@@ -1185,6 +1169,7 @@ Every page a citation links, grouped by the part of the tree where it is first c
 - [Greater Good, How laughter brings us together, on Kurtz & Algoe 2017](https://greatergood.berkeley.edu/article/item/how_laughter_brings_us_together)
 - [Kurtz & Algoe 2015, Putting laughter in context: shared laughter as behavioral indicator of relationship well-being (Europe PMC)](https://europepmc.org/article/MED/26957946)
 - [Bressler, Martin & Balshine 2006, Production and appreciation of humor](https://experts.mcmaster.ca/scholarly-works/290401)
+- [Horwitz et al. 2023, Evidence of correlations between human partners: meta-analyses of 22 traits and UK Biobank analysis of 133 traits (Europe PMC)](https://europepmc.org/article/MED/37653148)
 - [Aron et al. 1997, The experimental generation of interpersonal closeness (abstract, read from the OpenAlex record)](https://doi.org/10.1177/0146167297234003)
 - [Laurenceau, Barrett & Pietromonaco 1998, Intimacy as an interpersonal process, testing Reis & Shaver 1988](https://www.affective-science.org/pubs/1998/LaurenFBPl1998.pdf)
 - [Strutzenberg et al. 2017, Love-bombing: a narcissistic approach to relationship formation](https://scholarworks.uark.edu/discoverymag/vol18/iss1/14/)
@@ -1209,6 +1194,8 @@ Every page a citation links, grouped by the part of the tree where it is first c
 - [Schafer, Kwon & Carr 2019, Religious heterogamy and partnership quality in later life](https://pmc.ncbi.nlm.nih.gov/articles/PMC7357957)
 - [Call & Heaton 1997, Religious influence on marital stability (abstract, read from the OpenAlex record)](https://doi.org/10.2307/1387856)
 - [Sinclair et al. 2014, Revisiting the Romeo and Juliet effect](https://econtent.hogrefe.com/doi/10.1027/1864-9335/a000181)
+- [Ackerman, Griskevicius & Li 2011, Let's get serious: communicating commitment in romantic relationships (Europe PMC)](https://europepmc.org/article/MED/21319910)
+- [Watkins et al. 2022, Men say "I love you" before women do: robust across several countries (abstract, read from the OpenAlex record)](https://doi.org/10.1177/02654075221075264)
 
 **Branch 4 · Keeping**
 
@@ -1231,6 +1218,9 @@ Every page a citation links, grouped by the part of the tree where it is first c
 - [Gottman 1993, The roles of conflict engagement, escalation, and avoidance in marital interaction: a longitudinal view of five types of couples (Europe PMC)](https://europepmc.org/article/MED/8450108)
 - [Gottman retreat site, research findings, with the 5:1 ratio across conflict styles](https://gottmancouplesretreats.com/?p=915)
 - [Schrodt, Witt & Shimkowski 2014, Demand/withdraw meta-analysis](https://informahealthcare.com/doi/full/10.1080/03637751.2013.813632)
+- [Johnson et al. 2022, Women and men are the barometers of relationships: testing the predictive power of women's and men's relationship satisfaction (Europe PMC)](https://europepmc.org/article/MED/35939691)
+- [McNulty & Russell 2010, When "negative" behaviors are positive: a contextual analysis of the long-term effects of problem-solving behaviors on changes in relationship satisfaction (Europe PMC)](https://europepmc.org/article/MED/20307131)
+- [Overall & McNulty 2017, What type of communication during conflict is beneficial for intimate relationships? (Europe PMC)](https://europepmc.org/article/MED/28025652)
 - [Fisher et al. 2002, Defining the brain systems of lust, romantic attraction and attachment](https://helenfisher.com/defining-the-brain-systems-of-lust-romantic-attraction-and-attachment/)
 - [Fisher 1998, Lust, attraction, and attachment in mammalian reproduction](https://helenfisher.com/lust-attraction-and-attachment-in-mammalian-reproduction/)
 - [Helen Fisher's site, About page, on how the three systems interact](https://helenfisher.com/?p=13)
@@ -1240,6 +1230,8 @@ Every page a citation links, grouped by the part of the tree where it is first c
 - [Diamond 2004, Emerging perspectives on love and desire](https://www.psychologicalscience.org/journals/current-directions/j.0963-7214.2004.00287.x/)
 - [Fisher, Xu, Aron & Brown 2016, Romantic love as a natural addiction](https://pmc.ncbi.nlm.nih.gov/articles/PMC4861725)
 - [Berendzen et al. 2023, Oxytocin receptor is not required for social attachment in prairie voles (Europe PMC)](https://europepmc.org/article/MED/36708707)
+- [Schneiderman et al. 2012, Oxytocin during the initial stages of romantic attachment: relations to couples' interactive reciprocity (Europe PMC)](https://europepmc.org/article/MED/22281209)
+- [McCullough, Churchland & Mendez 2013, Problems with measuring peripheral oxytocin: can the data on oxytocin and human behavior be trusted? (Europe PMC)](https://europepmc.org/article/MED/23665533)
 - [Nave, Camerer & McCullough 2015, Does oxytocin increase trust?](https://pubmed.ncbi.nlm.nih.gov/26581735/)
 - [O'Leary et al. 2012, Is long-term love more than a rare phenomenon?](https://researchconnect.stonybrook.edu/en/publications/is-long-term-love-more-than-a-rare-phenomenon-if-so-what-are-its-/)
 - [Acevedo et al. 2012, Neural correlates of long-term intense romantic love](https://pmc.ncbi.nlm.nih.gov/articles/PMC3277362)
@@ -1321,6 +1313,7 @@ Every page a citation links, grouped by the part of the tree where it is first c
 - [Psychology Today, The promise of promiscuity, with Glass's 1985 figures](https://www.psychologytoday.com/us/articles/201207/promise-promiscuity)
 - [Glass 2003, Not "Just Friends" (excerpt)](https://www.barnesandnoble.com/w/not-just-friends/shirley-p-glass/1100623194)
 - [Glass, interviewed by Marano, Shattered vows: getting beyond betrayal (reprint)](https://www.survivinginfidelity.com/documents/library/articles/discovery/getting-beyond-betrayal/)
+- [Previti & Amato 2004, Is infidelity a cause or a consequence of poor marital quality? (abstract, read from the OpenAlex record)](https://doi.org/10.1177/0265407504041384)
 - [Greater Good, How men and women can be friends, quoting Griffith on the 60% figure](https://greatergood.berkeley.edu/article/item/how_men_and_women_can_be_friends)
 - [Schneider & Kenny 2000, Cross-sex friends who were once romantic partners: are they platonic friends now? (abstract, read from the OpenAlex record)](https://doi.org/10.1177/0265407500173007)
 - [Tan, Agnew, VanderDrift & Harvey 2015, Committed to us](https://eld.bl.uk/catalog/100062708315_0x000001)

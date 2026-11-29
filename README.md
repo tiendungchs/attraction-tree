@@ -22,7 +22,7 @@ After that, attach your manual whenever you have a relationship question and ask
 | How to use this manual | The reading order, the evidence grades, the steps an assistant follows in later sessions and the ground rules |
 | 1 · The two of you | Your profile, your leaves and your playbooks. Blank until fitted |
 | 2 · The tree | A trunk of theory (Levels 0 to 5) and five branches: meeting, talking and dating, committing, keeping, strain and endings |
-| 3 · Reference | Myths, open problems and sources |
+| 3 · Reference | Open problems and sources |
 
 ## Why a tree
 
