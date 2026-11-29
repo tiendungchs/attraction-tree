@@ -131,7 +131,7 @@ A grade rates the evidence behind the finding it follows, including a finding th
 - **Weak:** small studies, failed replications or lore without data.
 - *Derivation* marks advice that follows from the tree but is untested. It carries no grade.
 - **Not graded** marks a sourced description or figure whose strength was not weighed, such as a clinical definition.
-- **(not opened)** marks a citation given from general knowledge whose source page was not opened for this manual. **(no source cited)** marks a graded claim that names no source at all. Treat both as provisional until someone opens a source and links it; they are listed under "Open problems" in Part 3.
+- **(no source cited)** marks a graded claim that names no source at all. Treat it as provisional until someone opens a source and links it; these claims are listed under "Open problems" in Part 3.
 
 Two cautions apply to every branch:
 
@@ -358,10 +358,10 @@ Read down for why a move works; read up when choosing one. Level 2 says which br
 
 1. **Copies in later generations, not offspring counts.** A child who never reproduces counts for nothing, so offspring quality and parenting matter. This opens the way to pair bonds and investing fathers.
 2. **Relative, not absolute.** Selection rewards beating rivals, so mating is a market and value is always read against alternatives.
-3. **L0a · Copies in relatives count** (inclusive fitness; Hamilton 1964, not opened). Kin matter, so a partner's family's view carries real weight. (Strong)
+3. **L0a · Copies in relatives count** (inclusive fitness; [Hamilton 1964](https://mail.joelvelasco.net/teaching/167win10/hamilton64a-geneticalevolution1.pdf)). Kin matter, so a partner's family's view carries real weight. (Strong)
 4. **The ancestral environment, not today's.** Adaptations fit the past; apps, anonymous cities and contraception can make them misfire (mismatch).
 
-**L0b · Ultimate vs proximate.** The **ultimate** cause is why selection favored a trait; the **proximate** cause is the machinery that produces it: perception, feelings, hormones, learning (Tinbergen 1963, not opened). People feel attraction, trust, comfort and boredom, never "fitness"; they are adaptation executers, not fitness maximizers (Tooby & Cosmides 1992, not opened). (Strong) Use the ultimate level to understand why a cue matters, and act on the proximate level. "They want good genes" is never a move; "calm, unhurried body language reads as confidence" is.
+**L0b · Ultimate vs proximate.** The **ultimate** cause is why selection favored a trait; the **proximate** cause is the machinery that produces it: perception, feelings, hormones, learning (Tinbergen 1963, secondhand via [Hogan & Bolhuis 2009](https://www.cambridge.org/core/books/tinbergens-legacy/tinbergens-four-questions-and-contemporary-behavioral-biology/E86D9C99BB47483FF3E5792B042F6674), who give his four questions as causation, ontogeny, survival value and evolution). People feel attraction, trust, comfort and boredom, never "fitness"; they are adaptation executers, not fitness maximizers ([Tooby & Cosmides 1992](https://www.cep.ucsb.edu/wp-content/uploads/2023/05/pfc92.pdf)). (Strong) Use the ultimate level to understand why a cue matters, and act on the proximate level. "They want good genes" is never a move; "calm, unhurried body language reads as confidence" is.
 
 **Two generating rules**
 
@@ -375,7 +375,7 @@ Guardrail: "evolved" means neither "good" nor "fixed." The tree describes how at
 The sex that invests more per child is choosier. A woman's minimum investment is far larger, but human men also invest heavily, so in long-term mating both sexes choose.
 
 - **Anisogamy.** Eggs are large and few, sperm small and many; every later asymmetry starts here.
-- **L1a · Parental investment** (Trivers 1972, not opened). The higher-investing sex loses more from a bad mating, so it is choosier, and the other competes harder. (Strong across species)
+- **L1a · Parental investment** ([Trivers 1972](https://joelvelasco.net/teaching/3330/trivers72-parentalinvestment.pdf)). The higher-investing sex loses more from a bad mating, so it is choosier, and the other competes harder. (Strong across species)
 - **L1b · The human minimum.** Hers is a pregnancy plus years of nursing; his is one act of sex. So women are on average choosier about casual sex and men want more sexual variety, a gap found in every world region among 16,288 people in 52 nations ([Schmitt et al. 2003](https://kops.uni-konstanz.de/items/version/1177)). (Strong)
 - **L1c · Cooperative breeding.** Children stay helpless for years, so mothers rely on helpers: grandmothers, older siblings, fathers. Fathers improved child survival in only about a third of 45 studies; maternal grandmothers helped more consistently ([Sear & Mace 2008](https://eprints.lse.ac.uk/21225)). (Moderate) Because fathers' help varies so much, a man's *willingness* to invest, not only his ability, is central to what she weighs.
 
@@ -388,7 +388,7 @@ The sex that invests more per child is choosier. A woman's minimum investment is
 
 ### Level 2 · Strategy: short-term and long-term
 
-**L2a.** Both sexes run a short-term and a long-term strategy, weighted differently and shifting with sex, age, own mate value and environment (Buss & Schmitt 1993; Gangestad & Simpson 2000; both not opened). (Strong that both exist; Moderate on the details)
+**L2a.** Both sexes run a short-term and a long-term strategy, weighted differently and shifting with sex, age, own mate value and environment ([Buss & Schmitt 1993](https://europepmc.org/article/MED/8483982); [Gangestad & Simpson 2000](https://doi.org/10.1017/S0140525X0000337X)). (Strong that both exist; Moderate on the details)
 
 |  | Short-term (a fling) | Long-term (a partner, a spouse) |
 | --- | --- | --- |
@@ -405,7 +405,7 @@ The long-term column adds requirements without removing the short-term ones: a s
 
 ### Level 3 · Signals: what repeated contact finds
 
-**L3a.** Mate value is invisible, so both sexes evolved to display it and to catch fakes. A signal stays believable only if it is costly to fake or physically tied to the trait (handicap principle; Zahavi 1975; Grafen 1990; both not opened). (Strong in animals; Moderate in humans) Cheap, fakeable signals get discounted over time.
+**L3a.** Mate value is invisible, so both sexes evolved to display it and to catch fakes. A signal stays believable only if it is costly to fake or physically tied to the trait (handicap principle; [Grafen 1990](https://smg.media.mit.edu/library/Grafen.BioSignalsHandicaps.pdf), a formal model of Zahavi 1975, secondhand). A later review calls the handicap principle erroneous: the cost a signaller pays is neither necessary nor sufficient for honesty, and signals stay honest where signallers differ in what a signal costs or gains them ([Penn & Számadó 2020](https://europepmc.org/article/MED/31642592)). (Strong in animals; Moderate in humans) Cheap, fakeable signals get discounted over time.
 
 In a one-shot game with a stranger, bluffing can pay. In a repeated game the other person collects data, hears from friends and sees you under stress, so most of what is hidden gets found. Life in small ancestral groups likely tuned trust for repeated games, and **marriage is the most repeated game there is.** How much contact you expect is part of the calculation: one evening checks little, and two years together check almost everything.
 
@@ -434,7 +434,7 @@ In a one-shot game with a stranger, bluffing can pay. In a repeated game the oth
 
 ### Level 4 · Mate value: what a partner assesses
 
-**L4a.** In long-term choice, both sexes rank kindness and intelligence at the top in every culture studied. Women weight status and resources more and men weight looks more, but face to face those differences mostly vanish. [Buss et al. 1990](https://cris.haifa.ac.il/en/publications/international-preferences-in-selecting-mates-a-study-of-37-cultur/) surveyed 37 cultures (with Buss 1989, not opened); [Walter et al. 2020](https://research.dial.uclouvain.be/entities/publication/64745541-03fa-451f-80c2-a599186484e3) replicated the pattern in 45 countries with 14,399 people.
+**L4a.** In long-term choice, both sexes rank kindness and intelligence at the top in every culture studied. Women weight status and resources more and men weight looks more, but face to face those differences mostly vanish. [Buss et al. 1990](https://cris.haifa.ac.il/en/publications/international-preferences-in-selecting-mates-a-study-of-37-cultur/) surveyed 37 cultures (with [Buss 1989](https://www.cambridge.org/core/journals/behavioral-and-brain-sciences/article/sex-differences-in-human-mate-preferences-evolutionary-hypotheses-tested-in-37-cultures/0E112ACEB2E7BC877805E3AC11ABC889)); [Walter et al. 2020](https://research.dial.uclouvain.be/entities/publication/64745541-03fa-451f-80c2-a599186484e3) replicated the pattern in 45 countries with 14,399 people.
 
 | Dimension | Why it mattered ancestrally | What it is read from | Evidence |
 | --- | --- | --- | --- |
@@ -450,7 +450,7 @@ In a one-shot game with a stranger, bluffing can pay. In a repeated game the oth
 **Three structural facts**
 
 1. **L4b · Thresholds before maximums.** On a small "mate budget," people buy necessities first: looks for men, status and resources for women, kindness and intelligence for both ([Li et al. 2002](https://ink.library.smu.edu.sg/soss_research/718)). (Moderate) Clear every row's threshold, then excel at one or two.
-2. **L4c · Traits interact.** Dominance made men more attractive only alongside prosociality, and altruistic men were rated more physically and sexually attractive (Jensen-Campbell, Graziano & West 1995, [as summarized by Psychology Today](https://www.psychologytoday.com/us/blog/meet-catch-and-keep/201405/do-nice-guys-really-finish-last)). (Moderate) Nice and passive finishes last: kindness without assertiveness reads as low value, and assertiveness without kindness reads as risk. Aim for prestige, respect given freely for skill, not dominance, deference taken through intimidation (Henrich & Gil-White 2001, not opened). Pointed at problems and rivals, assertiveness reads as strength; pointed at your partner, it reads as risk.
+2. **L4c · Traits interact.** Dominance made men more attractive only alongside prosociality, and altruistic men were rated more physically and sexually attractive (Jensen-Campbell, Graziano & West 1995, [as summarized by Psychology Today](https://www.psychologytoday.com/us/blog/meet-catch-and-keep/201405/do-nice-guys-really-finish-last)). (Moderate) Nice and passive finishes last: kindness without assertiveness reads as low value, and assertiveness without kindness reads as risk. Aim for prestige, respect given freely for skill, not dominance, deference taken through intimidation ([Henrich & Gil-White 2001](https://stafforini.com/works/henrich-2001-evolution-prestige-freely/)). Pointed at problems and rivals, assertiveness reads as strength; pointed at your partner, it reads as risk.
 3. **L4d · Stated vs actual preferences.** Speed-daters' stated ideals failed to predict whom they desired ([Eastwick & Finkel 2008](https://pubmed.ncbi.nlm.nih.gov/18211175/)). Across about 95 studies, looks predicted romantic interest equally for both sexes (r ≈ .40) and earning prospects only weakly (r ≈ .10) ([Eastwick et al. 2014](https://www.ncbi.nlm.nih.gov/pubmed/23586697/)). (Strong) How someone responds to you in person outweighs their stated wish list.
 
 **By stage.** A reading of this level across the branches, not a separate finding.
@@ -520,7 +520,7 @@ The mechanics behind each estimate live in the branch where they do most of thei
 
 **Findings**
 
-- **1.3a · "Alpha" and "beta" ranks are a weak model.** The alpha-wolf model came from captive wolves; wild packs are mostly families (Mech 1999, not opened). Human status spans many domains and rests largely on prestige (L4c). (Moderate: rests on sources not yet opened)
+- **1.3a · "Alpha" and "beta" ranks are a weak model.** The alpha-wolf model came from captive wolves; wild packs are mostly families ([Mech 1999](https://digitalcommons.unl.edu/usgsnpwrc/353/)). Human status spans many domains and rests largely on prestige (L4c). (Moderate: the wolf half rests on a literature review and 13 summers with one wild pack; the human half on L4c)
 - **1.3b · No fertile-phase taste for "bad boys".** The largest longitudinal study (584 women) found no compelling link between hormone levels and preference for masculine faces ([Jones et al. 2018](https://researchportal.bath.ac.uk/en/publications/no-compelling-evidence-that-preferences-for-facial-masculinity-tr/)). (Moderate: one large study)
 
 **Moves**
@@ -569,7 +569,7 @@ Most pickup moves grow from a real branch. Each verdict judges a move on its evi
 
 **Findings**
 
-- **2.2a · Responsiveness and turn-taking disclosure.** Closeness grows as each person opens up a little more and the other responds with understanding; 45 minutes of escalating mutual questions made strangers feel close ([Aron et al. 1997](https://ggia.berkeley.edu/practice/36_questions_for_increasing_closeness); Reis & Shaver 1988, not opened). (Strong)
+- **2.2a · Responsiveness and turn-taking disclosure.** Closeness grows as each person opens up a little more and the other responds with understanding; 45 minutes of escalating mutual questions made strangers feel close ([Aron et al. 1997](https://ggia.berkeley.edu/practice/36_questions_for_increasing_closeness); Reis & Shaver 1988, secondhand via [Laurenceau, Barrett & Pietromonaco 1998](https://www.affective-science.org/pubs/1998/LaurenFBPl1998.pdf), two diary studies that supported their model). (Strong)
 
 **Moves**
 
@@ -793,7 +793,7 @@ Both of you:
 
 **Findings**
 
-- **4.3a · Three linked systems.** Love runs on three linked systems, the proximate machinery behind Levels 1 and 2 ([Fisher et al. 2002](https://helenfisher.com/defining-the-brain-systems-of-lust-romantic-attraction-and-attachment/), building on Fisher 1998, not opened). Desire starts mating, romance focuses it on one partner, and attachment keeps two people raising children together. Each changes on its own schedule and needs its own upkeep. The systems feed each other: sex can tip someone into romantic love, and orgasm releases the attachment chemicals ([Fisher](https://helenfisher.com/?p=13)).
+- **4.3a · Three linked systems.** Love runs on three linked systems, the proximate machinery behind Levels 1 and 2 ([Fisher et al. 2002](https://helenfisher.com/defining-the-brain-systems-of-lust-romantic-attraction-and-attachment/), building on [Fisher 1998](https://helenfisher.com/lust-attraction-and-attachment-in-mammalian-reproduction/)). Desire starts mating, romance focuses it on one partner, and attachment keeps two people raising children together. Each changes on its own schedule and needs its own upkeep. The systems feed each other: sex can tip someone into romantic love, and orgasm releases the attachment chemicals ([Fisher](https://helenfisher.com/?p=13)).
 
 | System | What it does | Chemistry linked to it | Over the years | What feeds it | Evidence |
 | --- | --- | --- | --- | --- | --- |
@@ -806,7 +806,7 @@ Both of you:
 - **4.3d · Oxytocin is not the whole story.** Prairie voles gene-edited before birth to lack oxytocin receptors still formed pair bonds, although blocking oxytocin in adult voles had abolished bonding ([Berendzen et al. 2023, via NPR](https://www.npr.org/sections/health-shots/2023/01/27/1152009605/prairie-voles-oxytocin-love-hormone-bonding-study)). The human oxytocin-raises-trust finding replicates poorly ([Nave, Camerer & McCullough 2015](https://pubmed.ncbi.nlm.nih.gov/26581735/)). Attachment is solid in behavior; its chemistry has backups. (Weak for the human chemistry)
 - **4.3e · Intense love often lasts.** In a random US sample, 40% of people married over 10 years were "very intensely in love"; in a New York sample, 29% ([O'Leary et al. 2012](https://researchconnect.stonybrook.edu/en/publications/is-long-term-love-more-than-a-rare-phenomenon-if-so-what-are-its-/)). (Moderate: self-report)
 - **4.3f · A long-married brain can respond like new love.** In 17 people married an average of 21 years and still intensely in love, the VTA responded to the spouse's photo much as in new love, alongside attachment regions. VTA activity tracked romantic-love scores and felt closeness ([Acevedo et al. 2012](https://pmc.ncbi.nlm.nih.gov/articles/PMC3277362)). (Moderate: small, affluent sample; novelty not measured)
-- **4.3g · Novelty is the best-supported fuel.** Lasting intense love went with shared novel and challenging activities, affection and sex, positive thoughts about the partner and thinking of them when apart (O'Leary et al. 2012, in 4.3e). Novel, exciting activities raised relationship quality in experiments (Aron et al. 2000, not opened) and sexual desire in couples together over two years ([Muise et al. 2019, via York University](https://www.yorku.ca/research/2019/10/04/broadening-horizons-key-to-romantic-satisfaction-new-research-finds-2/)). Partners playing novel games together showed more reward-region activity than in routine games ([Xu et al. 2014](https://doaj.org/article/1ba10c463f58451198d1aaa410f2b1ab), smokers). (Moderate) The "shaky bridge" arousal study replicates poorly. That novelty keeps the married VTA active is an inference: the scans and the novelty data come from different studies.
+- **4.3g · Novelty is the best-supported fuel.** Lasting intense love went with shared novel and challenging activities, affection and sex, positive thoughts about the partner and thinking of them when apart (O'Leary et al. 2012, in 4.3e). Novel, exciting activities raised relationship quality in experiments ([Aron et al. 2000](https://europepmc.org/article/MED/10707334)) and sexual desire in couples together over two years ([Muise et al. 2019, via York University](https://www.yorku.ca/research/2019/10/04/broadening-horizons-key-to-romantic-satisfaction-new-research-finds-2/)). Partners playing novel games together showed more reward-region activity than in routine games ([Xu et al. 2014](https://doaj.org/article/1ba10c463f58451198d1aaa410f2b1ab), smokers). (Moderate) The "shaky bridge" arousal study replicates poorly. That novelty keeps the married VTA active is an inference: the scans and the novelty data come from different studies.
 - **4.3h · Expect intensity to change, not die.** Across 25 studies, romantic love (intensity, engagement, sexual interest) went with satisfaction in short and long relationships, while obsession (anxiety, doubt, intrusive thoughts) went with lower satisfaction in long ones ([Acevedo & Aron 2009, via APA](https://www.apa.org/news/press/releases/2009/03/romance-relationships)). (Moderate) When the can't-get-enough phase calms, it is the anxious edge fading, not the love.
 
 **Moves**
@@ -1084,10 +1084,9 @@ Popular claims from pickup and pop psychology, with their status and the place i
 
 Places where the core does not yet meet its own "Rules for evidence". Each is marked where it stands and waits for a pass with the sources open. A branch's Gaps paragraph lists what the tree does not cover; this list is about what it covers on thin support. Fixing an item is a change to the core: adding an opened source is a free edit, and a regrade is a proposal.
 
-- **Sources cited but not opened.** The 14 listed under "Not opened" in Sources. Each needs its page opened and linked, and its grade confirmed.
 - **Graded findings that cite no source:** L1d, L3b, 1.2a and 1.2e. 1.2a carries the most weight, because many moves and several 1.3 verdicts cite it. 4.2d names Gottman but links no page and carries no marker.
-- **Grades to settle.** L4a and 4.3a have no grade of their own; their tables grade row by row. 3.2a is "Not graded" although it has a source. 5.2a carries a split grade, "Weak to Moderate". 1.3a and 1.3b were regraded to rate their evidence instead of the claim they answer, and each rests on one source.
-- **Second-hand reading has three labels.** "Not opened" and "secondhand" have lists in Sources, while about 30 more citations are marked "via" a press release, a news story or a blog and counted as opened. Neither "secondhand" nor "via" is defined under "Evidence grades", and the two secondhand citations in 3.3a link no page. The labels need defining, and the "via" citations need tracing to their papers.
+- **Grades to settle.** L4a and 4.3a have no grade of their own; their tables grade row by row. 3.2a is "Not graded" although it has a source. 5.2a carries a split grade, "Weak to Moderate". 1.3a and 1.3b were regraded to rate their evidence instead of the claim they answer, and each rests on one source. L0a, L0b and L3a are graded on theory alone: their sources are models and arguments, and no test is cited.
+- **Second-hand reading has two labels.** "Secondhand" has a list in Sources, while about 30 more citations are marked "via" a press release, a news story or a blog and counted as opened. Neither label is defined under "Evidence grades", and the two secondhand citations in 3.3a link no page. The labels need defining, and the "via" citations need tracing to their papers. Three secondhand sources had no page that could be opened: Tinbergen 1963, Zahavi 1975 and Reis & Shaver 1988.
 - **Reasoning inside findings.** Several findings carry a sentence of interpretation after their grade, for example L1c, 1.2c, 4.2e and 5.1f. By the rules these are derivations: each needs a tag or a place under Moves.
 - **Moves with no named basis.** Most of 3.4 and 3.5, the visit list in 2.4 and the stance table in 4.2 name no finding, level or Profile fact.
 
@@ -1095,18 +1094,26 @@ Places where the core does not yet meet its own "Rules for evidence". Each is ma
 
 Every page opened for this manual, grouped by the part of the tree where it is first cited.
 
-**Not opened.** Cited from general knowledge and marked "(not opened)" where they appear: Hamilton 1964, Tinbergen 1963, Tooby & Cosmides 1992, Trivers 1972, Buss & Schmitt 1993, Gangestad & Simpson 2000, Zahavi 1975, Grafen 1990, Buss 1989, Henrich & Gil-White 2001, Mech 1999, Reis & Shaver 1988, Fisher 1998, Aron et al. 2000.
-
-**Secondhand.** Cited as summarized in a linked page, not read directly: Curtis & Ellison 2002, Vaaler et al. 2009, Call & Heaton 1997, Metts, Cupach & Bejlovec 1989, Hill, Rubin & Peplau 1976, Bolger et al. 2000, Jensen-Campbell, Graziano & West 1995, Sheldon, Boehm & Lyubomirsky 2012, Schneider & Kenny 2000.
+**Secondhand.** Cited as summarized in a linked page, not read directly: Curtis & Ellison 2002, Vaaler et al. 2009, Call & Heaton 1997, Metts, Cupach & Bejlovec 1989, Hill, Rubin & Peplau 1976, Bolger et al. 2000, Jensen-Campbell, Graziano & West 1995, Sheldon, Boehm & Lyubomirsky 2012, Schneider & Kenny 2000, Tinbergen 1963, Zahavi 1975, Reis & Shaver 1988.
 
 **Trunk**
 
+- [Hamilton 1964, The genetical evolution of social behaviour, I](https://mail.joelvelasco.net/teaching/167win10/hamilton64a-geneticalevolution1.pdf)
+- [Hogan & Bolhuis 2009, Tinbergen's four questions and contemporary behavioral biology, on Tinbergen 1963](https://www.cambridge.org/core/books/tinbergens-legacy/tinbergens-four-questions-and-contemporary-behavioral-biology/E86D9C99BB47483FF3E5792B042F6674)
+- [Tooby & Cosmides 1992, The psychological foundations of culture](https://www.cep.ucsb.edu/wp-content/uploads/2023/05/pfc92.pdf)
+- [Trivers 1972, Parental investment and sexual selection](https://joelvelasco.net/teaching/3330/trivers72-parentalinvestment.pdf)
 - [Schmitt et al. 2003, Desire for sexual variety in 52 nations](https://kops.uni-konstanz.de/items/version/1177)
 - [Sear & Mace 2008, Who keeps children alive?](https://eprints.lse.ac.uk/21225)
+- [Buss & Schmitt 1993, Sexual strategies theory (Europe PMC)](https://europepmc.org/article/MED/8483982)
+- [Gangestad & Simpson 2000, The evolution of human mating: trade-offs and strategic pluralism](https://doi.org/10.1017/S0140525X0000337X)
+- [Grafen 1990, Biological signals as handicaps, with Zahavi 1975](https://smg.media.mit.edu/library/Grafen.BioSignalsHandicaps.pdf)
+- [Penn & Számadó 2020, The Handicap Principle: how an erroneous hypothesis became a scientific principle (Europe PMC)](https://europepmc.org/article/MED/31642592)
 - [Buss et al. 1990, International preferences in selecting mates: 37 cultures](https://cris.haifa.ac.il/en/publications/international-preferences-in-selecting-mates-a-study-of-37-cultur/)
+- [Buss 1989, Sex differences in human mate preferences: 37 cultures](https://www.cambridge.org/core/journals/behavioral-and-brain-sciences/article/sex-differences-in-human-mate-preferences-evolutionary-hypotheses-tested-in-37-cultures/0E112ACEB2E7BC877805E3AC11ABC889)
 - [Walter et al. 2020, Sex differences in mate preferences across 45 countries](https://research.dial.uclouvain.be/entities/publication/64745541-03fa-451f-80c2-a599186484e3)
 - [Li et al. 2002, The necessities and luxuries of mate preferences](https://ink.library.smu.edu.sg/soss_research/718)
 - [Jensen-Campbell, Graziano & West 1995, summarized by Psychology Today](https://www.psychologytoday.com/us/blog/meet-catch-and-keep/201405/do-nice-guys-really-finish-last)
+- [Henrich & Gil-White 2001, The evolution of prestige](https://stafforini.com/works/henrich-2001-evolution-prestige-freely/)
 - [Eastwick & Finkel 2008, Sex differences in mate preferences revisited](https://pubmed.ncbi.nlm.nih.gov/18211175/)
 - [Eastwick et al. 2014, Predictive validity of ideal partner preferences (meta-analysis)](https://www.ncbi.nlm.nih.gov/pubmed/23586697/)
 
@@ -1117,6 +1124,7 @@ Every page opened for this manual, grouped by the part of the tree where it is f
 - [Eastwick et al. 2007, Selective versus unselective romantic desire](https://elifinkel.squarespace.com/s/Eastwicketal_2007_000.pdf)
 - [Whitchurch, Wilson & Gilbert 2011, Uncertainty can increase romantic attraction](https://stafforini.com/works/whitchurch-2011-he-loves-me/)
 - [Gouda-Vossos et al. 2018, Mate choice copying in humans (meta-analysis)](https://link.springer.com/10.1007/s40750-018-0099-y)
+- [Mech 1999, Alpha status, dominance, and division of labor in wolf packs](https://digitalcommons.unl.edu/usgsnpwrc/353/)
 - [Jones et al. 2018, No compelling evidence that facial-masculinity preferences track hormones](https://researchportal.bath.ac.uk/en/publications/no-compelling-evidence-that-preferences-for-facial-masculinity-tr/)
 
 **Branch 2 · Talking and dating**
@@ -1125,6 +1133,7 @@ Every page opened for this manual, grouped by the part of the tree where it is f
 - [Kurtz & Algoe, Shared laughter (Greater Good)](https://greatergood.berkeley.edu/article/item/how_laughter_brings_us_together)
 - [Bressler, Martin & Balshine 2006, Production and appreciation of humor](https://experts.mcmaster.ca/scholarly-works/290401)
 - [Aron et al. 1997, 36 questions for increasing closeness (Greater Good)](https://ggia.berkeley.edu/practice/36_questions_for_increasing_closeness)
+- [Laurenceau, Barrett & Pietromonaco 1998, Intimacy as an interpersonal process, testing Reis & Shaver 1988](https://www.affective-science.org/pubs/1998/LaurenFBPl1998.pdf)
 - [Strutzenberg et al. 2017, Love-bombing: a narcissistic approach to relationship formation](https://scholarworks.uark.edu/discoverymag/vol18/iss1/14/)
 - [Sozou & Seymour 2005, Costly but worthless gifts facilitate courtship](https://researchonline.lse.ac.uk/id/eprint/17034)
 - [Stafford & Merolla 2007, Idealization and reunions in long-distance dating](https://www.scilit.net/publications/551be18c02394506e57b1161fee856f0)
@@ -1159,6 +1168,7 @@ Every page opened for this manual, grouped by the part of the tree where it is f
 - [Gottman research summary, the 5:1 ratio across conflict styles](https://gottmancouplesretreats.com/?p=915)
 - [Schrodt, Witt & Shimkowski 2014, Demand/withdraw meta-analysis](https://informahealthcare.com/doi/full/10.1080/03637751.2013.813632)
 - [Fisher et al. 2002, Defining the brain systems of lust, romantic attraction and attachment](https://helenfisher.com/defining-the-brain-systems-of-lust-romantic-attraction-and-attachment/)
+- [Fisher 1998, Lust, attraction, and attachment in mammalian reproduction](https://helenfisher.com/lust-attraction-and-attachment-in-mammalian-reproduction/)
 - [Fisher, on how the three systems interact](https://helenfisher.com/?p=13)
 - [Diamond 2003, Distinguishing romantic love and sexual desire](https://scilit.com/publications/c3b3c89e7a5b2f69c89aa6fa88280685)
 - [Diamond 2004, Emerging perspectives on love and desire](https://www.psychologicalscience.org/journals/current-directions/j.0963-7214.2004.00287.x/)
@@ -1167,6 +1177,7 @@ Every page opened for this manual, grouped by the part of the tree where it is f
 - [Nave, Camerer & McCullough 2015, Does oxytocin increase trust?](https://pubmed.ncbi.nlm.nih.gov/26581735/)
 - [O'Leary et al. 2012, Is long-term love more than a rare phenomenon?](https://researchconnect.stonybrook.edu/en/publications/is-long-term-love-more-than-a-rare-phenomenon-if-so-what-are-its-/)
 - [Acevedo et al. 2012, Neural correlates of long-term intense romantic love](https://pmc.ncbi.nlm.nih.gov/articles/PMC3277362)
+- [Aron et al. 2000, Couples' shared participation in novel and arousing activities (Europe PMC)](https://europepmc.org/article/MED/10707334)
 - [Muise et al. 2019, Self-expanding activities and sexual desire (York University)](https://www.yorku.ca/research/2019/10/04/broadening-horizons-key-to-romantic-satisfaction-new-research-finds-2/)
 - [Xu et al. 2014, Novel activity with a partner and reward-region activity](https://doaj.org/article/1ba10c463f58451198d1aaa410f2b1ab)
 - [Acevedo & Aron 2009, Does a long-term relationship kill romantic love? (APA)](https://www.apa.org/news/press/releases/2009/03/romance-relationships)
