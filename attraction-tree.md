@@ -351,7 +351,7 @@ Trunk · the same at every stage
      │
 Branches · 0 to 4 are the stages; 5 can be reached from any of them
   0 Searching           No one yet: where couples meet, who is in the pool, how picky
-  1 Meeting             A few cues; the first filter; approaching, reading interest, a no
+  1 Meeting             A few cues; the first filter; approaching, reading interest, a no, befriend or ask
   2 Talking and dating  Does it hold? Disclosure, pace, the glow, vetting, when to stop
   3 Committing          Choosing a co-investor: traits, the big questions, family
   4 Keeping             Bids, conflict, the three love systems, desire, support
@@ -602,7 +602,7 @@ Choose your settings by three tests (derivation from 0.3a, 1.2e and L2, which ne
 
 ## Branch 1 · Meeting
 
-**What is being read.** A stranger or a new acquaintance has only a few cues, so each of you estimates the other's value and specific interest from looks, manner and one conversation (L5). This is the first filter: it has to be passed, and passing it proves little (L2). The short-term strategy plays out entirely here. Pickup "game" is tuned for this stage, the first hours with a stranger, which is why its verdicts sit in 1.3 and nowhere later. Making the approach, reading the answer and living with a no are 1.4 to 1.6.
+**What is being read.** A stranger or a new acquaintance has only a few cues, so each of you estimates the other's value and specific interest from looks, manner and one conversation (L5). This is the first filter: it has to be passed, and passing it proves little (L2). The short-term strategy plays out entirely here. Pickup "game" is tuned for this stage, the first hours with a stranger, which is why its verdicts sit in 1.3 and nowhere later. Making the approach, reading the answer and living with a no are 1.4 to 1.6, and whether to befriend first or show interest from the start is 1.7.
 
 ### 1.1 · The first filter
 
@@ -687,7 +687,7 @@ Most pickup moves grow from a real branch. Each verdict judges a move on its evi
 - Ask for one small, concrete thing with a time, such as a coffee on Thursday. Their answer is the read on their interest (1.5; the move on "I'm busy" in 1.2).
 - From a stranger, expect a no more often than a yes: between a sixth and a half of strangers said yes to a date, depending on place and sex (1.4b). One stranger's no is that base rate, not a verdict on you. (derivation from 1.4b and 0.5a)
 - In the street or on public transport, don't lead with their looks, and leave them an easy way out of the conversation (1.4f; Ground rules, Consent).
-- **A friend, a classmate or a colleague.** What they already know of you outweighs first impressions (1.4d), and men tend to overrate a female friend's interest (1.5d). Say it once, in private and in plain words, and say that the friendship stands whatever the answer: in a shared setting a no costs them too (1.6g). If you hold power over their work or their grades, their answer is not free, and only a free yes counts (Ground rules, Consent).
+- **A friend, a classmate or a colleague.** What they already know of you outweighs first impressions (1.4d), and men tend to overrate a female friend's interest (1.5d). Say it once, in private and in plain words, and say that the friendship stands whatever the answer: in a shared setting a no costs them too (1.6g). If you hold power over their work or their grades, their answer is not free, and only a free yes counts (Ground rules, Consent). Whether to befriend someone first, or to show interest from the start, is weighed in 1.7.
 
 ### 1.5 · Reading their interest
 
@@ -736,7 +736,35 @@ Most pickup moves grow from a real branch. Each verdict judges a move on its evi
 - Read one person's no as an answer about the two of you, not a verdict on your worth: most of whom someone desires is specific to the pair (derivation from 0.5a and 1.4d). Treat yourself as you would treat a friend (1.6h); distraction helps the mood (1.6h).
 - If the fear stops you approaching anyone, or you read rejection into everything (1.6f), individual CBT is the treatment with the best evidence; see a professional (1.6e; Ground rules, Health).
 
-**Gaps.** This branch covers first conversations, approaching, reading interest, the fear of a no and pickup advice. It has little on profiles and first messages on apps, on same-sex meeting, on what happens to a friendship after one side says they are interested, or on approaches where the person asked cannot easily leave. No study was found that tests asking directly against reading cues, and none on rejection therapy or practice dating. Where to meet people is in Branch 0; self-improvement aimed at a goal is not covered yet.
+### 1.7 · Befriend first, or show interest from the start
+
+**Findings**
+
+- **1.7a · Few friends-first couples planned it that way.** Among 210 Canadian university students whose relationship had begun as a friendship, 12.0% said they had become friends on purpose because they were attracted to the other person, 17.7% said the partner had, and 70.3% said neither had: they became friends, and the attraction came after they got to know each other. Asked the best way to meet a dating or romantic partner, 47.4% of 298 students chose a friendship turning romantic, ahead of meeting through mutual friends and at school (18.1% each) ([Stinson, Cameron & Hoplock 2022](https://pmc.ncbi.nlm.nih.gov/articles/PMC8892041)). How common the route is, and how long the friendship lasts first, are in 1.4d. (Weak: one student sample, recalled)
+- **1.7b · On the friends-first route, attraction comes late and the turn is uncertain.** In a master's thesis on 476 Canadian undergraduates whose relationship had begun within the previous two years, those who began as friends took about 22 months from first meeting to becoming an official couple, against about 6 months for those who began by dating (d = −.61). Their sexual attraction emerged more than a year after meeting, against about 3.5 months, and they then waited more than four months before a first date, where dating initiators went on one about two weeks after the attraction appeared. At the first date the friends-first group reported more romantic interest (d = −.30), passion and emotional intimacy. In 24 earlier narratives of friendships that became romances, about half described uncertainty during the turn, most often once one person's feelings became known; some had let romance go because they thought their feelings would not be returned, and the change was settled when the two agreed, in words or by assumption, that they were now a couple ([Lowey 2022](https://dspace.library.uvic.ca/bitstreams/ee004b62-54a9-4a5b-92da-61e8b3fd8569/download)). (Weak: an unpublished thesis, with recalled timelines from students and narratives only of turns that succeeded)
+- **1.7c · Attraction inside a friendship is common, lopsided, and more often felt as a cost.** Among 197 US undergraduates rating their most important opposite-sex friendship, men rated sexual attraction as a more important reason for starting it than women did (d = .40) and more often wanted a committed relationship with the friend (d = .27); each sex reported the man as the more attracted of the two. On a scale from 1 to 7, "I started having romantic feelings for them and they didn't have those feelings for me" was rated between 3.2 and 3.8 as a reason for ending such a friendship, with no difference by sex or relationship status, while the ten top-rated reasons, betrayals such as turning others against them, starting rumors and lying, were rated 5.3 to 6.6 ([Bleske-Rechek & Buss 2001](https://www.bleske-rechek.com/April%20Website%20Files/Bleske-Rechek%20and%20Buss%202001%20PSPB%20Initiation%20Selection%20and%20Dissolution%20of%20OSFs.pdf)). Asked to list the benefits and costs of cross-sex friendship, 32% of 107 students and 142 mostly married adults named attraction as a cost and 6% as a benefit; women named it as a cost more often than men (47% against 22% among the students, 33% against 14% among the adults) ([Bleske-Rechek et al. 2012](https://www.bioestadistica.uma.es/baron/apuntes/clase/articulos/matched-Bleske-Rechek%20et%20al.%202012%20Benefit%20or%20Burden.pdf)). The paired friends who over- and underestimated each other's attraction are in 1.5d. (Moderate: two papers from one laboratory, with US convenience samples that agree; ratings of reasons, not observed endings)
+
+**Moves**
+
+The routes, side by side (each row names its basis):
+
+| Route | What it buys | What it costs | Grows from |
+| --- | --- | --- | --- |
+| Show interest from the start: a plain, small invitation | Your specific interest is read early, while their interest is still forming | A no comes sooner, and with a stranger it is common | 1.2b, 1.4b; derivation from L5 |
+| Befriend first, then say it | Time for the traits that only closeness shows, and attraction that rests less on looks | Most of two years, and a friendship put at stake | 1.4d, 1.7b, 2.5e |
+| An introduction through someone you both know | Rated the most effective opener, and the network vets you both | Depends on a friend who knows you both | 1.4c, 0.1a |
+| Hint, and wait for them to notice | Deniability | Flirting is mostly missed, so it can run on for months unread | 1.5b, 1.5e, 1.7b |
+| Wait for them to choose you | No risk of asking | You choose only among those who chose you | 1.4, first move; 1.4e |
+| Staged elusiveness, hot and cold | Nothing found | Failed where it was tested, and a debt if found out | 1.3c, L3 |
+
+- **Choose the route for what you have to show.** If your strengths are the ones that take closeness to see, such as kindness and emotional stability (2.5e), a long acquaintance lets attraction rest on them more than on the looks everyone agrees on (1.4d). If you make a strong first impression, a direct start uses it: in person, looks predict initial interest for both sexes (L4d). (derivation from 1.4d, 2.5e and L4d)
+- **Befriend someone because you want the friendship.** Most friends-first couples did not plan it (1.7a). A friendship kept as cover for an aim they don't know about is a false account of your intent, the debt row of the discovery test, and it is called in the day you say how you feel (L3). A friendship you value either way is not. (derivation from L3 and 1.7a; untested: no study was found of how people react on learning that a friendship was a means)
+- **With a stranger or a new acquaintance you already like, let it show early, at a pace that fits the stage.** Make one small, concrete invitation (1.4). Interest aimed at one person tends to be returned (1.2b), staged elusiveness failed where it was tested (1.3c), and a flood of attention reads as love-bombing (2.3a).
+- **Inside a friendship, say it rather than wait to be noticed.** Flirting is mostly missed (1.5b), your own signals are fainter than you think (1.5e), and men tend to overrate a friend's interest (1.5d), so hints leave you both guessing; unspoken attraction is what people list as a cost of cross-sex friendship (1.7c). Say it once, in private and in plain words, as 1.4 describes. (derivation from 1.5b, 1.5e and 1.7c)
+- **Expect a slow, uncertain turn, and settle it in words.** Friends who became couples took most of two years, and the change was settled when they agreed what they now were (1.7b).
+- **A no to romance need not end the friendship, if you let it stand.** Unreturned feelings were rated a middling reason for ending a cross-sex friendship, far below betrayal (1.7c), and friends before a romance more often stay friends after it (5.4c). Take the no as 1.6 says. (derivation from 1.7c and 5.4c; untested: no study was found that follows friendships after a declined declaration)
+
+**Gaps.** This branch covers first conversations, approaching, reading interest, the fear of a no, pickup advice and the choice between befriending and showing interest. It has little on profiles and first messages on apps, on same-sex meeting, on what happens to a friendship after one side says they are interested, or on approaches where the person asked cannot easily leave. No study was found that compares befriending first with showing interest from the start on how the relationship turns out. No study was found that tests asking directly against reading cues, and none on rejection therapy or practice dating. Where to meet people is in Branch 0; self-improvement aimed at a goal is not covered yet.
 
 ## Branch 2 · Talking and dating
 
@@ -1483,6 +1511,8 @@ Every page a citation links, grouped by the part of the tree where it is first c
 - [Leary, Tate, Adams, Allen & Hancock 2007, Self-compassion and reactions to unpleasant self-relevant events (Europe PMC)](https://europepmc.org/article/MED/17484611)
 - [Sbarra, Smith & Mehl 2012, When leaving your ex, love yourself (Europe PMC)](https://europepmc.org/article/MED/22282874)
 - [Langeslag & Sanchez 2018, Down-regulation of love feelings after a romantic break-up (Europe PMC)](https://europepmc.org/article/MED/28857575)
+- [Lowey 2022, Friends-first romantic relationship initiation (MSc thesis, University of Victoria)](https://dspace.library.uvic.ca/bitstreams/ee004b62-54a9-4a5b-92da-61e8b3fd8569/download)
+- [Bleske-Rechek & Buss 2001, Opposite-sex friendship: sex differences and similarities in initiation, selection, and dissolution (the first author's copy)](https://www.bleske-rechek.com/April%20Website%20Files/Bleske-Rechek%20and%20Buss%202001%20PSPB%20Initiation%20Selection%20and%20Dissolution%20of%20OSFs.pdf)
 
 **Branch 2 · Talking and dating**
 
