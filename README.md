@@ -21,7 +21,7 @@ After that, attach your manual whenever you have a relationship question and ask
 | Start here, and instructions for the AI | How to fit the template. Both are dropped from your fitted copy |
 | How to use this manual | The reading order, the evidence grades, the steps an assistant follows in later sessions and the ground rules |
 | 1 · The two of you | Your profile, your leaves and your playbooks. Blank until fitted |
-| 2 · The tree | A trunk of theory (Levels 0 to 5) and six branches: searching, meeting, talking and dating, committing, keeping, strain and endings |
+| 2 · The tree | A trunk of theory (Levels 0 to 5) and seven branches: searching, meeting, talking and dating, committing, keeping, strain and endings, working on yourself |
 | 3 · Reference | Open problems and sources |
 
 ## Why a tree
@@ -38,7 +38,7 @@ That is the design. The trunk and branches are general and stay the same for eve
 
 - **It gives facts and leaves the choices to you.** The manual does not tell you how to run your love life. It says what a move rests on and what it is likely to cost, including when the other person finds out.
 - **Its only rules cover the law and safety:** consent, privacy, age, and when to stop and get real help. Everything else is judged in the tree on its evidence.
-- **It covers one relationship.** With nobody in mind yet, it covers the search: where couples meet and how to raise your odds. Approaching someone and first impressions are in the meeting branch.
+- **It covers one relationship.** With nobody in mind yet, it covers the search: where couples meet and how to raise your odds. Approaching someone and first impressions are in the meeting branch, and what you can build in yourself at any stage is in the last branch.
 - **The research has a lean.** Most studies behind it sampled Western, mixed-sex couples. The manual says where that limits a finding.
 - **It is not therapy,** and the assistant using it is not a clinician.
 
