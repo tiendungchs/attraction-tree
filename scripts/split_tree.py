@@ -21,9 +21,10 @@ ROOT = Path(__file__).resolve().parent.parent
 SOURCE = ROOT / "attraction-tree.md"
 OUT = ROOT / "tree"
 
-# A fetch tool was seen to pass on about 39,900 characters of a page word for
-# word and to summarize the rest. A file above this needs a second fetch.
-FETCH_WINDOW = 39_000
+# One fetch tool returned a 45,076-character node file whole and failed on the
+# 498,000-character template. Where its limit lies between the two is untested,
+# so a file above this size is reported.
+FETCH_WINDOW = 50_000
 
 
 def part_two(text):
