@@ -52,15 +52,15 @@ Read down for why a move works; read up when choosing one. Level 2 says which br
 | [1.6.md](1.6.md) | 1.6 · Embarrassment and the fear of a no | 11,005 |
 | [1.7.md](1.7.md) | 1.7 · Befriend first, or show interest from the start | 11,640 |
 | [1.8.md](1.8.md) | 1.8 · Your profile and photos | 4,505 |
-| [branch-2.md](branch-2.md) | Branch 2 · Talking and dating | 871 |
+| [branch-2.md](branch-2.md) | Branch 2 · Talking and dating | 954 |
 | [2.1.md](2.1.md) | 2.1 · Similarity and shared laughter | 2,258 |
 | [2.2.md](2.2.md) | 2.2 · Disclosure and responsiveness | 3,382 |
-| [2.3.md](2.3.md) | 2.3 · Pace and scale | 3,933 |
+| [2.3.md](2.3.md) | 2.3 · Pace and scale | 6,971 |
 | [2.4.md](2.4.md) | 2.4 · If you are at a distance | 2,924 |
 | [2.5.md](2.5.md) | 2.5 · Seeing past the glow | 8,591 |
 | [2.6.md](2.6.md) | 2.6 · Vetting while you date | 4,488 |
 | [2.7.md](2.7.md) | 2.7 · When it is not a match | 8,767 |
-| [branch-3.md](branch-3.md) | Branch 3 · Committing | 662 |
+| [branch-3.md](branch-3.md) | Branch 3 · Committing | 675 |
 | [3.1.md](3.1.md) | 3.1 · Whose traits matter | 1,765 |
 | [3.2.md](3.2.md) | 3.2 · The big questions | 2,426 |
 | [3.3.md](3.3.md) | 3.3 · If your faiths differ | 2,710 |
@@ -73,7 +73,7 @@ Read down for why a move works; read up when choosing one. Level 2 says which br
 | [4.3.md](4.3.md) | 4.3 · Love's three systems: desire, romance, attachment | 9,549 |
 | [4.4.md](4.4.md) | 4.4 · Desire and sex | 10,099 |
 | [4.5.md](4.5.md) | 4.5 · Compliments and admiration | 1,393 |
-| [4.6.md](4.6.md) | 4.6 · Support when one of you is low | 4,175 |
+| [4.6.md](4.6.md) | 4.6 · Support when one of you is low | 4,954 |
 | [4.7.md](4.7.md) | 4.7 · Gifts and gestures | 5,780 |
 | [4.8.md](4.8.md) | 4.8 · Pressure points | 3,152 |
 | [4.9.md](4.9.md) | 4.9 · Standing habits | 1,369 |
