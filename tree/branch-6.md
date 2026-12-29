@@ -1,6 +1,6 @@
 ## Branch 6 · Working on yourself
 
-> **FIT:** This branch is not a stage and is never the live branch. Fit it through the Profile's "You" section and the live index's "Working on" line: record which rows of the sequence the user has in hand and which they are working on, and write a playbook for the row that costs them most. Cut 6.5 unless the user is considering cosmetic surgery.
+> **FIT:** This branch is not a stage and is never the live branch. Fit it through the Profile's "You" section and the live index's "Working on" line: record which rows of the sequence the user has in hand and which they are working on, and write a playbook for the row that costs them most. If the user is working on none of its rows, leave the whole branch out. Otherwise leave out 6.5 unless the user is considering cosmetic surgery. Name what you leave out on the live index's "Left out" line.
 
 **What is being read.** Nothing in particular, yet: this branch is about what you build before anyone reads it. "Value" here means a standing state of you that is there when nobody is watching, such as your hair, your fitness, a skill or a habit, as against a move made in a situation. Photos (1.8), the choice of setting (Branch 0) and what to do in the moment (Branches 1 to 5) are outside it. Like Branch 5 it can be reached from any stage: before a search, between meetings, or twenty years into a marriage, where the Level 4 rows are still being assessed (4.1 Moves).
 
